@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e5a74">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Life English</title>
+<meta name="claude:search" content="Life English is a study app for learning English through real-life activities. It has a library of 120 everyday topics by domain and level, full topic lessons with vocabulary, IPA, Vietnamese meanings, conversations and self-talk scripts, speaker buttons that read every line aloud, and a saved-words flashcard review. Like a talking phrasebook or vocabulary app.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#061c25);--ink:light-dark(#0b2530,#e8f4f8);--deep:#0e5a74;--hi:light-dark(#0e5a74,#7fd0e8);--soft:light-dark(#e9f4f8,#0c2f3c);--line:light-dark(#cfe4eb,#18465a);--acc:#ffd23f;--mut:light-dark(#46636e,#9fbfca)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding-inline:16px}
+header{background:var(--deep);color:#fff}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-block:12px}
+.brand{font-weight:800;font-size:22px;color:#fff;text-decoration:none;margin-right:auto}
+.brand span{color:var(--acc)}
+header nav{display:flex;gap:6px}
+header nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:700;min-height:44px;display:flex;align-items:center}
+header nav a.cur{background:var(--acc);color:#0b2530}
+.hero{padding:18px 0 22px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:0 0 8px}
+.hero p{margin:0;color:#d4ecf3;max-width:70ch}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:10px}
+button{cursor:pointer;border:0}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.bar select,.bar input{border:0;padding:0 12px;background:#fff;color:#0b2530}
+.bar input[type=search]{flex:1 1 220px}
+.tog{display:flex;align-items:center;gap:6px;color:#fff;cursor:pointer;min-height:44px}
+.tog input{width:20px;height:20px;min-height:0;accent-color:var(--acc)}
+.sub{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+.sub .w{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+.chip{background:var(--soft);color:var(--ink);padding:0 14px;font-weight:700;flex:none}
+.chip[aria-pressed=true]{background:var(--acc);color:#0b2530}
+main{padding-block:16px 40px}
+h2{font-size:26px;margin:18px 0 10px;line-height:1.15}
+h3{font-size:19px;margin:22px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.tc{display:grid;gap:4px;background:var(--soft);border-radius:14px;padding:14px;text-decoration:none;color:inherit;border:2px solid transparent}
+.tc:hover{border-color:var(--line)}
+.tc.ready{border-color:var(--acc)}
+.tc b{font-size:18px;line-height:1.25}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mut)}
+.lv{font-weight:800;padding:1px 8px;border-radius:99px;background:var(--bg);color:var(--hi)}
+.rd{font-weight:800;padding:1px 8px;border-radius:99px;background:var(--acc);color:#0b2530}
+.done{font-weight:800;color:#1c8a4a}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0}
+.stat{background:var(--soft);border-radius:14px;padding:12px 16px}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--hi)}
+.card{background:var(--soft);border-radius:14px;padding:14px;display:grid;gap:4px;border:2px solid transparent}
+.card.on,.line.on{border-color:var(--acc)}
+.row{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.word{font-size:21px;font-weight:800;line-height:1.2}
+.num{color:var(--mut);font-size:13px}
+.ipa{color:var(--mut)}
+.say{font-weight:700;color:var(--hi)}
+.vi{font-style:italic}
+.hidevi .vi{filter:blur(6px)}
+.hidevi .vi:hover,.hidevi .vi:focus{filter:none}
+.ex{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
+.btns{display:flex;gap:6px;flex:none}
+.sp{width:44px;height:44px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;padding:0}
+.sp.slow{background:transparent;color:var(--ink);border:2px solid var(--deep);font-size:13px;font-weight:800}
+.sp.sm{width:38px;height:38px;min-height:38px}
+.sp svg{width:20px;height:20px;fill:currentColor}
+.star{background:transparent;color:var(--mut);font-size:24px;width:44px;padding:0}
+.star[aria-pressed=true]{color:#e0a800}
+.line{display:flex;gap:10px;align-items:center;padding:10px 12px;background:var(--soft);border-radius:12px;margin-bottom:8px;border:2px solid transparent}
+.line .t{flex:1}
+.who{font-weight:800;color:var(--hi);margin-right:4px}
+.big{background:var(--deep);color:#fff;padding:0 18px;font-weight:800}
+.ghost{background:var(--soft);color:var(--ink);padding:0 16px;font-weight:700}
+.head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.back{color:var(--hi);font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+table{width:100%;border-collapse:collapse;background:var(--soft);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mut)}
+.wrong{color:#c0392b;text-decoration:line-through}
+.empty{background:var(--soft);border-radius:14px;padding:22px}
+.flash{max-width:560px;margin:10px auto;background:var(--soft);border-radius:18px;padding:28px;text-align:center;display:grid;gap:8px;justify-items:center}
+.flash .word{font-size:34px}
+.warn{background:var(--acc);color:#0b2530;padding:10px 16px;display:none;font-weight:600}
+.note{color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="warn" id="warn">This browser can't read text aloud. Try Chrome or Edge.</div>
+<header><div class="w">
+<div class="top"><a class="brand" href="#library">Life <span>English</span></a>
+<nav><a href="#library" id="nl">Library</a><a href="#my-words" id="nm">My words</a></nav></div>
+<div class="hero"><h1 id="ht">Your life is your English classroom</h1><p id="hp">120 real-life activities. Pick one, listen, speak, and use it while you do it.</p>
+<div class="bar"><select id="accent" aria-label="Accent"><option value="en-US">American accent</option><option value="en-GB">British accent</option></select><select id="voice" aria-label="Voice"></select><label class="tog"><input type="checkbox" id="hide"> Hide Vietnamese</label></div></div>
+</div></header>
+<div class="sub" id="sub" hidden><div class="w" id="subin"></div></div>
+<main><div class="w" id="out"><p>Loading…</p></div></main>
+<script>
+{
+const P='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const spoken=s=>String(s).replace(/\*\*/g,'').replace(/\((UK|US)\)/g,'').replace(/[()]/g,'').replace(/\s*\/\s*/g,', ').replace(/\s+/g,' ').trim();
+const $=i=>document.getElementById(i);
+const syn=window.speechSynthesis;
+const KEY='life-english';
+let st={accent:'en-US',voice:'',hide:false,saved:{},learned:{},sec:{}};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+let topics=[],pk={},view={dom:'All',lv:'All',q:''},fi=0,flip=false;
+const DOMS=['All'];
+/* audio */
+let voices=[];
+function loadVoices(){if(!syn)return;const all=syn.getVoices();voices=all.filter(v=>v.lang.replace('_','-').startsWith(st.accent));if(!voices.length)voices=all.filter(v=>v.lang.startsWith('en'));$('voice').innerHTML=voices.length?voices.map(v=>`<option value="${esc(v.name)}">${esc(v.name.replace(/Microsoft |Google /,''))}</option>`).join(''):'<option>Default voice</option>';if(voices.some(v=>v.name===st.voice))$('voice').value=st.voice}
+const pick=alt=>{const i=Math.max(0,voices.findIndex(v=>v.name===st.voice));return alt&&voices.length>1?voices[(i+1)%voices.length]:voices[i]};
+function utter(t,r,alt){const u=new SpeechSynthesisUtterance(spoken(t));u.lang=st.accent;u.rate=r;const v=pick(alt);if(v)u.voice=v;return u}
+let qid=0;const clearOn=()=>document.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));
+function say(t,r,el){if(!syn)return;qid++;syn.cancel();clearOn();const u=utter(t,r);if(el){el.classList.add('on');u.onend=()=>el.classList.remove('on')}syn.speak(u)}
+function playAll(items){if(!syn)return;const id=++qid;syn.cancel();clearOn();let i=0;const next=()=>{if(id!==qid||i>=items.length){clearOn();return}const[t,el,alt]=items[i++];clearOn();el?.classList.add('on');el?.scrollIntoView({block:'nearest'});const u=utter(t,0.9,alt);u.onend=()=>setTimeout(next,700);u.onerror=()=>setTimeout(next,300);syn.speak(u)};next()}
+const btn=(t,slow,sm)=>`<button class="sp${slow?' slow':''}${sm?' sm':''}" data-t="${esc(t)}" data-r="${slow?0.6:0.9}" aria-label="${slow?'Play slowly':'Play'}: ${esc(spoken(t))}">${slow?'0.6×':P}</button>`;
+const play2=t=>`<div class="btns">${btn(t)}${btn(t,1)}</div>`;
+/* data */
+async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u);return r.json()}
+async function pack(n){if(!pk[n])pk[n]=await getJSON(`data/topic-${n}.json`);return pk[n]}
+/* views */
+function setHero(t,p){$('ht').textContent=t;$('hp').textContent=p}
+function nav(cur){$('nl').className=cur==='l'?'cur':'';$('nm').className=cur==='m'?'cur':''}
+function library(){
+ nav('l');setHero('Your life is your English classroom',`${topics.length} real-life activities. Pick one, listen, speak, and use it while you do it.`);
+ $('sub').hidden=false;
+ $('subin').innerHTML=DOMS.map(d=>`<button class="chip" data-dom="${esc(d)}" aria-pressed="${view.dom===d}">${esc(d)}</button>`).join('');
+ const q=view.q.toLowerCase();
+ const list=topics.filter(t=>(view.dom==='All'||t.domain===view.dom)&&(view.lv==='All'||t.level===view.lv)&&(!q||(t.title+' '+t.vi+' '+t.scen+' '+t.n).toLowerCase().includes(q)));
+ const ready=topics.filter(t=>t.ready).length,learned=Object.keys(st.learned).length,words=Object.keys(st.saved).length;
+ $('out').innerHTML=`<div class="stats"><div class="stat"><b>${ready}</b>topics ready</div><div class="stat"><b>${learned}</b>topics learned</div><div class="stat"><b>${words}</b>saved words</div></div>
+ <div class="head"><h2>${esc(view.dom==='All'?'All topics':view.dom)} <span class="num">${list.length}</span></h2>
+ <div class="bar" style="margin:0"><input type="search" id="q" placeholder="Find a topic…" aria-label="Find a topic" value="${esc(view.q)}" style="background:var(--soft);color:var(--ink)"><select id="lv" aria-label="Level" style="background:var(--soft);color:var(--ink)">${['All','A','B','C'].map(l=>`<option value="${l}"${view.lv===l?' selected':''}>${l==='All'?'All levels':'Level '+l+(l==='A'?' (beginner)':l==='B'?' (intermediate)':' (advanced)')}</option>`).join('')}</select></div></div>
+ <div class="grid">${list.map(t=>`<a class="tc${t.ready?' ready':''}" href="#topic-${t.n}"><span class="meta">#${t.n} · ${esc(t.domain)} <span class="lv">${t.level}</span>${t.ready?'<span class="rd">Ready</span>':''}${st.learned[t.n]?'<span class="done">✓ learned</span>':''}</span><b>${esc(t.title)}</b><span class="vi">${esc(t.vi)}</span><span class="note">${esc(t.scen)}</span></a>`).join('')||'<p class="empty">No topic matches.</p>'}</div>`;
+}
+const SECS=[['words','Objects'],['actions','Actions'],['expr','Expressions'],['patterns','Patterns'],['convs','Conversations'],['talks','Self-talk'],['qa','Q&A'],['practice','Practice'],['mistakes','Mistakes']];
+async function topic(n){
+ nav('');const t=topics.find(x=>x.n===n);if(!t){location.hash='library';return}
+ setHero(t.title,`${t.vi} · ${t.domain} · Level ${t.level}`);
+ if(!t.ready){$('sub').hidden=true;$('out').innerHTML=`<a class="back" href="#library">← Library</a><div class="empty"><h2 style="margin-top:0">This topic isn't built yet</h2><p>Scenarios: ${esc(t.scen)}.</p><p>Ask Claude in your English project: <b>"Build topic ${t.n}: ${esc(t.title)}"</b>. It will be added here with words, audio, conversations and self-talk.</p></div>`;return}
+ const d=await pack(n);const sec=st.sec[n]||'words';
+ $('sub').hidden=false;
+ $('subin').innerHTML=SECS.map(([k,l])=>`<button class="chip" data-sec="${k}" aria-pressed="${sec===k}">${l}</button>`).join('');
+ const head=(h,all)=>`<div class="head"><h2>${h}</h2>${all?'<button class="big" data-all>▶ Play all</button>':''}</div>`;
+ const starB=(w)=>{const k=n+'|'+w[0];return `<button class="star" data-star="${esc(k)}" aria-pressed="${!!st.saved[k]}" aria-label="Save word ${esc(w[0])}">${st.saved[k]?'★':'☆'}</button>`};
+ const cards=l=>`<div class="grid">${l.map((r,i)=>`<div class="card"><div class="row"><div><div class="num">${i+1}</div><div class="word">${esc(r[0])}</div></div><div class="btns">${starB(r)}${btn(r[0])}${btn(r[0],1)}</div></div><div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div class="vi" tabindex="0">${esc(r[3])}</div><div class="ex"><span style="flex:1">${esc(r[4])}</span><div class="btns">${btn(r[4],0,1)}</div></div></div>`).join('')}</div>`;
+ const line=(txt,vi,extra='',lead='')=>`<div class="line" data-text="${esc(spoken(txt))}" ${extra}><div class="t">${lead}${bold(txt)}${vi?`<div class="vi" tabindex="0">${esc(vi)}</div>`:''}</div>${play2(txt)}</div>`;
+ let h='';
+ if(sec==='words')h=head('Objects & vocabulary',1)+`<p class="note">CAPITALS = stressed syllable. ☆ saves a word to My words.</p>`+cards(d.objects);
+ if(sec==='actions')h=head('Actions & verbs',1)+cards(d.actions);
+ if(sec==='expr')h=head('Natural expressions',1)+`<p class="note">Bold words are stressed.</p>`+d.expr.map(r=>line(r[0],r[1])).join('');
+ if(sec==='patterns')h=head('Sentence patterns')+`<p class="note">Learn the pattern, then make 3 sentences of your own.</p>`+d.patterns.map((p,i)=>`<h3>${i+1}. ${esc(p[0])}</h3>`+line(p[1],'')+line(p[2],'')).join('');
+ if(sec==='convs')h=head('Conversations')+`<p class="note">Play a dialogue, then replay it and speak one role yourself.</p>`+d.convs.map((c,ci)=>`<h3>${ci+1}. ${esc(c[0])}</h3><button class="big" data-grp="c${ci}" style="margin-bottom:10px">▶ Play dialogue</button>`+c[1].map(([w,x],li)=>line(x,'',`data-g="c${ci}" data-alt="${li%2}"`,`<span class="who">${esc(w)}:</span>`)).join('')).join('');
+ if(sec==='talks')h=head('Self-talk: think in English')+`<p class="note">Pick one script a day and say it while you really do the activity.</p>`+d.talks.map((s,si)=>`<h3>Script ${si+1}: ${esc(s[0])}</h3><button class="big" data-grp="s${si}" style="margin-bottom:10px">▶ Play script</button>`+s[1].map(r=>line(r[0],r[1],`data-g="s${si}"`)).join('')).join('');
+ if(sec==='qa')h=head('Questions and answers')+`<p class="note">Hear the question, answer out loud yourself, then play the sample answer.</p>`+d.qa.map((r,i)=>`<h3>${i+1}. ${esc(r[0])} </h3>`+line(r[0],'')+line(r[1],'','','<span class="who">Sample:</span>')).join('');
+ if(sec==='practice')h=head('Speaking practice')+d.exercises.map((e,i)=>`<div class="card" style="margin-bottom:10px"><b>${i+1}. ${esc(e[0])}</b><span>${esc(e[1])}</span></div>`).join('')+`<h3>Pronunciation tips</h3>`+d.tips.map(x=>`<div class="line"><div class="t">${esc(x)}</div></div>`).join('')+`<div class="head" style="margin-top:20px"><span>Finished this topic?</span><button class="big" data-learn="${n}">${st.learned[n]?'✓ Learned (tap to undo)':'Mark as learned'}</button></div>`;
+ if(sec==='mistakes')h=head('Common mistakes')+`<table class="stack"><thead><tr><th>Wrong</th><th>Right</th><th>Why</th></tr></thead><tbody>${d.mistakes.map(m=>`<tr><td class="wrong">${esc(m[0])}</td><td><b>${esc(m[1])}</b></td><td>${esc(m[2])}</td></tr>`).join('')}</tbody></table><h3>Natural vs textbook English</h3>`+d.natural.map(r=>line(r[1],'Textbook: '+r[0])).join('');
+ $('out').innerHTML=`<a class="back" href="#library">← Library</a>`+h;
+}
+function myWords(){
+ nav('m');setHero('My words','Words you saved with ☆. Review them as flashcards.');$('sub').hidden=true;
+ const ws=Object.entries(st.saved);
+ if(!ws.length){$('out').innerHTML='<div class="empty">No saved words yet. Open a topic and tap ☆ next to a word.</div>';return}
+ fi=Math.min(fi,ws.length-1);const [k,r]=ws[fi];const tn=k.split('|')[0];const t=topics.find(x=>x.n==tn);
+ $('out').innerHTML=`<div class="head"><h2>Flashcards <span class="num">${fi+1} / ${ws.length}</span></h2><div class="btns"><button class="ghost" data-fc="-1">← Back</button><button class="ghost" data-fc="1">Next →</button></div></div>
+ <div class="flash"><span class="num">${esc(t?t.title:'')}</span><div class="word">${esc(r[0])}</div>${play2(r[0])}${flip?`<div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div>${esc(r[3])}</div><div>${esc(r[4])}</div>`:'<button class="big" data-flip>Show meaning</button>'}</div>
+ <h3>All saved words</h3><div class="grid">${ws.map(([kk,w])=>`<div class="card"><div class="row"><div class="word">${esc(w[0])}</div><div class="btns"><button class="star" data-star="${esc(kk)}" aria-pressed="true" aria-label="Remove ${esc(w[0])}">★</button>${btn(w[0])}</div></div><div class="say">${esc(w[2])}</div><div class="vi" tabindex="0">${esc(w[3])}</div></div>`).join('')}</div>`;
+}
+function route(){qid++;syn?.cancel();const h=location.hash.slice(1);const m=h.match(/^topic-(\d+)$/);
+ if(m)topic(+m[1]).catch(()=>{$('out').innerHTML='<p class="empty">Could not load this topic. Check your connection and try again.</p>'});else if(h==='my-words')myWords();else library();
+ document.body.classList.toggle('hidevi',st.hide);scrollTo(0,0)}
+function rerender(){const y=scrollY;const h=location.hash.slice(1);const m=h.match(/^topic-(\d+)$/);(m?topic(+m[1]):Promise.resolve(h==='my-words'?myWords():library())).then(()=>scrollTo(0,y))}
+document.addEventListener('click',e=>{
+ const g=s=>e.target.closest(s);let b;
+ if(b=g('.sp')){say(b.dataset.t,+b.dataset.r,b.closest('.card,.line'));return}
+ if(b=g('[data-dom]')){view.dom=b.dataset.dom;library();return}
+ if(b=g('[data-sec]')){const n=+location.hash.match(/\d+/)[0];st.sec[n]=b.dataset.sec;save();qid++;syn?.cancel();topic(n).then(()=>scrollTo(0,0));return}
+ if(b=g('[data-star]')){const k=b.dataset.star;if(st.saved[k])delete st.saved[k];else{const[n,w]=k.split('|');const d=pk[n];const r=[...d.objects,...d.actions].find(x=>x[0]===w);if(r)st.saved[k]=r}save();rerender();return}
+ if(b=g('[data-all]')){playAll([...document.querySelectorAll('#out .card,#out .line')].map(el=>[el.dataset.text||el.querySelector('.word')?.textContent||'',el]).filter(x=>x[0]));return}
+ if(b=g('[data-grp]')){playAll([...document.querySelectorAll(`#out .line[data-g="${b.dataset.grp}"]`)].map(el=>[el.dataset.text,el,el.dataset.alt==='1']));return}
+ if(b=g('[data-learn]')){const n=b.dataset.learn;if(st.learned[n])delete st.learned[n];else st.learned[n]=new Date().toLocaleDateString();save();rerender();return}
+ if(b=g('[data-fc]')){const L=Object.keys(st.saved).length;fi=(fi+ +b.dataset.fc+L)%L;flip=false;myWords();return}
+ if(g('[data-flip]')){flip=true;myWords();return}
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'){view.q=e.target.value;library();const q=$('q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}});
+document.addEventListener('change',e=>{if(e.target.id==='lv'){view.lv=e.target.value;library()}});
+$('accent').value=st.accent;$('hide').checked=!!st.hide;
+$('accent').addEventListener('change',e=>{st.accent=e.target.value;st.voice='';save();loadVoices()});
+$('voice').addEventListener('change',e=>{st.voice=e.target.value;save()});
+$('hide').addEventListener('change',e=>{st.hide=e.target.checked;save();document.body.classList.toggle('hidevi',st.hide)});
+addEventListener('hashchange',route);
+if(!syn)$('warn').style.display='block';else{loadVoices();syn.addEventListener?.('voiceschanged',loadVoices)}
+try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.endsWith('claudeusercontent.com'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+getJSON('data/topics.json').then(t=>{topics=t;for(const x of t)if(!DOMS.includes(x.domain))DOMS.push(x.domain);route()}).catch(()=>{$('out').innerHTML='<p class="empty">Could not load the topic library. Reload the page to try again.</p>'});
+}
+</script>
+</body>
+</html>
