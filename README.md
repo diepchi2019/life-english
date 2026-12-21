@@ -1,7 +1,15 @@
 # Life English
 
-Learn English through real-life activities. 120 everyday topics, full lessons with audio
-(browser speech), Vietnamese meanings, conversations, self-talk scripts and saved-word flashcards.
+Two parts in one app:
+
+- **Daily English**: 120 everyday topics, full lessons with audio (browser speech), Vietnamese meanings,
+  conversations, self-talk scripts and saved-word flashcards.
+- **IELTS 7.0 (General Training)**: 24-week plan with weekly focus, checklist, countdown, score converter
+  and score log; 240 words in 16 topics with quizzes; 12 grammar lessons with quizzes; a full 40-question
+  GT reading test; a full 4-part listening test (spoken by the browser), 40 dictation sentences and a
+  numbers & spelling drill; letter and essay guides, 9 model answers, idea bank and a timed writing pad;
+  speaking Parts 1–3 with 70+ model answers, 24 cue cards, timer and voice recorder.
+  Content lives in `data/ielts/*.json`.
 
 ## Install
 - **Windows (Edge/Chrome):** open the site, then click the install icon in the address bar (or menu → Apps → Install).

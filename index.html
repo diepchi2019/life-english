@@ -2,118 +2,226 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0e5a74">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Life English</title>
-<meta name="claude:search" content="Life English is a study app for learning English through real-life activities. It has a library of 120 everyday topics by domain and level, full topic lessons with vocabulary, IPA, Vietnamese meanings, conversations and self-talk scripts, speaker buttons that read every line aloud, and a saved-words flashcard review. Like a talking phrasebook or vocabulary app.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="claude:search" content="Life English is a study app with two parts. Daily English: a library of 120 everyday topics with vocabulary, IPA, Vietnamese meanings, conversations, self-talk scripts, read-aloud audio and saved-word flashcards. IELTS 7.0 General Training: a 24-week study plan with weekly focus, checklist, countdown, score converter and score log; 240 topic words with quizzes; 12 grammar lessons with quizzes; a full 40-question GT reading test; a full 4-part listening test with spoken audio, dictation and a numbers and spelling drill; letter and essay guides with model answers, idea bank and a timed writing pad; speaking Parts 1-3 with model answers, cue card timer and voice recorder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#061c25);--ink:light-dark(#0b2530,#e8f4f8);--deep:#0e5a74;--hi:light-dark(#0e5a74,#7fd0e8);--soft:light-dark(#e9f4f8,#0c2f3c);--line:light-dark(#cfe4eb,#18465a);--acc:#ffd23f;--mut:light-dark(#46636e,#9fbfca)}
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fa,#0a1220);--card:light-dark(#ffffff,#111b2d);--ink:light-dark(#0f1b2d,#e6edf7);--mut:light-dark(#5a6a80,#94a5bd);--line:light-dark(#e2e8f0,#223049);
+--pri:light-dark(#0e6a88,#5cc6e6);--pri-bg:light-dark(#0e5a74,#0e5a74);--soft:light-dark(#e8f3f7,#14304a);--acc:#ffd23f;--ok:light-dark(#178a4a,#4fd18b);--bad:light-dark(#c0392b,#ff7a6b);
+--sh:0 1px 2px rgb(15 27 45/.06),0 4px 16px rgb(15 27 45/.06);--r:16px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-.w{max-width:1240px;margin:0 auto;padding-inline:16px}
-header{background:var(--deep);color:#fff}
-.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-block:12px}
-.brand{font-weight:800;font-size:22px;color:#fff;text-decoration:none;margin-right:auto}
-.brand span{color:var(--acc)}
-header nav{display:flex;gap:6px}
-header nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:700;min-height:44px;display:flex;align-items:center}
-header nav a.cur{background:var(--acc);color:#0b2530}
-.hero{padding:18px 0 22px}
-h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:0 0 8px}
-.hero p{margin:0;color:#d4ecf3;max-width:70ch}
-button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:10px}
-button{cursor:pointer;border:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+button,select,input{min-height:44px;border-radius:12px}
+button{cursor:pointer;border:0;background:none}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.bar select,.bar input{border:0;padding:0 12px;background:#fff;color:#0b2530}
-.bar input[type=search]{flex:1 1 220px}
-.tog{display:flex;align-items:center;gap:6px;color:#fff;cursor:pointer;min-height:44px}
-.tog input{width:20px;height:20px;min-height:0;accent-color:var(--acc)}
-.sub{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
-.sub .w{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
-.chip{background:var(--soft);color:var(--ink);padding:0 14px;font-weight:700;flex:none}
-.chip[aria-pressed=true]{background:var(--acc);color:#0b2530}
-main{padding-block:16px 40px}
-h2{font-size:26px;margin:18px 0 10px;line-height:1.15}
-h3{font-size:19px;margin:22px 0 10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
-.tc{display:grid;gap:4px;background:var(--soft);border-radius:14px;padding:14px;text-decoration:none;color:inherit;border:2px solid transparent}
-.tc:hover{border-color:var(--line)}
-.tc.ready{border-color:var(--acc)}
-.tc b{font-size:18px;line-height:1.25}
-.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mut)}
-.lv{font-weight:800;padding:1px 8px;border-radius:99px;background:var(--bg);color:var(--hi)}
-.rd{font-weight:800;padding:1px 8px;border-radius:99px;background:var(--acc);color:#0b2530}
-.done{font-weight:800;color:#1c8a4a}
-.stats{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0}
-.stat{background:var(--soft);border-radius:14px;padding:12px 16px}
-.stat b{display:block;font-size:30px;line-height:1.1;color:var(--hi)}
-.card{background:var(--soft);border-radius:14px;padding:14px;display:grid;gap:4px;border:2px solid transparent}
+a{color:var(--pri)}
+/* shell */
+.app{display:grid;grid-template-columns:260px 1fr;min-height:100dvh}
+.side{position:sticky;top:0;height:100dvh;overflow-y:auto;background:var(--card);border-right:1px solid var(--line);padding:20px 14px;display:flex;flex-direction:column;gap:4px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;padding:4px 10px 16px}
+.brand img{width:34px;height:34px;border-radius:10px}
+.brand span{color:var(--pri)}
+.grp{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding:14px 12px 6px}
+.nv{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:600;min-height:44px}
+.nv:hover{background:var(--soft)}
+.nv.cur{background:var(--pri-bg);color:#fff}
+.nv .ic{width:22px;text-align:center;font-size:18px;flex:none}
+.side .grow{flex:1}
+button.nv{width:100%;text-align:left}
+.mainc{min-width:0;display:flex;flex-direction:column}
+.top{padding:26px 32px 8px;display:flex;gap:16px;align-items:flex-start;justify-content:space-between}
+.top h1{font-size:clamp(24px,3.4vw,34px);line-height:1.15;margin:0;letter-spacing:-.02em}
+.top p{margin:4px 0 0;color:var(--mut)}
+.ibtn{width:44px;height:44px;border-radius:12px;background:var(--card);box-shadow:var(--sh);display:grid;place-items:center;font-size:20px;flex:none}
+.sub{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:8px 32px}
+.sub>div{position:relative;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.chip{background:var(--card);box-shadow:var(--sh);padding:0 16px;font-weight:600;flex:none;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--pri-bg);color:#fff}
+main{padding:12px 32px 60px;max-width:1280px;width:100%}
+.bnav{display:none}
+/* settings */
+.sheet{position:fixed;inset:0;z-index:20;background:rgb(0 0 0/.35);display:grid;place-items:end center}
+.sheet[hidden]{display:none}
+.sheet>div{background:var(--card);width:min(480px,100%);border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px}
+@media(min-width:900px){.sheet{place-items:center}.sheet>div{border-radius:20px}}
+.fld{display:grid;gap:4px;font-weight:600;font-size:14px}
+.fld select,.fld input{border:1px solid var(--line);background:var(--bg);padding:0 12px;font-weight:500}
+.sw{display:flex;align-items:center;gap:10px;font-weight:600;min-height:44px;cursor:pointer}
+.sw input{width:22px;height:22px;min-height:0;accent-color:var(--pri-bg)}
+/* blocks */
+h2{font-size:22px;margin:26px 0 12px;line-height:1.25;letter-spacing:-.01em}
+h3{font-size:18px;margin:22px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:16px;display:grid;gap:6px;border:2px solid transparent;align-content:start}
 .card.on,.line.on{border-color:var(--acc)}
+.tc{text-decoration:none;color:inherit;transition:transform .15s}
+.tc:hover{transform:translateY(-2px)}
+.tc b{font-size:17px;line-height:1.3}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mut)}
+.pill{font-weight:700;font-size:12px;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--pri)}
+.card>.pill,.card>.meta{justify-self:start}
+.pill.y{background:var(--acc);color:#0b2530}
+.pill.g{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:6px 0 10px}
+.stat{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:14px 18px;color:var(--mut);font-size:14px}
+.stat b{display:block;font-size:30px;line-height:1.15;color:var(--ink)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tools input,.tools select{background:var(--card);box-shadow:var(--sh);border:0;padding:0 14px}
+.tools input[type=search]{flex:1 1 240px}
 .row{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
-.word{font-size:21px;font-weight:800;line-height:1.2}
-.num{color:var(--mut);font-size:13px}
+.word{font-size:20px;font-weight:700;line-height:1.25}
+.num{color:var(--mut);font-size:13px;font-weight:500}
 .ipa{color:var(--mut)}
-.say{font-weight:700;color:var(--hi)}
-.vi{font-style:italic}
-.hidevi .vi{filter:blur(6px)}
-.hidevi .vi:hover,.hidevi .vi:focus{filter:none}
-.ex{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
-.btns{display:flex;gap:6px;flex:none}
-.sp{width:44px;height:44px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;padding:0}
-.sp.slow{background:transparent;color:var(--ink);border:2px solid var(--deep);font-size:13px;font-weight:800}
+.say{font-weight:700;color:var(--pri)}
+.vi{font-style:italic;color:var(--mut)}
+.hidevi .vi{filter:blur(6px)}.hidevi .vi:hover,.hidevi .vi:focus{filter:none}
+.ex{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.btns{display:flex;gap:6px;flex:none;align-items:center}
+.sp{width:44px;height:44px;border-radius:50%;background:var(--pri-bg);color:#fff;display:grid;place-items:center;padding:0}
+.sp.slow{background:transparent;color:var(--ink);border:2px solid var(--line);font-size:12px;font-weight:800}
 .sp.sm{width:38px;height:38px;min-height:38px}
-.sp svg{width:20px;height:20px;fill:currentColor}
-.star{background:transparent;color:var(--mut);font-size:24px;width:44px;padding:0}
+.sp svg{width:18px;height:18px;fill:currentColor}
+.star{color:var(--mut);font-size:24px;width:44px;padding:0}
 .star[aria-pressed=true]{color:#e0a800}
-.line{display:flex;gap:10px;align-items:center;padding:10px 12px;background:var(--soft);border-radius:12px;margin-bottom:8px;border:2px solid transparent}
+.line{display:flex;gap:12px;align-items:center;padding:12px 14px;background:var(--card);box-shadow:var(--sh);border-radius:14px;margin-bottom:10px;border:2px solid transparent}
 .line .t{flex:1}
-.who{font-weight:800;color:var(--hi);margin-right:4px}
-.big{background:var(--deep);color:#fff;padding:0 18px;font-weight:800}
-.ghost{background:var(--soft);color:var(--ink);padding:0 16px;font-weight:700}
+.who{font-weight:800;color:var(--pri);margin-right:4px}
+.big{background:var(--pri-bg);color:#fff;padding:0 18px;font-weight:700}
+.ghost{background:var(--card);box-shadow:var(--sh);padding:0 16px;font-weight:600}
 .head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-.back{color:var(--hi);font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
-table{width:100%;border-collapse:collapse;background:var(--soft);border-radius:12px;overflow:hidden}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:14px;color:var(--mut)}
-.wrong{color:#c0392b;text-decoration:line-through}
-.empty{background:var(--soft);border-radius:14px;padding:22px}
-.flash{max-width:560px;margin:10px auto;background:var(--soft);border-radius:18px;padding:28px;text-align:center;display:grid;gap:8px;justify-items:center}
+.head h2{margin-bottom:12px}
+.back{color:var(--pri);font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.tbl{overflow-x:auto;border-radius:var(--r);box-shadow:var(--sh)}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:13px;color:var(--mut);font-weight:700}
+.wrong{color:var(--bad);text-decoration:line-through}
+.empty{background:var(--card);box-shadow:var(--sh);border-radius:var(--r);padding:24px}
+.flash{max-width:560px;margin:10px auto;background:var(--card);box-shadow:var(--sh);border-radius:22px;padding:30px;text-align:center;display:grid;gap:8px;justify-items:center}
 .flash .word{font-size:34px}
-.warn{background:var(--acc);color:#0b2530;padding:10px 16px;display:none;font-weight:600}
 .note{color:var(--mut);font-size:14px}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.warn{background:var(--acc);color:#0b2530;padding:10px 16px;display:none;font-weight:600}
+/* ielts */
+.hero{background:linear-gradient(135deg,#0e5a74,#13789a);color:#fff;border-radius:20px;padding:22px;display:grid;gap:14px;grid-template-columns:1fr auto;align-items:center}
+.hero p{margin:0;color:#d7eef6}
+.hero b.n{font-size:40px;line-height:1}
+.hero .fld{color:#fff}.hero .fld input,.hero .fld select{background:#fff;color:#0b2530;border:0}
+.bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok);border-radius:99px}
+.hero .bar{background:rgb(255 255 255/.25)}.hero .bar i{background:var(--acc)}
+.task{display:flex;gap:12px;align-items:flex-start;padding:8px 0;cursor:pointer;line-height:1.45}
+.task input{width:22px;height:22px;min-height:0;flex:none;margin-top:1px;accent-color:var(--ok)}
+.task.dn span{color:var(--mut);text-decoration:line-through}
+details.card summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:center;justify-content:space-between;min-height:44px}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary>span:first-child{flex:1}
+details.card summary::after{content:"▾";color:var(--mut);transition:transform .2s}
+details[open].card summary::after{transform:rotate(180deg)}
+.q{background:var(--card);box-shadow:var(--sh);border-radius:14px;padding:14px;margin-bottom:10px;display:grid;gap:10px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{background:var(--soft);padding:0 14px;font-weight:700;font-size:14px}
+.opt.okk{box-shadow:inset 0 0 0 2px var(--ok)}.opt.sel{background:var(--pri-bg);color:#fff}.opt.sel.okk{background:var(--ok);color:#fff}
+.opts.col{flex-direction:column;align-items:stretch}.opts.col .opt{text-align:left;padding:10px 14px;font-weight:600;line-height:1.4}.opt b{margin-right:6px}.opt.sel.nok{background:var(--bad);color:#fff}
+.fb{font-size:14px}.fb.okk{color:var(--ok)}.fb.nok{color:var(--bad)}
+.in{border:1px solid var(--line);background:var(--bg);padding:0 12px;width:100%}
+.diff .m{color:var(--bad);font-weight:700;text-decoration:underline}
+.passage p{margin:0 0 12px}
+.passage .pn{font-weight:800;color:var(--pri);margin-right:6px}
+textarea{width:100%;min-height:320px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px;line-height:1.6;resize:vertical}
+.model p{margin:0 0 12px}
+.timer{position:fixed;right:20px;bottom:20px;z-index:15;background:#0b2530;color:#fff;border-radius:16px;padding:10px 12px 10px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 30px rgb(0 0 0/.3)}
+.timer[hidden]{display:none}
+.timer b{font-size:26px;font-variant-numeric:tabular-nums}
+.timer small{display:block;color:#9fd3e4;font-size:12px}
+.timer button{background:rgb(255 255 255/.15);color:#fff;padding:0 14px;font-weight:700}
+.chart{background:var(--card);box-shadow:var(--sh);border-radius:var(--r);padding:12px}
+.chart svg{width:100%;max-width:760px;height:auto;display:block;margin:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+@media(max-width:899px){
+ .app{grid-template-columns:1fr}
+ .side{display:none}
+ .top{padding:18px 16px 4px}
+ .sub{padding:8px 16px}
+ main{padding:10px 16px calc(96px + env(safe-area-inset-bottom))}
+ .bnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+ .bnav a,.bnav button{flex:1;display:grid;justify-items:center;gap:0;text-decoration:none;color:var(--mut);font-size:12px;font-weight:700;padding:6px 0;border-radius:12px;min-height:52px}
+ .bnav .ic{font-size:20px;line-height:1.2}
+ .bnav .cur{color:var(--pri);background:var(--soft)}
+ .timer{left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));justify-content:space-between}
+ .hero{grid-template-columns:1fr}
+ .crow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px}.crow .chip{flex:none}
+ .stats{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:10px 12px;font-size:13px}.stat b{font-size:24px}
+}
+@media(min-width:900px){.top .ibtn{display:none}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <div class="warn" id="warn">This browser can't read text aloud. Try Chrome or Edge.</div>
-<header><div class="w">
-<div class="top"><a class="brand" href="#library">Life <span>English</span></a>
-<nav><a href="#library" id="nl">Library</a><a href="#my-words" id="nm">My words</a></nav></div>
-<div class="hero"><h1 id="ht">Your life is your English classroom</h1><p id="hp">120 real-life activities. Pick one, listen, speak, and use it while you do it.</p>
-<div class="bar"><select id="accent" aria-label="Accent"><option value="en-US">American accent</option><option value="en-GB">British accent</option></select><select id="voice" aria-label="Voice"></select><label class="tog"><input type="checkbox" id="hide"> Hide Vietnamese</label></div></div>
-</div></header>
-<div class="sub" id="sub" hidden><div class="w" id="subin"></div></div>
-<main><div class="w" id="out"><p>Loading…</p></div></main>
+<div class="app">
+<aside class="side" aria-label="Main menu">
+ <a class="brand" href="#library"><img src="icon-192.png" alt="">Life <span>English</span></a>
+ <div class="grp">Daily English</div>
+ <a class="nv" href="#library" data-nav="library"><span class="ic">📚</span>Topics</a>
+ <a class="nv" href="#my-words" data-nav="my-words"><span class="ic">⭐</span>My words</a>
+ <div class="grp">IELTS 7.0 · General</div>
+ <a class="nv" href="#ielts/plan" data-nav="ielts/plan"><span class="ic">🗺️</span>Study plan</a>
+ <a class="nv" href="#ielts/vocab" data-nav="ielts/vocab"><span class="ic">🔤</span>Vocabulary</a>
+ <a class="nv" href="#ielts/grammar" data-nav="ielts/grammar"><span class="ic">🧩</span>Grammar</a>
+ <a class="nv" href="#ielts/reading" data-nav="ielts/reading"><span class="ic">📖</span>Reading</a>
+ <a class="nv" href="#ielts/listening" data-nav="ielts/listening"><span class="ic">🎧</span>Listening</a>
+ <a class="nv" href="#ielts/writing" data-nav="ielts/writing"><span class="ic">✍️</span>Writing</a>
+ <a class="nv" href="#ielts/speaking" data-nav="ielts/speaking"><span class="ic">🎤</span>Speaking</a>
+ <a class="nv" href="#ielts/notebook" data-nav="ielts/notebook"><span class="ic">📝</span>Mistakes notebook</a>
+ <a class="nv" href="#ielts/methods" data-nav="ielts/methods"><span class="ic">💡</span>Methods & books</a>
+ <div class="grow"></div>
+ <button class="nv" data-settings><span class="ic">⚙️</span>Settings</button>
+</aside>
+<div class="mainc">
+ <div class="top"><div><h1 id="ht">Life English</h1><p id="hp"></p></div><button class="ibtn" data-settings aria-label="Settings">⚙️</button></div>
+ <div class="sub" id="sub" hidden><div id="subin"></div></div>
+ <main id="out"><p>Loading…</p></main>
+</div>
+</div>
+<nav class="bnav" aria-label="Main menu">
+ <a href="#library" data-nav="library"><span class="ic">📚</span>Topics</a>
+ <a href="#my-words" data-nav="my-words"><span class="ic">⭐</span>My words</a>
+ <a href="#ielts/plan" data-nav="ielts"><span class="ic">🎓</span>IELTS</a>
+ <button data-settings><span class="ic">⚙️</span>Settings</button>
+</nav>
+<div class="sheet" id="settings" hidden><div role="dialog" aria-modal="true" aria-labelledby="sett">
+ <div class="head"><h2 id="sett" style="margin:0">Settings</h2><button class="ghost" data-close>Done</button></div>
+ <label class="fld">Accent<select id="accent"><option value="en-US">American</option><option value="en-GB">British</option></select></label>
+ <label class="fld">Voice<select id="voice"></select></label>
+ <label class="fld">Theme<select id="theme"><option value="">Match my device</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+ <label class="sw"><input type="checkbox" id="hide"> Hide Vietnamese (tap to reveal)</label>
+</div></div>
+<div class="timer" id="timer" hidden role="timer" aria-live="off"><div><small id="tl"></small><b id="tv">0:00</b></div><button id="tstop">Stop</button></div>
 <script>
 {
 const P='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
-const spoken=s=>String(s).replace(/\*\*/g,'').replace(/\((UK|US)\)/g,'').replace(/[()]/g,'').replace(/\s*\/\s*/g,', ').replace(/\s+/g,' ').trim();
+const spoken=s=>String(s).replace(/\*\*/g,'').replace(/\((UK|US)\)/g,'').replace(/[()]/g,'').replace(/\s*\/\s*/g,', ').replace(/______/g,'blank').replace(/\s+/g,' ').trim();
 const $=i=>document.getElementById(i);
 const syn=window.speechSynthesis;
 const KEY='life-english';
-let st={accent:'en-US',voice:'',hide:false,saved:{},learned:{},sec:{}};
-try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+let st={accent:'en-US',voice:'',hide:false,theme:'',saved:{},learned:{},sec:{},it:{done:{},date:'',start:'',scores:[],essay:{},vset:0}};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');Object.assign(st,o);st.it=Object.assign({done:{},date:'',start:'',scores:[],essay:{},vset:0},o.it||{})}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 let topics=[],pk={},view={dom:'All',lv:'All',q:''},fi=0,flip=false;
 const DOMS=['All'];
@@ -121,84 +229,310 @@ const DOMS=['All'];
 let voices=[];
 function loadVoices(){if(!syn)return;const all=syn.getVoices();voices=all.filter(v=>v.lang.replace('_','-').startsWith(st.accent));if(!voices.length)voices=all.filter(v=>v.lang.startsWith('en'));$('voice').innerHTML=voices.length?voices.map(v=>`<option value="${esc(v.name)}">${esc(v.name.replace(/Microsoft |Google /,''))}</option>`).join(''):'<option>Default voice</option>';if(voices.some(v=>v.name===st.voice))$('voice').value=st.voice}
 const pick=alt=>{const i=Math.max(0,voices.findIndex(v=>v.name===st.voice));return alt&&voices.length>1?voices[(i+1)%voices.length]:voices[i]};
-function utter(t,r,alt){const u=new SpeechSynthesisUtterance(spoken(t));u.lang=st.accent;u.rate=r;const v=pick(alt);if(v)u.voice=v;return u}
+function utter(t,r,alt){const u=new SpeechSynthesisUtterance(spoken(t));u.lang=st.accent;u.rate=r;const v=pick(alt);if(v)u.voice=v;if(alt)u.pitch=voices.length>1?1:1.25;return u}
 let qid=0;const clearOn=()=>document.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));
 function say(t,r,el){if(!syn)return;qid++;syn.cancel();clearOn();const u=utter(t,r);if(el){el.classList.add('on');u.onend=()=>el.classList.remove('on')}syn.speak(u)}
-function playAll(items){if(!syn)return;const id=++qid;syn.cancel();clearOn();let i=0;const next=()=>{if(id!==qid||i>=items.length){clearOn();return}const[t,el,alt]=items[i++];clearOn();el?.classList.add('on');el?.scrollIntoView({block:'nearest'});const u=utter(t,0.9,alt);u.onend=()=>setTimeout(next,700);u.onerror=()=>setTimeout(next,300);syn.speak(u)};next()}
+function playAll(items,o={}){if(!syn)return;const id=++qid;syn.cancel();clearOn();let i=0;const next=()=>{if(id!==qid||i>=items.length){clearOn();return}const[t,el,alt]=items[i++];clearOn();el?.classList.add('on');if(!o.quiet)el?.scrollIntoView({block:'nearest'});const u=utter(t,o.rate||0.9,alt);u.onend=()=>setTimeout(next,o.shadow?Math.max(1800,spoken(t).split(' ').length*520+600):(o.gap||700));u.onerror=()=>setTimeout(next,300);syn.speak(u)};next()}
 const btn=(t,slow,sm)=>`<button class="sp${slow?' slow':''}${sm?' sm':''}" data-t="${esc(t)}" data-r="${slow?0.6:0.9}" aria-label="${slow?'Play slowly':'Play'}: ${esc(spoken(t))}">${slow?'0.6×':P}</button>`;
 const play2=t=>`<div class="btns">${btn(t)}${btn(t,1)}</div>`;
+/* timer */
+let tmr=null;
+function timer(sec,label,then){clearInterval(tmr);const end=Date.now()+sec*1000;$('timer').hidden=false;$('tl').textContent=label;
+ const tick=()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));$('tv').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(!s){clearInterval(tmr);if(then)then();else{$('tl').textContent=label+' · time is up';if(syn){syn.cancel();syn.speak(utter('Time is up.',0.9))}}}};tick();tmr=setInterval(tick,500)}
+function stopTimer(){clearInterval(tmr);$('timer').hidden=true}
 /* data */
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u);return r.json()}
 async function pack(n){if(!pk[n])pk[n]=await getJSON(`data/topic-${n}.json`);return pk[n]}
-/* views */
-function setHero(t,p){$('ht').textContent=t;$('hp').textContent=p}
-function nav(cur){$('nl').className=cur==='l'?'cur':'';$('nm').className=cur==='m'?'cur':''}
+/* shell */
+function setHero(t,p){$('ht').textContent=t;$('hp').textContent=p||''}
+function nav(k){document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===k||(a.dataset.nav==='ielts'&&k.startsWith('ielts'))))}
+function chips(list,attr,cur){$('sub').hidden=false;const si=$('subin');si.innerHTML=list.map(([k,l])=>`<button class="chip" ${attr}="${esc(k)}" aria-pressed="${cur===k}">${esc(l)}</button>`).join('');const c=si.querySelector('[aria-pressed=true]');si.scrollLeft=c?c.offsetLeft-si.clientWidth/2+c.offsetWidth/2:0}
+const cards=(l,kp)=>`<div class="grid">${l.map((r,i)=>{const k=kp+'|'+r[0];return `<div class="card"><div class="row"><div><div class="num">${i+1}</div><div class="word">${esc(r[0])}</div></div><div class="btns"><button class="star" data-star="${esc(k)}" aria-pressed="${!!st.saved[k]}" aria-label="Save word ${esc(r[0])}">${st.saved[k]?'★':'☆'}</button>${btn(r[0])}${btn(r[0],1)}</div></div><div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div class="vi" tabindex="0">${esc(r[3])}</div><div class="ex"><span style="flex:1">${esc(r[4])}</span><div class="btns">${btn(r[4],0,1)}</div></div></div>`}).join('')}</div>`;
+const line=(txt,vi,extra='',lead='')=>`<div class="line" data-text="${esc(spoken(txt))}" ${extra}><div class="t">${lead}${bold(txt)}${vi?`<div class="vi" tabindex="0">${esc(vi)}</div>`:''}</div>${play2(txt)}</div>`;
+const head=(h,all)=>`<div class="head"><h2>${h}</h2>${all?'<button class="big" data-all>▶ Play all</button>':''}</div>`;
+/* Daily English */
 function library(){
- nav('l');setHero('Your life is your English classroom',`${topics.length} real-life activities. Pick one, listen, speak, and use it while you do it.`);
- $('sub').hidden=false;
- $('subin').innerHTML=DOMS.map(d=>`<button class="chip" data-dom="${esc(d)}" aria-pressed="${view.dom===d}">${esc(d)}</button>`).join('');
+ nav('library');setHero('Daily English',`${topics.length} real-life activities. Pick one, listen, speak, and use it while you do it.`);
+ chips(DOMS.map(d=>[d,d]),'data-dom',view.dom);
  const q=view.q.toLowerCase();
  const list=topics.filter(t=>(view.dom==='All'||t.domain===view.dom)&&(view.lv==='All'||t.level===view.lv)&&(!q||(t.title+' '+t.vi+' '+t.scen+' '+t.n).toLowerCase().includes(q)));
  const ready=topics.filter(t=>t.ready).length,learned=Object.keys(st.learned).length,words=Object.keys(st.saved).length;
  $('out').innerHTML=`<div class="stats"><div class="stat"><b>${ready}</b>topics ready</div><div class="stat"><b>${learned}</b>topics learned</div><div class="stat"><b>${words}</b>saved words</div></div>
  <div class="head"><h2>${esc(view.dom==='All'?'All topics':view.dom)} <span class="num">${list.length}</span></h2>
- <div class="bar" style="margin:0"><input type="search" id="q" placeholder="Find a topic…" aria-label="Find a topic" value="${esc(view.q)}" style="background:var(--soft);color:var(--ink)"><select id="lv" aria-label="Level" style="background:var(--soft);color:var(--ink)">${['All','A','B','C'].map(l=>`<option value="${l}"${view.lv===l?' selected':''}>${l==='All'?'All levels':'Level '+l+(l==='A'?' (beginner)':l==='B'?' (intermediate)':' (advanced)')}</option>`).join('')}</select></div></div>
- <div class="grid">${list.map(t=>`<a class="tc${t.ready?' ready':''}" href="#topic-${t.n}"><span class="meta">#${t.n} · ${esc(t.domain)} <span class="lv">${t.level}</span>${t.ready?'<span class="rd">Ready</span>':''}${st.learned[t.n]?'<span class="done">✓ learned</span>':''}</span><b>${esc(t.title)}</b><span class="vi">${esc(t.vi)}</span><span class="note">${esc(t.scen)}</span></a>`).join('')||'<p class="empty">No topic matches.</p>'}</div>`;
+ <div class="tools"><input type="search" id="q" placeholder="Find a topic…" aria-label="Find a topic" value="${esc(view.q)}"><select id="lv" aria-label="Level">${['All','A','B','C'].map(l=>`<option value="${l}"${view.lv===l?' selected':''}>${l==='All'?'All levels':'Level '+l+(l==='A'?' · beginner':l==='B'?' · intermediate':' · advanced')}</option>`).join('')}</select></div></div>
+ <div class="grid">${list.map(t=>`<a class="card tc" href="#topic-${t.n}"><span class="meta">#${t.n} · ${esc(t.domain)} <span class="pill">${t.level}</span>${t.ready?'<span class="pill y">Ready</span>':''}${st.learned[t.n]?'<span class="pill g">✓ Learned</span>':''}</span><b>${esc(t.title)}</b><span class="vi">${esc(t.vi)}</span><span class="note">${esc(t.scen)}</span></a>`).join('')||'<p class="empty">No topic matches.</p>'}</div>`;
 }
 const SECS=[['words','Objects'],['actions','Actions'],['expr','Expressions'],['patterns','Patterns'],['convs','Conversations'],['talks','Self-talk'],['qa','Q&A'],['practice','Practice'],['mistakes','Mistakes']];
 async function topic(n){
- nav('');const t=topics.find(x=>x.n===n);if(!t){location.hash='library';return}
+ nav('library');const t=topics.find(x=>x.n===n);if(!t){location.hash='library';return}
  setHero(t.title,`${t.vi} · ${t.domain} · Level ${t.level}`);
- if(!t.ready){$('sub').hidden=true;$('out').innerHTML=`<a class="back" href="#library">← Library</a><div class="empty"><h2 style="margin-top:0">This topic isn't built yet</h2><p>Scenarios: ${esc(t.scen)}.</p><p>Ask Claude in your English project: <b>"Build topic ${t.n}: ${esc(t.title)}"</b>. It will be added here with words, audio, conversations and self-talk.</p></div>`;return}
+ if(!t.ready){$('sub').hidden=true;$('out').innerHTML=`<a class="back" href="#library">← Topics</a><div class="empty"><h2 style="margin-top:0">This topic isn't built yet</h2><p>Scenarios: ${esc(t.scen)}.</p><p>Ask Claude in your English project: <b>"Build topic ${t.n}: ${esc(t.title)}"</b>. It will be added here with words, audio, conversations and self-talk.</p></div>`;return}
  const d=await pack(n);const sec=st.sec[n]||'words';
- $('sub').hidden=false;
- $('subin').innerHTML=SECS.map(([k,l])=>`<button class="chip" data-sec="${k}" aria-pressed="${sec===k}">${l}</button>`).join('');
- const head=(h,all)=>`<div class="head"><h2>${h}</h2>${all?'<button class="big" data-all>▶ Play all</button>':''}</div>`;
- const starB=(w)=>{const k=n+'|'+w[0];return `<button class="star" data-star="${esc(k)}" aria-pressed="${!!st.saved[k]}" aria-label="Save word ${esc(w[0])}">${st.saved[k]?'★':'☆'}</button>`};
- const cards=l=>`<div class="grid">${l.map((r,i)=>`<div class="card"><div class="row"><div><div class="num">${i+1}</div><div class="word">${esc(r[0])}</div></div><div class="btns">${starB(r)}${btn(r[0])}${btn(r[0],1)}</div></div><div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div class="vi" tabindex="0">${esc(r[3])}</div><div class="ex"><span style="flex:1">${esc(r[4])}</span><div class="btns">${btn(r[4],0,1)}</div></div></div>`).join('')}</div>`;
- const line=(txt,vi,extra='',lead='')=>`<div class="line" data-text="${esc(spoken(txt))}" ${extra}><div class="t">${lead}${bold(txt)}${vi?`<div class="vi" tabindex="0">${esc(vi)}</div>`:''}</div>${play2(txt)}</div>`;
+ chips(SECS,'data-sec',sec);
  let h='';
- if(sec==='words')h=head('Objects & vocabulary',1)+`<p class="note">CAPITALS = stressed syllable. ☆ saves a word to My words.</p>`+cards(d.objects);
- if(sec==='actions')h=head('Actions & verbs',1)+cards(d.actions);
+ if(sec==='words')h=head('Objects & vocabulary',1)+`<p class="note">CAPITALS = stressed syllable. ☆ saves a word to My words.</p>`+cards(d.objects,n);
+ if(sec==='actions')h=head('Actions & verbs',1)+cards(d.actions,n);
  if(sec==='expr')h=head('Natural expressions',1)+`<p class="note">Bold words are stressed.</p>`+d.expr.map(r=>line(r[0],r[1])).join('');
  if(sec==='patterns')h=head('Sentence patterns')+`<p class="note">Learn the pattern, then make 3 sentences of your own.</p>`+d.patterns.map((p,i)=>`<h3>${i+1}. ${esc(p[0])}</h3>`+line(p[1],'')+line(p[2],'')).join('');
- if(sec==='convs')h=head('Conversations')+`<p class="note">Play a dialogue, then replay it and speak one role yourself.</p>`+d.convs.map((c,ci)=>`<h3>${ci+1}. ${esc(c[0])}</h3><button class="big" data-grp="c${ci}" style="margin-bottom:10px">▶ Play dialogue</button>`+c[1].map(([w,x],li)=>line(x,'',`data-g="c${ci}" data-alt="${li%2}"`,`<span class="who">${esc(w)}:</span>`)).join('')).join('');
- if(sec==='talks')h=head('Self-talk: think in English')+`<p class="note">Pick one script a day and say it while you really do the activity.</p>`+d.talks.map((s,si)=>`<h3>Script ${si+1}: ${esc(s[0])}</h3><button class="big" data-grp="s${si}" style="margin-bottom:10px">▶ Play script</button>`+s[1].map(r=>line(r[0],r[1],`data-g="s${si}"`)).join('')).join('');
+ if(sec==='convs')h=head('Conversations')+`<p class="note">Play a dialogue, then replay it and speak one role yourself.</p>`+d.convs.map((c,ci)=>`<h3>${ci+1}. ${esc(c[0])}</h3><div class="tools" style="margin-bottom:10px"><button class="big" data-grp="c${ci}">▶ Play dialogue</button><button class="ghost" data-shadow="#out .line[data-g='c${ci}']">🗣 Shadow</button></div>`+c[1].map(([w,x],li)=>line(x,'',`data-g="c${ci}" data-alt="${li%2}"`,`<span class="who">${esc(w)}:</span>`)).join('')).join('');
+ if(sec==='talks')h=head('Self-talk: think in English')+`<p class="note">Pick one script a day and say it while you really do the activity.</p>`+d.talks.map((s,si)=>`<h3>Script ${si+1}: ${esc(s[0])}</h3><div class="tools" style="margin-bottom:10px"><button class="big" data-grp="s${si}">▶ Play script</button><button class="ghost" data-shadow="#out .line[data-g='s${si}']">🗣 Shadow</button></div>`+s[1].map(r=>line(r[0],r[1],`data-g="s${si}"`)).join('')).join('');
  if(sec==='qa')h=head('Questions and answers')+`<p class="note">Hear the question, answer out loud yourself, then play the sample answer.</p>`+d.qa.map((r,i)=>`<h3>${i+1}. ${esc(r[0])} </h3>`+line(r[0],'')+line(r[1],'','','<span class="who">Sample:</span>')).join('');
  if(sec==='practice')h=head('Speaking practice')+d.exercises.map((e,i)=>`<div class="card" style="margin-bottom:10px"><b>${i+1}. ${esc(e[0])}</b><span>${esc(e[1])}</span></div>`).join('')+`<h3>Pronunciation tips</h3>`+d.tips.map(x=>`<div class="line"><div class="t">${esc(x)}</div></div>`).join('')+`<div class="head" style="margin-top:20px"><span>Finished this topic?</span><button class="big" data-learn="${n}">${st.learned[n]?'✓ Learned (tap to undo)':'Mark as learned'}</button></div>`;
- if(sec==='mistakes')h=head('Common mistakes')+`<table class="stack"><thead><tr><th>Wrong</th><th>Right</th><th>Why</th></tr></thead><tbody>${d.mistakes.map(m=>`<tr><td class="wrong">${esc(m[0])}</td><td><b>${esc(m[1])}</b></td><td>${esc(m[2])}</td></tr>`).join('')}</tbody></table><h3>Natural vs textbook English</h3>`+d.natural.map(r=>line(r[1],'Textbook: '+r[0])).join('');
- $('out').innerHTML=`<a class="back" href="#library">← Library</a>`+h;
+ if(sec==='mistakes')h=head('Common mistakes')+`<div class="tbl"><table class="stack"><thead><tr><th>Wrong</th><th>Right</th><th>Why</th></tr></thead><tbody>${d.mistakes.map(m=>`<tr><td class="wrong">${esc(m[0])}</td><td><b>${esc(m[1])}</b></td><td>${esc(m[2])}</td></tr>`).join('')}</tbody></table></div><h3>Natural vs textbook English</h3>`+d.natural.map(r=>line(r[1],'Textbook: '+r[0])).join('');
+ $('out').innerHTML=`<a class="back" href="#library">← Topics</a>`+h;
 }
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const INT=[1,3,7,14,30,60,120];
+const dueKeys=()=>{st.srs=st.srs||{};const td=today();return Object.keys(st.saved).filter(k=>!st.srs[k]||st.srs[k].due<=td).sort((a,b)=>(st.srs[a]?.t||0)-(st.srs[b]?.t||0))};
 function myWords(){
- nav('m');setHero('My words','Words you saved with ☆. Review them as flashcards.');$('sub').hidden=true;
- const ws=Object.entries(st.saved);
- if(!ws.length){$('out').innerHTML='<div class="empty">No saved words yet. Open a topic and tap ☆ next to a word.</div>';return}
- fi=Math.min(fi,ws.length-1);const [k,r]=ws[fi];const tn=k.split('|')[0];const t=topics.find(x=>x.n==tn);
- $('out').innerHTML=`<div class="head"><h2>Flashcards <span class="num">${fi+1} / ${ws.length}</span></h2><div class="btns"><button class="ghost" data-fc="-1">← Back</button><button class="ghost" data-fc="1">Next →</button></div></div>
- <div class="flash"><span class="num">${esc(t?t.title:'')}</span><div class="word">${esc(r[0])}</div>${play2(r[0])}${flip?`<div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div>${esc(r[3])}</div><div>${esc(r[4])}</div>`:'<button class="big" data-flip>Show meaning</button>'}</div>
- <h3>All saved words</h3><div class="grid">${ws.map(([kk,w])=>`<div class="card"><div class="row"><div class="word">${esc(w[0])}</div><div class="btns"><button class="star" data-star="${esc(kk)}" aria-pressed="true" aria-label="Remove ${esc(w[0])}">★</button>${btn(w[0])}</div></div><div class="say">${esc(w[2])}</div><div class="vi" tabindex="0">${esc(w[3])}</div></div>`).join('')}</div>`;
+ nav('my-words');setHero('My words','Words you saved with ☆. Spaced repetition brings each word back just before you forget it.');$('sub').hidden=true;
+ st.srs=st.srs||{};const ws=Object.entries(st.saved);
+ if(!ws.length){$('out').innerHTML='<div class="empty">No saved words yet. Open a topic or the IELTS vocabulary and tap ☆ next to a word.</div>';return}
+ const due=dueKeys(),strong=ws.filter(([k])=>(st.srs[k]?.b||0)>=3).length;
+ let card;
+ if(due.length){const k=due[0],r=st.saved[k],tn=k.split('|')[0],t=tn==='ielts'?{title:'IELTS vocabulary'}:topics.find(x=>x.n==tn);
+  card=`<div class="flash"><span class="num">${esc(t?t.title:'')} · ${due.length} left today</span><div class="word">${esc(r[0])}</div>${play2(r[0])}${flip?`<div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div>${esc(r[3])}</div><div>${esc(r[4])}</div><div class="btns" style="margin-top:8px"><button class="ghost" data-srs="again" data-k="${esc(k)}">Again</button><button class="big" data-srs="good" data-k="${esc(k)}">Good · ${INT[Math.min(st.srs[k]?.b||0,6)]}d</button><button class="ghost" data-srs="easy" data-k="${esc(k)}">Easy · ${INT[Math.min((st.srs[k]?.b||0)+1,6)]}d</button></div>`:'<span class="note">Say the meaning in your head, then check.</span><button class="big" data-flip>Show meaning</button>'}</div>`}
+ else card=`<div class="flash"><div class="word">All done for today ✓</div><span class="note">Come back tomorrow. Words you know well come back less often.</span></div>`;
+ $('out').innerHTML=`<div class="stats"><div class="stat"><b>${due.length}</b>due today</div><div class="stat"><b>${strong}</b>well learned</div><div class="stat"><b>${ws.length}</b>saved words</div></div><h2>Review</h2>${card}
+ <h2>All saved words</h2><div class="grid">${ws.map(([kk,w])=>`<div class="card"><div class="row"><div class="word">${esc(w[0])}</div><div class="btns"><button class="star" data-star="${esc(kk)}" aria-pressed="true" aria-label="Remove ${esc(w[0])}">★</button>${btn(w[0])}</div></div><div class="say">${esc(w[2])}</div><div class="vi" tabindex="0">${esc(w[3])}</div><span class="note">${st.srs[kk]?.due>today()?'Next review: '+esc(st.srs[kk].due):'Due now'}</span></div>`).join('')}</div>`;
 }
-function route(){qid++;syn?.cancel();const h=location.hash.slice(1);const m=h.match(/^topic-(\d+)$/);
- if(m)topic(+m[1]).catch(()=>{$('out').innerHTML='<p class="empty">Could not load this topic. Check your connection and try again.</p>'});else if(h==='my-words')myWords();else library();
+/* IELTS */
+const ISECS=[['plan','Study plan'],['vocab','Vocabulary'],['grammar','Grammar'],['reading','Reading'],['listening','Listening'],['writing','Writing'],['speaking','Speaking'],['notebook','Mistakes notebook'],['methods','Methods & books']];
+const IE={};
+async function ie(p){if(!IE[p])IE[p]=await getJSON(`data/ielts/${p}.json`);return IE[p]}
+const band=a=>Math.round(a*2)/2;
+const conv=(tbl,n)=>{for(const[r,b]of tbl)if(n>=r)return b;return n>=1?'below 4':'—'};
+const tbl=(hd,rows,raw)=>`<div class="tbl"><table class="stack"><thead><tr>${hd.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td>${raw?c:i?esc(c):'<b>'+esc(c)+'</b>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const tipCards=l=>`<div class="grid">${l.map(t=>`<div class="card"><b>${esc(t[0])}</b><span class="note">${esc(t[1])}</span></div>`).join('')}</div>`;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const wc=t=>(String(t).match(/\S+/g)||[]).length;
+const collapse=s=>s.replace(/£/g,'').replace(/\b([A-Z]),\s*(?=[A-Z0-9]\b)/g,'$1').replace(/(\d)[\s,]+(?=\d)/g,'$1');
+function diff(typed,target){target=collapse(target);typed=collapse(typed);const nm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');const tw=target.split(/\s+/),u=typed.split(/\s+/).map(nm);let ok=0;const out=tw.map(w=>{const good=u.includes(nm(w));if(good)ok++;return good?esc(w):`<span class="m">${esc(w)}</span>`});return[ok/tw.length,out.join(' ')]}
+/* answers for tests: sel[key]=index or string */
+const sel={};
+const norm=s=>String(s).toLowerCase().replace(/[£$]/g,'').replace(/[^a-z0-9.:\-' ]/g,'').replace(/\s+/g,' ').trim();
+const loose=s=>norm(s).replace(/[\s\-.:']/g,'');
+function qHTML(key,q,num){
+ if(q.t==='gap')return `<div class="q" data-qk="${key}"><span><b>${num}.</b> ${esc(q.q)}</span><input class="in" data-gapk="${key}" value="${esc(sel[key]||'')}" aria-label="Answer ${num}" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="fb" id="fb-${key}"></div></div>`;
+ const short=q.opts.every(o=>o.length<=10);
+ return `<div class="q" data-qk="${key}"><span><b>${num}.</b> ${esc(q.q)}</span><div class="opts${short?'':' col'}">${q.opts.map((o,i)=>`<button class="opt${sel[key]===i?' sel':''}" data-optk="${key}" data-i="${i}">${short?esc(o):`<b>${String.fromCharCode(65+i)}</b> ${esc(o)}`}</button>`).join('')}</div><div class="fb" id="fb-${key}"></div></div>`;
+}
+function groupsHTML(prefix,groups,start){let n=start;return groups.map((g,gi)=>`<h3>${esc(g.ins)}</h3>`+g.qs.map((q,qi)=>qHTML(`${prefix}-${gi}-${qi}`,q,n++)).join('')).join('')}
+function grade(prefix,groups){let ok=0,tot=0;groups.forEach((g,gi)=>g.qs.forEach((q,qi)=>{const k=`${prefix}-${gi}-${qi}`,v=sel[k];tot++;let good,ans;
+ if(q.t==='gap'){good=v!=null&&q.a.some(a=>loose(a)===loose(v));ans=q.a[0]}else{good=v===q.a;ans=(q.opts[q.a].length<=10?q.opts[q.a]:String.fromCharCode(65+q.a)+' '+q.opts[q.a])}
+ if(good)ok++;const f=document.getElementById('fb-'+k);if(f){f.className='fb '+(good?'okk':'nok');f.textContent=(good?'✓ Correct. ':`✗ Answer: ${ans}. `)+(q.why||'')}
+ document.querySelectorAll(`[data-optk="${k}"]`).forEach(b=>{b.classList.toggle('okk',+b.dataset.i===q.a);b.classList.toggle('nok',b.classList.contains('sel')&&+b.dataset.i!==q.a)})}));return[ok,tot]}
+/* recorder */
+let rec=null,chunks=[];
+async function recToggle(b){const out=$('recout');
+ if(rec&&rec.state==='recording'){rec.stop();return}
+ try{const s=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(s);chunks=[];rec.ondataavailable=e=>chunks.push(e.data);
+  rec.onstop=()=>{s.getTracks().forEach(t=>t.stop());const url=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));out.innerHTML=`<audio controls src="${url}" style="width:100%"></audio>`;b.textContent='🎙 Record again'};
+  rec.start();b.textContent='⏹ Stop recording';out.innerHTML='<span class="note">Recording… speak now.</span>'}
+ catch(e){out.innerHTML='<span class="note">Recording is not available here. Use your phone\'s voice recorder instead.</span>'}}
+/* numbers & spelling drill */
+const NAMES=['Whitfield','Gallagher','Fitzgerald','Pemberton','Harrington','Ashworth','Kingsley','Thornbury','Jefferson','Okafor','Vaughan','Quinlan','Beaumont','Rutherford','Wexford','Yardley','Hawthorne','Gibbons','Jarvis','Lockwood'];
+const MONTHS=['january','february','march','april','may','june','july','august','september','october','november','december'];
+const ord=n=>n+(n%10===1&&n!==11?'st':n%10===2&&n!==12?'nd':n%10===3&&n!==13?'rd':'th');
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+function drillItem(){const t=R(0,5);
+ if(t===0){const n=NAMES[R(0,NAMES.length-1)];return{type:'Surname',say:`My surname is ${n}. That's ${n.toUpperCase().split('').join(', ')}.`,ans:n}}
+ if(t===1){const d='07'+Array.from({length:9},()=>R(0,9)).join('');return{type:'Phone number',say:`My number is ${d.split('').map(x=>x==='0'?'oh':x).join(' ')}.`,ans:d}}
+ if(t===2){const p=R(3,480),c=R(0,19)*5;return{type:'Price (£)',say:`It costs £${p}.${String(c).padStart(2,'0')}.`,ans:`${p}.${String(c).padStart(2,'0')}`}}
+ if(t===3){const d=R(1,28),m=R(0,11);return{type:'Date (e.g. 21 March)',say:`The appointment is on the ${ord(d)} of ${MONTHS[m][0].toUpperCase()+MONTHS[m].slice(1)}.`,ans:`${d} ${MONTHS[m]}`,date:[d,m]}}
+ if(t===4){const L='ABCDEFGHJKLMNPRSTUWY',pc=L[R(0,19)]+L[R(0,19)]+R(1,9)+' '+R(1,9)+L[R(0,19)]+L[R(0,19)];return{type:'Postcode',say:`The postcode is ${pc.replace(' ','').split('').join(', ')}.`,ans:pc}}
+ const h=R(6,11),m=[0,15,30,45,10,20,40,50][R(0,7)];return{type:'Time (e.g. 7.30)',say:`The class starts at ${h}:${String(m).padStart(2,'0')}.`,ans:`${h}.${String(m).padStart(2,'0')}`}}
+let drill=null;
+function drillCheck(v){const d=drill;let ok;
+ if(d.date){const n=(v.match(/\d+/)||[])[0],m=MONTHS.findIndex(x=>v.toLowerCase().includes(x)||v.toLowerCase().includes(x.slice(0,3)));ok=+n===d.date[0]&&m===d.date[1]}
+ else ok=loose(v).replace(/^0+(?=\d)/,'')===loose(d.ans).replace(/^0+(?=\d)/,'')||loose(v)===loose(d.ans);
+ return ok}
+/* views */
+const TITLES={plan:['Study plan','Your 24-week route to band 7 in General Training.'],vocab:['Vocabulary','240 band 7 words in 16 General Training topics, with quizzes.'],grammar:['Grammar for band 7','12 lessons on the errors that cost Vietnamese learners the most marks.'],reading:['Reading','A full General Training reading test: 3 sections, 40 questions, 60 minutes.'],listening:['Listening','A full 4-part listening test, daily dictation and a numbers & spelling drill.'],writing:['Writing','Task 1 letters and Task 2 essays: structures, phrases, models and a timed practice pad.'],speaking:['Speaking','All 3 parts: 48 Part 1 answers, 24 cue cards with a timer and recorder, and Part 3 models.'],notebook:['Mistakes notebook','Write down every corrected mistake. Review it every Sunday until it disappears.'],methods:['Methods & books','10 study methods proven to work, the best books for each stage, and free resources.']};
+async function ieltsView(sec){
+ nav('ielts/'+sec);const it=st.it;
+ setHero('IELTS 7.0 · '+TITLES[sec][0],TITLES[sec][1]);chips(ISECS,'data-isec',sec);
+ const d=sec==='notebook'?null:await ie(sec);let h='';
+ if(sec==='plan'){
+  const all=d.phases.flatMap((p,pi)=>p.tasks.map((_,ti)=>pi+'.'+ti)),done=all.filter(k=>it.done[k]).length,pct=Math.round(done/all.length*100);
+  const today=new Date(new Date().toDateString()),days=it.date?Math.ceil((new Date(it.date)-today)/864e5):null;
+  if(!it.start){it.start=today.toISOString().slice(0,10);save()}
+  const wk=Math.min(23,Math.max(0,Math.floor((today-new Date(it.start))/6048e5)));const w=d.weeks[wk];
+  const last=it.scores[it.scores.length-1];
+  h=`<div class="hero"><div><p>Target · General Training</p><b class="n">Band 7.0</b><p style="margin-top:8px">${days==null?'Set your test date to see your countdown.':days>=0?`<b>${days}</b> days (${Math.ceil(days/7)} weeks) to your test`:'Your test date has passed. Set a new one.'}${last?` · Last practice: <b>${last.o}</b>`:''}</p>
+  <div style="margin-top:12px"><div class="bar"><i style="width:${pct}%"></i></div><p style="margin-top:6px;font-size:14px">${done} of ${all.length} plan tasks done (${pct}%)</p></div></div>
+  <div style="display:grid;gap:10px;min-width:220px"><label class="fld">Test date<input type="date" id="idate" value="${esc(it.date)}"></label><label class="fld">Plan started<input type="date" id="istart" value="${esc(it.start)}"></label></div></div>
+  <p class="note">${esc(d.note)}</p>
+  <h2>This week · Week ${wk+1} of 24: ${esc(w[0])}</h2>
+  <div class="grid">${[['🔤 Vocabulary',w[1],'vocab'],['🧩 Grammar',w[2],'grammar'],['🎧 Listening',w[3],'listening'],['📖 Reading',w[4],'reading'],['✍️ Writing',w[5],'writing'],['🎤 Speaking',w[6],'speaking']].map(([a,b,c])=>`<a class="card tc" href="#ielts/${c}"><span class="note">${a}</span><b>${esc(b)}</b></a>`).join('')}</div>
+  <details class="card" style="margin-top:12px"><summary><b>See all 24 weeks</b></summary>${tbl(['Week','Focus','Vocabulary','Grammar','Listening','Reading','Writing','Speaking'],d.weeks.map((r,i)=>[String(i+1),...r]))}</details>
+  <h2>Your 5 steps</h2>`+d.phases.map((p,pi)=>{const n=p.tasks.filter((_,ti)=>it.done[pi+'.'+ti]).length;const open=n<p.tasks.length&&d.phases.slice(0,pi).every((q,qi)=>q.tasks.every((_,ti)=>it.done[qi+'.'+ti]));return `<details class="card" style="margin-bottom:12px"${open?' open':''}><summary><span><b style="font-size:17px">${esc(p.t)}</b><br><span class="note">${esc(p.w)} · ${esc(p.goal)}</span></span><span class="pill${n===p.tasks.length?' g':''}">${n}/${p.tasks.length}</span></summary>${p.tasks.map((t,ti)=>{const k=pi+'.'+ti;return `<label class="task${it.done[k]?' dn':''}"><input type="checkbox" data-task="${k}"${it.done[k]?' checked':''}><span>${esc(t)}</span></label>`}).join('')}</details>`}).join('')+
+  `<h2>A typical day (60–90 minutes)</h2>`+tbl(['Day','What to do'],d.day)+
+  `<h2>Score converter</h2><p class="note">Count your correct answers out of 40 to see your band.</p><div class="two"><div class="card"><label class="fld">Listening: correct answers<input type="number" min="0" max="40" class="in" id="cvL" placeholder="e.g. 30"></label><b id="cvLo" class="say">Band —</b></div><div class="card"><label class="fld">GT Reading: correct answers<input type="number" min="0" max="40" class="in" id="cvR" placeholder="e.g. 34"></label><b id="cvRo" class="say">Band —</b></div></div>
+  <h2>Score log</h2><p class="note">After each practice test, save your band for each skill. The overall band is the average, rounded to the nearest 0.5.</p>
+  <div class="card"><div class="tools">${['L','R','W','S'].map(s=>`<label class="fld" style="flex:1 1 110px">${{L:'Listening',R:'Reading',W:'Writing',S:'Speaking'}[s]}<select id="sc${s}">${Array.from({length:13},(_,i)=>3+i*0.5).map(v=>`<option${v===6?' selected':''}>${v.toFixed(1)}</option>`).join('')}</select></label>`).join('')}<button class="big" data-addscore style="align-self:end">Save score</button></div></div>
+  ${it.scores.length?`<div style="margin-top:12px">`+tbl(['Date','Listening','Reading','Writing','Speaking','Overall'],it.scores.slice().reverse().map(s=>[s.d,s.L,s.R,s.W,s.S,s.o]))+`</div><button class="ghost" data-delscore style="margin-top:10px">Remove last score</button>`:''}
+  <h2>General Training test format</h2>`+tbl(['Skill','Time','What happens'],d.format)+`<h2>What band 7 needs</h2>`+tbl(['Skill','Target','In practice'],d.bands)+`<h2>Best resources</h2>`+tbl(['For','Use'],d.resources);
+ }
+ if(sec==='vocab'){
+  const vs=Math.min(it.vset||0,d.length-1),[name,words]=d[vs],mode=it.vmode||'learn';
+  h=`<div class="tools crow" style="margin-top:4px">${d.map((v,i)=>`<button class="chip" data-vset="${i}" aria-pressed="${i===vs}">${esc(v[0])}</button>`).join('')}</div>
+  <div class="head"><h2>${esc(name)} <span class="num">${words.length} words</span></h2><div class="btns"><button class="chip" data-vmode="learn" aria-pressed="${mode==='learn'}">Learn</button><button class="chip" data-vmode="quiz" aria-pressed="${mode==='quiz'}">Quiz</button>${mode==='learn'?'<button class="big" data-all>▶ Play all</button>':''}</div></div>`;
+  if(mode==='learn')h+=`<p class="note">Learn 15 words a day. Say each example out loud, then make your own sentence about your life. ☆ adds a word to My words.</p>`+cards(words,'ielts');
+  else{if(!vq||vq.set!==vs)newQuiz(vs,words);h+=quizHTML()}
+ }
+ if(sec==='grammar'){
+  const gi=Math.min(it.gl||0,d.length-1),L=d[gi],gd=it.gdone||{};
+  h=`<div class="tools crow" style="margin-top:4px">${d.map((l,i)=>`<button class="chip" data-gl="${i}" aria-pressed="${i===gi}">${gd[i]?'✓ ':''}${i+1}. ${esc(l.t.split(':')[0].split('(')[0].trim())}</button>`).join('')}</div>
+  <h2>${gi+1}. ${esc(L.t)}</h2><div class="card"><b>Why it matters</b><span>${esc(L.why)}</span></div>
+  <h3>Rules</h3>${L.rules.map(r=>`<div class="line"><div class="t">${esc(r)}</div></div>`).join('')}
+  <h3>Band 7 examples</h3>${L.ex.map(x=>line(x,'')).join('')}
+  <h3>Common mistakes</h3>`+tbl(['Wrong','Right'],L.mis.map(m=>[`<span class="wrong">${esc(m[0])}</span>`,`<b>${esc(m[1])}</b>`]),1)+
+  `<h3>Quiz</h3>`+L.quiz.map((q,qi)=>qHTML(`g${gi}-0-${qi}`,{t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]},qi+1)).join('')+`<div class="tools"><button class="big" data-gcheck="${gi}">Check answers</button><span id="gscore" class="say"></span></div>`;
+ }
+ if(sec==='reading'){
+  let n=1;
+  h=`<details class="card"><summary><b>How to do GT Reading: 10 strategies</b></summary>${tipCards(d.tips)}</details>
+  <div class="head"><h2>Full test · 40 questions</h2><div class="btns"><button class="big" data-timer="3600" data-tl="GT Reading test">⏱ Start 60 min</button><button class="ghost" data-reset="r">Reset</button></div></div>
+  <p class="note">Work through all 3 sections, then press Check at the end of each section, or check the whole test at the bottom to get your band.</p>`+
+  d.sections.map((s,si)=>{const st0=n;n+=s.groups.reduce((a,g)=>a+g.qs.length,0);return `<h2 style="margin-top:34px">${esc(s.title)} <span class="num">Questions ${st0}–${n-1} · about ${s.time} min</span></h2><div class="two">${s.texts.map(t=>`<div class="card passage"><b style="font-size:17px">${esc(t.h)}</b>${t.paras.map((p,i)=>`<p>${t.labels?`<span class="pn">${String.fromCharCode(65+i)}</span>`:''}${esc(p)}</p>`).join('')}</div>`).join('')}</div>`+groupsHTML('r'+si,s.groups,st0)+`<div class="tools"><button class="big" data-rcheck="${si}">Check Section ${si+1}</button><span class="say" id="rs${si}"></span></div>`}).join('')+
+  `<div class="card" style="margin-top:24px"><div class="tools"><button class="big" data-rcheck="all">Check the whole test</button><span class="say" id="rsall"></span></div><span class="note">Band 7 in General Training Reading = 34 or more out of 40.</span></div>`;
+ }
+ if(sec==='listening'){
+  const lt=it.ltab||'test';
+  h=`<div class="tools crow" style="margin-top:4px">${[['test','Full test'],['dict','Dictation'],['drill','Numbers & spelling'],['tips','Tips']].map(([k,l])=>`<button class="chip" data-ltab="${k}" aria-pressed="${lt===k}">${l}</button>`).join('')}</div>`;
+  if(lt==='test'){let n=1;h+=`<p class="note">Read the questions first, press ▶ Play, and answer while you listen. In the real test you hear each part once. Use the transcript only after checking.</p>`+
+   d.parts.map((p,pi)=>{const s0=n;n+=p.groups.reduce((a,g)=>a+g.qs.length,0);return `<h2 style="margin-top:30px">${esc(p.title)} <span class="num">Questions ${s0}–${n-1}</span></h2><p class="note">${esc(p.about)}</p><div class="tools"><button class="big" data-lplay="${pi}">▶ Play recording</button><button class="ghost" data-lstop>■ Stop</button></div>`+groupsHTML('l'+pi,p.groups,s0)+`<div class="tools"><button class="big" data-lcheck="${pi}">Check Part ${pi+1}</button><span class="say" id="ls${pi}"></span></div><details class="card" style="margin-top:10px"><summary><b>Transcript and shadowing</b></summary><div class="tools" style="margin-bottom:10px"><button class="ghost" data-shadow="[data-lline='${pi}']">🗣 Shadow this part</button><span class="note">After checking your answers: repeat each line in the pause.</span></div>${p.script.map(([w,x])=>`<div class="line" data-lline="${pi}" data-text="${esc(x)}" data-alt="${(p.voices[w]||0)===1?1:0}"><div class="t"><span class="who">${esc(w)}:</span>${esc(x)}</div></div>`).join('')}</details>`}).join('')+
+   `<div class="card" style="margin-top:24px"><div class="tools"><button class="big" data-lcheck="all">Check the whole test</button><button class="ghost" data-reset="l">Reset</button><span class="say" id="lsall"></span></div><span class="note">Band 7 in Listening = 30 or more out of 40.</span></div>`}
+  if(lt==='dict'){let n=0;h+=`<p class="note">Press play, type exactly what you hear (use 0.6× if it's too fast), then press Enter or Check. Write numbers as digits, like in the real test. Missed words show in red. Do 10 a day.</p>`+d.dict.map(([cat,ss])=>`<h2>${esc(cat)}</h2>`+ss.map(s=>{const i=n++;return `<div class="q"><div class="tools"><b>${i+1}.</b>${btn(s)}${btn(s,1)}<input class="in" id="dic${i}" style="flex:1 1 240px" placeholder="Type what you hear…" aria-label="Dictation ${i+1}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="ghost" data-dic="${i}">Check</button></div><div class="fb diff" id="dfb${i}"></div></div>`}).join('')).join('')}
+  if(lt==='drill'){if(!drill)drill=drillItem();const ds=it.drill||{ok:0,n:0};h+=`<p class="note">Part 1 always tests names, numbers, dates and postcodes. Each item is new and random. Listen, type, and check.</p>
+   <div class="flash"><span class="num">${esc(drill.type)}</span><div class="btns">${btn(drill.say)}${btn(drill.say,1)}</div><input class="in" id="drin" placeholder="Type the ${esc(drill.type.toLowerCase())}" autocomplete="off" autocapitalize="off" spellcheck="false" style="max-width:340px;text-align:center"><div class="btns"><button class="big" data-drcheck>Check</button><button class="ghost" data-drnext>Next →</button></div><div class="fb" id="drfb"></div><span class="note">Score: ${ds.ok} / ${ds.n}</span></div>`}
+  if(lt==='tips')h+=tipCards(d.tips);
+ }
+ if(sec==='writing'){
+  const wt=it.wtab||'letter';
+  h=`<div class="tools crow" style="margin-top:4px">${[['letter','Task 1: Letters'],['essay','Task 2: Essays'],['ideas','Idea bank'],['pad','Practice pad'],['errors','Common errors']].map(([k,l])=>`<button class="chip" data-wtab="${k}" aria-pressed="${wt===k}">${l}</button>`).join('')}</div>`;
+  if(wt==='letter')h+=`<h2>Task 1 · Letter · 20 minutes · 150+ words</h2><p class="note">The task tells you who to write to and gives 3 bullet points. Cover all three, in the right tone, with invented specific details.</p><h3>1. Choose the tone</h3>`+tbl(['Tone','Write to','Start','End','Style'],d.tones)+`<h3>2. Use this structure</h3>`+tbl(['Part','What to write'],d.structure)+`<h3>3. Phrases for each purpose</h3>`+tbl(['Purpose','Formal / semi-formal','Informal'],d.purposes)+
+   `<h3>4. Model letters (band 7+)</h3>`+d.models.map(m=>`<details class="card model" style="margin-bottom:12px"><summary><span><span class="pill">${esc(m.tone)}</span><br><span class="note">${esc(m.prompt)}</span></span></summary>${m.letter.map(p=>`<p>${esc(p)}</p>`).join('')}<span class="note">${wc(m.letter.join(' '))} words</span></details>`).join('')+
+   `<h3>5. Band 7 letter checklist</h3><div class="card">${d.check_letter.map(c=>`<label class="task"><input type="checkbox"><span>${esc(c)}</span></label>`).join('')}</div><h3>6. Practice questions</h3>`+tbl(['Tone','Task'],d.t1prompts)+`<p class="note">Write one in the Practice pad, then paste it into your English project and ask Claude for a band score.</p>`;
+  if(wt==='essay')h+=`<h2>Task 2 · Essay · 40 minutes · 250+ words</h2><p class="note">Task 2 counts twice as much as Task 1. Spend 5 minutes planning: decide your opinion, two main ideas and an example for each.</p><h3>The 5 essay types</h3>`+tbl(['Type','How you recognise it','Paragraph plan'],d.t2types)+
+   `<h3>Model essays (band 7+)</h3>`+d.essays.map(e=>`<details class="card model" style="margin-bottom:12px"><summary><span><span class="pill">${esc(e.type)}</span><br><span class="note">${esc(e.prompt)}</span></span></summary>${e.essay.map(p=>`<p>${esc(p)}</p>`).join('')}<span class="note">${wc(e.essay.join(' '))} words</span></details>`).join('')+
+   `<h3>Useful phrases</h3>`+tbl(['Purpose','Phrases'],d.phrases)+`<h3>Band 7 essay checklist</h3><div class="card">${d.check_essay.map(c=>`<label class="task"><input type="checkbox"><span>${esc(c)}</span></label>`).join('')}</div><h3>Practice questions</h3>`+tbl(['Type','Question'],d.t2prompts);
+  if(wt==='ideas')h+=`<h2>Idea bank</h2><p class="note">Most Task 2 questions come from these 10 topics. Learn the key arguments and vocabulary so you never run out of ideas.</p>`+tbl(['Topic','Common questions','Key ideas and arguments'],d.ideas);
+  if(wt==='errors')h+=`<h2>Common errors for Vietnamese writers</h2>`+tbl(['Error','Wrong','Better'],d.errors.map(e=>[e[0],`<span class="wrong">${esc(e[1])}</span>`,`<b>${esc(e[2])}</b>`]),1)+`<p class="note">The Grammar tab has full lessons and quizzes for each of these.</p>`;
+  if(wt==='pad'){const all=[...d.t1prompts.map((p,i)=>['L'+i,'Letter · '+p[0],p[1],150]),...d.t2prompts.map((p,i)=>['E'+i,'Essay · '+p[0],p[1],250])];const cur=all.find(x=>x[0]===it.pk)||all[0];const txt=it.essay[cur[0]]||'',n=wc(txt);
+   h+=`<h2>Practice pad</h2><p class="note">Type your answer (the real test is on computer). It saves automatically on this device.</p><div class="tools"><select id="ipk" aria-label="Choose a task" style="flex:1 1 320px">${all.map(x=>`<option value="${x[0]}"${x[0]===cur[0]?' selected':''}>${esc(x[1])}: ${esc(x[2].slice(0,70))}…</option>`).join('')}</select><button class="ghost" data-timer="${cur[3]===150?1200:2400}" data-tl="${cur[3]===150?'Task 1 letter':'Task 2 essay'}">⏱ ${cur[3]===150?20:40} min</button></div>
+   <div class="card" style="margin:12px 0"><b>${esc(cur[2])}</b></div><textarea id="essay" data-min="${cur[3]}" aria-label="Your answer" placeholder="Start writing…">${esc(txt)}</textarea>
+   <div class="head"><span class="note" id="wc">${n} words${n>=cur[3]?' ✓':' · aim for '+cur[3]+'+'}</span><button class="ghost" data-copy>Copy for feedback</button></div><p class="note">For a band score, paste it into your English project and ask Claude: "Grade this IELTS General Training ${cur[3]===150?'letter':'essay'} against the band descriptors and correct my mistakes."</p>`}
+ }
+ if(sec==='speaking'){
+  const kt=it.stab||'p1';
+  h=`<div class="tools crow" style="margin-top:4px">${[['p1','Part 1'],['p2','Part 2 cue cards'],['p3','Part 3'],['tips','Strategies'],['idioms','Phrases & idioms']].map(([k,l])=>`<button class="chip" data-stab="${k}" aria-pressed="${kt===k}">${l}</button>`).join('')}</div>`;
+  if(kt==='p1'){const ti=Math.min(it.p1t||0,d.p1.length-1);h+=`<p class="note">Play the question, pause and answer out loud, then play the model. Change the details to fit your life.</p><div class="tools">${d.p1.map((t,i)=>`<button class="chip" data-p1t="${i}" aria-pressed="${i===ti}">${esc(t[0])}</button>`).join('')}</div><div class="head"><h2>${esc(d.p1[ti][0])}</h2><button class="ghost" data-shadow="#out .line[data-m]">🗣 Shadow the models</button></div>`+d.p1[ti][1].map((q,i)=>line(q[0],'','',`<span class="who">Q${i+1}</span>`)+line(q[1],'','style="margin-left:24px" data-m="1"','<span class="who">Model:</span>')).join('')}
+  if(kt==='p2'){const ci=Math.min(it.card||0,d.cards.length-1),c=d.cards[ci];
+   h+=`<div class="head"><h2>Cue card ${ci+1} of ${d.cards.length}</h2><div class="btns"><button class="ghost" data-card="${(ci+d.cards.length-1)%d.cards.length}">←</button><button class="ghost" data-card="rnd">🎲 Random</button><button class="ghost" data-card="${(ci+1)%d.cards.length}">→</button></div></div>
+   <div class="card" style="max-width:640px"><span class="pill">${esc(c.cat)}</span><b style="font-size:20px">${esc(c.card)}</b><span class="note">You should say:</span><ul style="margin:0;padding-left:20px">${c.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+   <div class="tools" style="margin-top:8px"><button class="big" data-cue="${ci}">▶ Start 1 + 2 min</button><button class="ghost" data-rec>🎙 Record my answer</button>${btn(c.card+'. You should say: '+c.points.join(', '),0,1)}</div><div id="recout"></div></div>
+   ${c.model?`<details class="card model" style="margin-top:14px"><summary><b>Band 7+ model answer</b></summary><div class="tools" style="margin-bottom:10px"><button class="big" data-grp="m2">▶ Play</button><button class="ghost" data-shadow="#out .line[data-g='m2']">🗣 Shadow</button></div>${c.model.match(/[^.!?]+[.!?]+/g).map(s=>line(s.trim(),'','data-g="m2"')).join('')}</details>`:'<p class="note">No model for this card: try it yourself, then ask Claude to write a model answer based on your story.</p>'}
+   <h3>Part 3 questions for this topic</h3>${c.p3.map((q,i)=>line(q,'','',`<span class="who">Q${i+1}</span>`)).join('')}
+   <h3>All cue cards</h3><div class="grid">${d.cards.map((x,i)=>`<button class="card tc" style="text-align:left" data-card="${i}"><span class="meta"><span class="pill">${esc(x.cat)}</span>${x.model?'<span class="pill y">Model</span>':''}</span><b>${esc(x.card)}</b></button>`).join('')}</div>`}
+  if(kt==='p3')h+=`<div class="head"><p class="note">Part 3 answers should be 4–6 sentences: opinion, reason, example, and the other side or a result.</p><button class="ghost" data-shadow="#out .line[data-m]">🗣 Shadow all models</button></div>`+d.p3.map(([t,qs])=>`<h2>${esc(t)}</h2>`+qs.map((q,i)=>line(q[0],'','',`<span class="who">Q${i+1}</span>`)+line(q[1],'','style="margin-left:24px" data-m="1"','<span class="who">Model:</span>')).join('')).join('');
+  if(kt==='tips')h+=`<div class="grid">${d.parts.map(p=>`<div class="card"><b>${esc(p[0])}</b><span class="note">${esc(p[1])}</span></div>`).join('')}</div><h2>How you are scored</h2>`+tbl(['Criterion','Band 7 means'],d.criteria)+`<h2>Strategies</h2>`+tipCards(d.strategies);
+  if(kt==='idioms')h+=`<h2>Useful phrases</h2>`+tbl(['When','Say'],d.phrases)+`<h2>Natural idioms (use 1–2 per answer, only where they fit)</h2>`+d.idioms.map(r=>line(r[0]+' — '+r[2],r[1])).join('');
+ }
+ if(sec==='methods'){
+  h=`<h2>10 methods that make study more effective</h2><p class="note">These come from research on how people learn languages and from what band 7+ candidates do. Each one is built into this app.</p><div class="grid">${d.methods.map((m,i)=>`<div class="card"><span class="num">${i+1}</span><b style="font-size:17px">${esc(m[0])}</b><span>${esc(m[1])}</span><span class="note"><b>In this app:</b> ${esc(m[2])}</span>${m[3]?`<a class="back" href="#${m[3]}">Open →</a>`:''}</div>`).join('')}</div>
+  <h2>Best books for General Training</h2><p class="note">You don't need all of them. If you buy only two: <b>Cambridge IELTS 20 General Training</b> and <b>The Official Cambridge Guide to IELTS</b>.</p>`+d.books.map(([cat,bs])=>`<h3>${esc(cat)}</h3><div class="grid">${bs.map(b=>`<div class="card"><span class="meta"><span class="pill">${esc(b[3])}</span></span><b style="font-size:17px">${esc(b[0])}</b><span class="note">${esc(b[1])}</span><span>${esc(b[2])}</span></div>`).join('')}</div>`).join('')+
+  `<p class="note" style="margin-top:14px">${esc(d.buy)}</p><h2>Free resources</h2>`+tbl(['Resource','What it gives you'],d.free);
+ }
+ if(sec==='notebook'){
+  const nb=st.it.nb||[];
+  h=`<div class="card"><b>Add a mistake</b><div class="two"><label class="fld">What I wrote or said<input class="in" id="nbw" placeholder="e.g. I have bought it last week"></label><label class="fld">Correct version<input class="in" id="nbr" placeholder="e.g. I bought it last week"></label></div><label class="fld">Why (rule or note)<input class="in" id="nbn" placeholder="e.g. finished time → past simple"></label><div class="tools"><select id="nbs" aria-label="Skill">${['Grammar','Vocabulary','Writing','Speaking','Pronunciation','Reading','Listening'].map(x=>`<option>${x}</option>`).join('')}</select><button class="big" data-nbadd>Add to notebook</button></div></div>
+  <div class="head"><h2>My mistakes <span class="num">${nb.length}</span></h2>${nb.length?'<button class="big" data-nbplay>▶ Hear all corrections</button>':''}</div>`+
+  (nb.length?nb.slice().reverse().map((m,ri)=>{const i=nb.length-1-ri;return `<div class="line" data-text="${esc(m.r)}"><div class="t"><span class="pill">${esc(m.s)}</span> <span class="wrong">${esc(m.w)}</span><br><b>${esc(m.r)}</b>${m.n?`<div class="note">${esc(m.n)}</div>`:''}<div class="note">${esc(m.d)}</div></div><div class="btns">${btn(m.r)}<button class="ghost" data-nbdel="${i}" aria-label="Delete">✕</button></div></div>`}).join(''):'<div class="empty">No mistakes yet. Every time Claude corrects your letter, essay or speaking, add the corrected sentences here.</div>');
+ }
+ $('out').innerHTML=h;
+}
+/* vocab quiz */
+let vq=null;
+function newQuiz(set,words){const qs=shuffle(words).slice(0,10).map(w=>{const wrong=shuffle(words.filter(x=>x!==w)).slice(0,3);const opts=shuffle([w,...wrong]);return{w,opts,a:opts.indexOf(w),pick:null}});vq={set,qs,i:0,ok:0}}
+function quizHTML(){const q=vq.qs[vq.i];if(!q)return `<div class="flash"><div class="word">${vq.ok} / ${vq.qs.length}</div><span>${vq.ok>=9?'Excellent! Move on to the next topic.':vq.ok>=7?'Good. Review the words you missed and try again.':'Keep practising: go back to Learn mode first.'}</span><button class="big" data-vnew>Try another quiz</button></div>`;
+ return `<div class="flash"><span class="num">Question ${vq.i+1} of ${vq.qs.length} · Score ${vq.ok}</span><span class="note">Choose the English for:</span><div class="word" style="font-size:26px">${esc(q.w[3])}</div><div class="opts col" style="width:100%">${q.opts.map((o,i)=>`<button class="opt${q.pick!=null?(i===q.a?' sel okk':i===q.pick?' sel nok':''):''}" data-vq="${i}"${q.pick!=null?' disabled':''}>${esc(o[0])}</button>`).join('')}</div>${q.pick!=null?`<div class="ipa">${esc(q.w[1])} · <span class="say">${esc(q.w[2])}</span></div><div>${esc(q.w[4])}</div>${play2(q.w[0])}<button class="big" data-vnext>Next →</button>`:''}</div>`}
+/* router */
+function route(){qid++;syn?.cancel();const h=location.hash.slice(1);let m;
+ if(m=h.match(/^topic-(\d+)$/))topic(+m[1]).catch(()=>{$('out').innerHTML='<p class="empty">Could not load this topic. Check your connection and try again.</p>'});
+ else if(m=h.match(/^ielts(?:\/(\w+))?$/))ieltsView(ISECS.some(x=>x[0]===m[1])?m[1]:'plan').catch(()=>{$('out').innerHTML='<p class="empty">Could not load IELTS lessons. Check your connection and try again.</p>'});
+ else if(h==='my-words')myWords();else library();
  document.body.classList.toggle('hidevi',st.hide);scrollTo(0,0)}
-function rerender(){const y=scrollY;const h=location.hash.slice(1);const m=h.match(/^topic-(\d+)$/);(m?topic(+m[1]):Promise.resolve(h==='my-words'?myWords():library())).then(()=>scrollTo(0,y))}
+function rerender(){const y=scrollY;const h=location.hash.slice(1);let m;const p=(m=h.match(/^topic-(\d+)$/))?topic(+m[1]):(m=h.match(/^ielts\/(\w+)$/))?ieltsView(m[1]):Promise.resolve(h==='my-words'?myWords():library());return p.then(()=>scrollTo(0,y))}
+const isub=(k,v)=>{st.it[k]=v;save();qid++;syn?.cancel();ieltsView(location.hash.split('/')[1]||'plan').then(()=>{const o=$('out').getBoundingClientRect().top+scrollY-70;if(scrollY>o)scrollTo(0,o)})};
 document.addEventListener('click',e=>{
  const g=s=>e.target.closest(s);let b;
  if(b=g('.sp')){say(b.dataset.t,+b.dataset.r,b.closest('.card,.line'));return}
+ if(g('[data-settings]')){$('settings').hidden=false;$('accent').focus();return}
+ if(g('[data-close]')||e.target.id==='settings'){$('settings').hidden=true;return}
  if(b=g('[data-dom]')){view.dom=b.dataset.dom;library();return}
  if(b=g('[data-sec]')){const n=+location.hash.match(/\d+/)[0];st.sec[n]=b.dataset.sec;save();qid++;syn?.cancel();topic(n).then(()=>scrollTo(0,0));return}
- if(b=g('[data-star]')){const k=b.dataset.star;if(st.saved[k])delete st.saved[k];else{const[n,w]=k.split('|');const d=pk[n];const r=[...d.objects,...d.actions].find(x=>x[0]===w);if(r)st.saved[k]=r}save();rerender();return}
+ if(b=g('[data-isec]')){location.hash='ielts/'+b.dataset.isec;return}
+ if(b=g('[data-star]')){const k=b.dataset.star;if(st.saved[k])delete st.saved[k];else{const[n,w]=k.split('|');const pool=n==='ielts'?IE.vocab.flatMap(v=>v[1]):[...pk[n].objects,...pk[n].actions];const r=pool.find(x=>x[0]===w);if(r)st.saved[k]=r}save();rerender();return}
  if(b=g('[data-all]')){playAll([...document.querySelectorAll('#out .card,#out .line')].map(el=>[el.dataset.text||el.querySelector('.word')?.textContent||'',el]).filter(x=>x[0]));return}
  if(b=g('[data-grp]')){playAll([...document.querySelectorAll(`#out .line[data-g="${b.dataset.grp}"]`)].map(el=>[el.dataset.text,el,el.dataset.alt==='1']));return}
  if(b=g('[data-learn]')){const n=b.dataset.learn;if(st.learned[n])delete st.learned[n];else st.learned[n]=new Date().toLocaleDateString();save();rerender();return}
- if(b=g('[data-fc]')){const L=Object.keys(st.saved).length;fi=(fi+ +b.dataset.fc+L)%L;flip=false;myWords();return}
- if(g('[data-flip]')){flip=true;myWords();return}
+  if(g('[data-flip]')){flip=true;myWords();return}
+ if(b=g('[data-srs]')){const k=b.dataset.k,c=st.srs[k]||{b:0},m=b.dataset.srs;c.t=Date.now();if(m==='again'){c.b=0;c.due=today();st.srs[k]=c}else{const step=Math.min(c.b+(m==='easy'?1:0),6);c.due=addDays(INT[step]);c.b=Math.min(step+1,6);st.srs[k]=c}flip=false;save();myWords();scrollTo(0,0);return}
+ if(b=g('[data-timer]')){timer(+b.dataset.timer,b.dataset.tl);return}
+ /* ielts sub tabs */
+ for(const[a,k]of[['vset','vset'],['gl','gl'],['p1t','p1t']])if(b=g(`[data-${a}]`)){isub(k,+b.dataset[a]);return}
+ for(const a of['vmode','ltab','wtab','stab'])if(b=g(`[data-${a}]`)){isub(a,b.dataset[a]);return}
+ if(b=g('[data-card]')){const n=IE.speaking.cards.length;let v=b.dataset.card==='rnd'?Math.floor(Math.random()*n):+b.dataset.card;isub('card',v);return}
+ /* questions */
+ if(b=g('[data-optk]')){const k=b.dataset.optk;sel[k]=+b.dataset.i;b.parentNode.querySelectorAll('.opt').forEach(o=>o.classList.toggle('sel',o===b));return}
+ if(b=g('[data-gcheck]')){const gi=+b.dataset.gcheck,L=IE.grammar[gi];const[ok,t]=grade('g'+gi,[{qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}]);$('gscore').textContent=`${ok} / ${t}`+(ok>=4?' · Lesson complete ✓':' · Score 4+ to complete');if(ok>=4){st.it.gdone=st.it.gdone||{};st.it.gdone[gi]=1;save()}return}
+ if(b=g('[data-rcheck]')){const v=b.dataset.rcheck,S=IE.reading.sections;if(v==='all'){let ok=0,t=0;S.forEach((s,si)=>{const[a,c]=grade('r'+si,s.groups);ok+=a;t+=c;$('rs'+si).textContent=`${a} / ${c}`});$('rsall').textContent=`${ok} / ${t} · Band ${conv(IE.plan?.rconv||RCONV,ok)}`}else{const[a,c]=grade('r'+v,S[+v].groups);$('rs'+v).textContent=`${a} / ${c}`}return}
+ if(b=g('[data-lcheck]')){const v=b.dataset.lcheck,P=IE.listening.parts;if(v==='all'){let ok=0,t=0;P.forEach((p,pi)=>{const[a,c]=grade('l'+pi,p.groups);ok+=a;t+=c;$('ls'+pi).textContent=`${a} / ${c}`});$('lsall').textContent=`${ok} / ${t} · Band ${conv(IE.plan?.lconv||LCONV,ok)}`}else{const[a,c]=grade('l'+v,P[+v].groups);$('ls'+v).textContent=`${a} / ${c}`}return}
+ if(b=g('[data-reset]')){const p=b.dataset.reset;for(const k in sel)if(k.startsWith(p))delete sel[k];rerender();return}
+ if(b=g('[data-lplay]')){const p=IE.listening.parts[+b.dataset.lplay];const els=[...document.querySelectorAll(`[data-lline="${b.dataset.lplay}"]`)];playAll(p.script.map(([w,x],i)=>[x,els[i],(p.voices[w]||0)===1]),{rate:0.95,gap:350,quiet:1});return}
+ if(g('[data-lstop]')){qid++;syn?.cancel();clearOn();return}
+ if(b=g('[data-dic]')){const i=+b.dataset.dic,s=IE.listening.dict.flatMap(x=>x[1])[i],[r,html]=diff($('dic'+i).value,s);const f=$('dfb'+i);f.className='fb diff '+(r===1?'okk':'');f.innerHTML=(r===1?'✓ Perfect! ':`${Math.round(r*100)}% · `)+html;return}
+ if(g('[data-drcheck]')){const v=$('drin').value;if(!v.trim())return;const ok=drillCheck(v);const ds=st.it.drill||{ok:0,n:0};if(!drill.done){ds.n++;if(ok)ds.ok++;st.it.drill=ds;save();drill.done=1}const f=$('drfb');f.className='fb '+(ok?'okk':'nok');f.textContent=(ok?'✓ Correct: ':'✗ Answer: ')+drill.ans;return}
+ if(g('[data-drnext]')){drill=drillItem();rerender().then(()=>{$('drin')?.focus();say(drill.say,0.9)});return}
+ if(b=g('[data-vq]')){const q=vq.qs[vq.i];if(q.pick!=null)return;q.pick=+b.dataset.vq;if(q.pick===q.a)vq.ok++;rerender();say(q.w[0],0.9);return}
+ if(g('[data-vnext]')){vq.i++;rerender();return}
+ if(g('[data-vnew]')){vq=null;rerender();return}
+ if(b=g('[data-cue]')){const c=IE.speaking.cards[+b.dataset.cue];timer(60,'Part 2 · Make notes',()=>{if(syn){syn.cancel();syn.speak(utter('Please start speaking now.',0.9))}timer(120,'Part 2 · Speak: '+c.card)});return}
+ if(b=g('[data-rec]')){recToggle(b);return}
+ if(g('[data-addscore]')){const v=s=>+$('sc'+s).value,o=band((v('L')+v('R')+v('W')+v('S'))/4);st.it.scores.push({d:new Date().toLocaleDateString(),L:v('L').toFixed(1),R:v('R').toFixed(1),W:v('W').toFixed(1),S:v('S').toFixed(1),o:o.toFixed(1)});save();rerender();return}
+ if(g('[data-delscore]')){st.it.scores.pop();save();rerender();return}
+ if(g('[data-nbadd]')){const w=$('nbw').value.trim(),r=$('nbr').value.trim();if(!w||!r){$((w?'nbr':'nbw')).focus();return}st.it.nb=st.it.nb||[];st.it.nb.push({w,r,n:$('nbn').value.trim(),s:$('nbs').value,d:new Date().toLocaleDateString()});save();rerender();return}
+ if(b=g('[data-nbdel]')){st.it.nb.splice(+b.dataset.nbdel,1);save();rerender();return}
+ if(g('[data-nbplay]')){playAll([...document.querySelectorAll('#out .line[data-text]')].map(el=>[el.dataset.text,el]));return}
+ if(b=g('[data-shadow]')){const els=[...document.querySelectorAll(b.dataset.shadow)];playAll(els.map(el=>[el.dataset.text,el,el.dataset.alt==='1']),{rate:0.9,shadow:1});return}
+ if(b=g('[data-copy]')){const t=$('essay').value,q=document.querySelector('#out .card b')?.textContent||'';navigator.clipboard?.writeText(q+'\n\n'+t).then(()=>{b.textContent='Copied ✓'}).catch(()=>{});return}
 });
-document.addEventListener('input',e=>{if(e.target.id==='q'){view.q=e.target.value;library();const q=$('q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}});
-document.addEventListener('change',e=>{if(e.target.id==='lv'){view.lv=e.target.value;library()}});
-$('accent').value=st.accent;$('hide').checked=!!st.hide;
+const LCONV=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4]],RCONV=[[40,9],[39,8.5],[37,8],[36,7.5],[34,7],[32,6.5],[30,6],[27,5.5],[23,5],[19,4.5],[15,4]];
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='q'){view.q=t.value;library();const q=$('q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}
+ if(t.dataset.gapk)sel[t.dataset.gapk]=t.value;
+ if(t.id==='essay'){st.it.essay[st.it.pk||'L0']=t.value;save();const n=wc(t.value),m=+t.dataset.min;$('wc').textContent=n+' words'+(n>=m?' ✓':' · aim for '+m+'+')}
+ if(t.id==='cvL'||t.id==='cvR'){const n=+t.value;$(t.id+'o').textContent=t.value===''?'Band —':'Band '+conv(t.id==='cvL'?IE.plan.lconv:IE.plan.rconv,Math.min(40,n))}
+});
+document.addEventListener('keydown',e=>{const t=e.target;if(e.key==='Escape'&&!$('settings').hidden)$('settings').hidden=true;if(e.key!=='Enter')return;
+ if(t.id?.startsWith('dic'))document.querySelector(`[data-dic="${t.id.slice(3)}"]`).click();
+ if(t.id==='drin')document.querySelector('[data-drcheck]').click()});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.id==='lv'){view.lv=t.value;library()}
+ if(t.dataset.task){if(t.checked)st.it.done[t.dataset.task]=1;else delete st.it.done[t.dataset.task];save();rerender()}
+ if(t.id==='idate'){st.it.date=t.value;save();rerender()}
+ if(t.id==='istart'&&t.value){st.it.start=t.value;save();rerender()}
+ if(t.id==='ipk'){st.it.pk=t.value;save();rerender()}
+});
+$('tstop').addEventListener('click',stopTimer);
+const applyTheme=()=>{if(st.theme)document.documentElement.dataset.theme=st.theme;else delete document.documentElement.dataset.theme};applyTheme();
+$('accent').value=st.accent;$('hide').checked=!!st.hide;$('theme').value=st.theme||'';
 $('accent').addEventListener('change',e=>{st.accent=e.target.value;st.voice='';save();loadVoices()});
 $('voice').addEventListener('change',e=>{st.voice=e.target.value;save()});
+$('theme').addEventListener('change',e=>{st.theme=e.target.value;save();applyTheme()});
 $('hide').addEventListener('change',e=>{st.hide=e.target.checked;save();document.body.classList.toggle('hidevi',st.hide)});
 addEventListener('hashchange',route);
 if(!syn)$('warn').style.display='block';else{loadVoices();syn.addEventListener?.('voiceschanged',loadVoices)}

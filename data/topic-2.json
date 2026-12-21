@@ -1,0 +1,117 @@
+{"n":2,
+"objects":[
+["clean clothes","/kliːn kloʊðz/","KLEEN KLOHZ","quần áo sạch","The clean clothes are on the bed."],
+["pile","/paɪl/","PILE","đống","There's a big pile of laundry."],
+["wardrobe (UK) / closet (US)","/ˈwɔːrdroʊb/ · /ˈklɑːzɪt/","WOR-drohb · KLOZ-it","tủ quần áo","Put your coat in the wardrobe."],
+["drawer","/drɔːr/","DROR","ngăn kéo","Socks go in the top drawer."],
+["shelf","/ʃelf/","SHELF","kệ, ngăn","Put the towels on the shelf."],
+["hanger","/ˈhæŋər/","HANG-er","móc áo","Hang the dress on a hanger."],
+["T-shirt","/ˈtiː ʃɜːrt/","TEE-shurt","áo phông","Fold the T-shirts in half."],
+["shirt","/ʃɜːrt/","SHURT","áo sơ mi","Hang your work shirts."],
+["trousers (UK) / pants (US)","/ˈtraʊzərz/ · /pænts/","TROW-zerz · PANTS","quần dài","Fold the trousers along the crease."],
+["jeans","/dʒiːnz/","JEENZ","quần bò","Jeans go on the bottom shelf."],
+["shorts","/ʃɔːrts/","SHORTS","quần đùi, quần soóc","The kids' shorts are in this drawer."],
+["dress","/dres/","DRES","váy liền","This dress needs a hanger."],
+["sweater","/ˈswetər/","SWET-er","áo len","Fold sweaters, don't hang them."],
+["underwear","/ˈʌndərwer/","UN-der-wair","đồ lót","Underwear goes in the drawer."],
+["pair of socks","/per əv sɑːks/","PAIR of SOKS","đôi tất","Match each pair of socks."],
+["pyjamas (UK) / pajamas (US)","/pəˈdʒɑːməz/","pa-JAH-maz","đồ ngủ","Put your pyjamas under your pillow."],
+["towel","/ˈtaʊəl/","TOW-el","khăn tắm","Roll the towels."],
+["sleeve","/sliːv/","SLEEV","tay áo","Fold the sleeves in."],
+["collar","/ˈkɑːlər/","KOL-er","cổ áo","Button the collar."],
+["crease / wrinkle","/kriːs/ · /ˈrɪŋkl/","KREESS · RING-kl","nếp gấp / nếp nhăn","This shirt has a lot of wrinkles."],
+["storage box","/ˈstɔːrɪdʒ bɑːks/","STOR-ij boks","hộp đựng đồ","Winter clothes go in the storage box."]
+],
+"actions":[
+["fold","/foʊld/","FOHLD","gấp","Fold the T-shirts."],
+["fold in half","/hæf/","FOHLD in HAF","gấp đôi","Fold it in half."],
+["fold in the sleeves","/sliːvz/","fold IN the SLEEVZ","gấp tay áo vào","Fold in the sleeves first."],
+["roll (up)","/roʊl/","ROHL","cuộn","I roll my T-shirts to save space."],
+["smooth out","/smuːð aʊt/","SMOOTH OWT","vuốt phẳng","Smooth out the wrinkles."],
+["match (socks)","/mætʃ/","MATCH","ghép đôi (tất)","Can you match the socks?"],
+["sort","/sɔːrt/","SORT","phân loại","Sort the clothes by person."],
+["put away","/pʊt əˈweɪ/","put a-WAY","cất đi","Put your clothes away."],
+["hang up","/hæŋ ʌp/","HANG UP","treo lên","Hang up your shirt."],
+["stack","/stæk/","STAK","xếp chồng","Stack the towels on the shelf."],
+["button (up)","/ˈbʌtn/","BUT-n","cài cúc","Button the shirt before you hang it."],
+["zip (up)","/zɪp/","ZIP","kéo khóa","Zip up the jacket."],
+["turn right side out","/raɪt saɪd aʊt/","TURN RITE side OWT","lộn lại mặt phải","Turn the socks right side out."],
+["organize","/ˈɔːrɡənaɪz/","OR-ga-nize","sắp xếp","Let's organize the wardrobe."],
+["give away","/ɡɪv əˈweɪ/","GIV a-WAY","cho đi","I'll give away clothes that don't fit."],
+["fit","/fɪt/","FIT","vừa (kích cỡ)","These jeans don't fit anymore."]
+],
+"expr":[
+["Can you **help** me **fold** the laundry?","Gấp đồ giúp tôi nhé?"],
+["Whose **sock** is **this**?","Tất của ai đây?"],
+["This one doesn't have a **pair**.","Chiếc này không có đôi."],
+["Put your clothes **away**, please.","Cất quần áo đi nhé."],
+["Where does **this** go?","Cái này để đâu?"],
+["It goes in the **top drawer**.","Để ngăn kéo trên cùng."],
+["The **wardrobe** is **full**.","Tủ quần áo đầy rồi."],
+["This shirt is **all wrinkled**.","Áo này nhăn hết rồi."],
+["**Hang** it **up** so it doesn't **wrinkle**.","Treo lên cho khỏi nhăn."],
+["These are **too small** for you now.","Cái này giờ chật với con rồi."],
+["Let's **give** these **away**.","Mình đem cho mấy cái này nhé."],
+["I can never **find** anything in **here**.","Chẳng bao giờ tìm được gì trong này."],
+["**Rolling** saves **space**.","Cuộn lại thì đỡ tốn chỗ."],
+["That's **mine**, not **yours**.","Cái đó của tôi, không phải của bạn."],
+["**Nice** and **neat**!","Gọn gàng ghê!"],
+["I'll **sort** them by **person**.","Tôi sẽ chia theo từng người."]
+],
+"patterns":[
+["Whose + noun + is this?","Whose shirt is this?","Whose socks are these?"],
+["Where does + noun + go?","Where does this towel go?","Where do the jeans go?"],
+["It goes in / on + place","It goes in the drawer.","It goes on the shelf."],
+["Can you help me + verb?","Can you help me fold the towels?","Can you help me match the socks?"],
+["It's too + adjective + for + person","It's too small for you.","It's too big for me."],
+["First, ... Then, ...","First, fold it in half. Then, fold in the sleeves.","First, sort them. Then, put them away."],
+["Don't + verb, + verb + instead","Don't hang sweaters, fold them instead.","Don't throw it on the bed, hang it up instead."],
+["Let's + verb","Let's organize the wardrobe.","Let's give these away."],
+["I can't find + noun","I can't find the other sock.","I can't find my blue shirt."],
+["This doesn't + verb + anymore","This doesn't fit anymore.","This doesn't close anymore."]
+],
+"convs":[
+["Folding together",[["A","Can you help me fold the laundry?"],["B","Sure. I'll do the towels."],["A","Thanks. I'll do the shirts and hang them up."],["B","Whose socks are these? The little ones with stars."],["A","Those are Minh's. Put them in his top drawer."],["B","OK. This one doesn't have a pair."],["A","Ugh, the machine ate another sock!"]]],
+["Asking a child to help",[["Parent","Your clean clothes are on your bed. Can you put them away?"],["Child","Where do the pyjamas go?"],["Parent","Under your pillow. T-shirts go in the middle drawer."],["Child","Can I just throw them in?"],["Parent","No, fold them first. Fold it in half, like this."],["Child","Done! Nice and neat!"]]],
+["Clearing out the wardrobe",[["A","The wardrobe is so full. I can never find anything."],["B","Let's take everything out and sort it."],["A","These jeans don't fit me anymore."],["B","Put them in the give-away bag."],["A","And the winter sweaters?"],["B","Put them in a storage box until next winter."]]]
+],
+"talks":[
+["Folding a basket of laundry",[["OK, the clean laundry is dry. Let me bring it in.","Đồ sạch khô rồi. Mang vào thôi."],["I'll empty the basket onto the bed.","Đổ giỏ đồ ra giường."],["First, I'll sort everything by person.","Trước tiên, chia đồ theo từng người."],["Towels first. Fold in half, then in half again.","Khăn trước. Gấp đôi, rồi gấp đôi lần nữa."],["Now the T-shirts. Fold in the sleeves, then fold in half.","Giờ áo phông. Gấp tay áo vào rồi gấp đôi."],["These work shirts should go on hangers.","Mấy cái áo đi làm nên treo móc."],["Let me match the socks. One, two... one is missing again.","Ghép tất. Một, hai... lại thiếu một chiếc."],["I'll stack everything in piles.","Xếp tất cả thành từng chồng."],["Now I'll put my clothes away in the wardrobe.","Giờ cất đồ của mình vào tủ."],["Done! The bed is clear again.","Xong! Giường gọn lại rồi."]]],
+["Organizing the wardrobe",[["This wardrobe is a mess.","Tủ quần áo này bừa quá."],["I'll take everything out first.","Lấy hết ra trước đã."],["Keep, give away, keep, give away...","Giữ, cho, giữ, cho..."],["I haven't worn this in two years. Give away.","Hai năm rồi không mặc. Đem cho."],["Shirts on the left, trousers on the right.","Áo bên trái, quần bên phải."],["I'll roll the T-shirts so I can see them all.","Cuộn áo phông để nhìn thấy hết."],["Much better. Now I can find everything.","Ổn hơn nhiều. Giờ tìm được hết rồi."]]],
+["When something goes wrong",[["Oh no, this shirt is so wrinkled.","Ôi, áo này nhăn quá."],["I left it in the basket too long.","Để trong giỏ lâu quá."],["I'll have to iron it.","Phải ủi thôi."],["And where's the other sock?","Còn chiếc tất kia đâu?"],["Maybe it's still in the machine.","Có lẽ vẫn còn trong máy."],["This drawer won't close. It's too full.","Ngăn kéo không đóng được. Đầy quá."]]],
+["Thoughts while folding",[["Folding is so boring.","Gấp đồ chán ghê."],["I'll put on some music.","Bật nhạc lên vậy."],["The kids are growing so fast.","Bọn trẻ lớn nhanh quá."],["These shorts are already too small.","Mấy cái quần đùi này đã chật rồi."],["I like it when everything is neat.","Mình thích mọi thứ gọn gàng."]]],
+["Questions you ask yourself",[["Whose is this?","Cái này của ai?"],["Should I hang it or fold it?","Treo hay gấp đây?"],["Where's the other sock?","Chiếc tất kia đâu?"],["Does this still fit?","Cái này còn vừa không?"],["When did I last wear this?","Lần cuối mặc cái này là khi nào?"]]]
+],
+"qa":[
+["Do you like folding clothes?","Not really, but I like it when it's done."],
+["Do you fold or roll your T-shirts?","I roll them. It saves space."],
+["Who puts the clothes away in your house?","Everyone puts away their own clothes."],
+["Do you hang your shirts?","Yes, my work shirts go on hangers."],
+["Do you ever lose socks?","All the time! The machine eats them."],
+["How do you organize your wardrobe?","Shirts on one side, trousers on the other."],
+["What do you do with clothes that don't fit?","I give them to my cousins or to charity."],
+["How often do you clear out your wardrobe?","About twice a year."],
+["Do your children fold their own clothes?","They're learning. They can fold towels."],
+["Where do you keep winter clothes?","In storage boxes under the bed."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 and repeat each line. Practise the /ʃ/ in shirt and shorts, and the /dʒ/ in jeans."],
+["Describe it live","Fold your next basket of laundry while saying Script 1 out loud. Name each item before you fold it."],
+["Mini challenge","Open your wardrobe and say where everything goes for 1 minute: \"The jeans go on the bottom shelf...\""]
+],
+"mistakes":[
+["Fold the clothes and put in the wardrobe.","Fold the clothes and put them in the wardrobe.","The verb \"put\" needs an object: them."],
+["Whose is this sock?","Whose sock is this?","Both are possible, but \"Whose sock is this?\" is more natural."],
+["A jean / a trouser","A pair of jeans / a pair of trousers","Jeans and trousers are always plural."],
+["Close the button.","Do up the button. / Button it up.","\"Close\" isn't used for buttons."],
+["This shirt is not fit.","This shirt doesn't fit.","\"Fit\" is a verb here."]
+],
+"natural":[
+["Please assist me with folding the clothes.","Can you help me fold the laundry?"],
+["Please store your clothes in the wardrobe.","Put your clothes away, please."],
+["This sock does not have another one.","This one doesn't have a pair."],
+["This size is no longer suitable for you.","It's too small for you now."],
+["Let us donate these clothes.","Let's give these away."]
+],
+"tips":["wardrobe: WOR-drohb, stress on the first syllable.","drawer: in American English it sounds like \"dror\", one syllable.","sweater has a short /e/: SWET-er, not \"sweet-er\".","clothes /kloʊðz/ is one syllable."]
+}

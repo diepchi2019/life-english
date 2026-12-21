@@ -1,0 +1,114 @@
+{"n":4,
+"objects":[
+["floor","/flɔːr/","FLOR","sàn nhà","The floor is dirty."],
+["broom","/bruːm/","BROOM","cái chổi","Where's the broom?"],
+["dustpan","/ˈdʌstpæn/","DUST-pan","cái hốt rác","Sweep it into the dustpan."],
+["mop","/mɑːp/","MOP","cây lau nhà","The mop is in the bathroom."],
+["bucket","/ˈbʌkɪt/","BUK-it","cái xô","Fill the bucket with water."],
+["floor cleaner","/ˈflɔːr ˌkliːnər/","FLOR klee-ner","nước lau sàn","Add a cap of floor cleaner."],
+["vacuum cleaner","/ˈvækjuːm ˌkliːnər/","VAK-yoom klee-ner","máy hút bụi","The vacuum cleaner is very loud."],
+["robot vacuum","/ˈroʊbɑːt ˈvækjuːm/","ROH-bot VAK-yoom","robot hút bụi","The robot vacuum got stuck again."],
+["dust","/dʌst/","DUST","bụi","There's dust under the bed."],
+["dirt","/dɜːrt/","DURT","đất, bụi bẩn","The kids brought dirt in on their shoes."],
+["crumbs","/krʌmz/","KRUMZ","vụn bánh","There are crumbs under the table."],
+["hair","/her/","HAIR","tóc rụng","There's so much hair on the floor."],
+["corner","/ˈkɔːrnər/","KOR-ner","góc","Don't forget the corners."],
+["rug","/rʌɡ/","RUG","thảm nhỏ","Shake out the rug."],
+["tiles","/taɪlz/","TILES","gạch lát","The tiles are slippery when wet."],
+["wooden floor","/ˈwʊdn flɔːr/","WOOD-n FLOR","sàn gỗ","Don't use too much water on the wooden floor."],
+["stain","/steɪn/","STAYN","vết bẩn","There's a sticky stain by the fridge."],
+["footprints","/ˈfʊtprɪnts/","FOOT-prints","dấu chân","Look, footprints on the clean floor!"],
+["toys","/tɔɪz/","TOYZ","đồ chơi","Pick up your toys first."],
+["wet floor sign","/wet flɔːr saɪn/","WET FLOR SINE","biển báo sàn ướt","Watch out, wet floor!"]
+],
+"actions":[
+["sweep","/swiːp/","SWEEP","quét","I sweep the floor every morning."],
+["mop","/mɑːp/","MOP","lau (bằng cây lau)","I'll mop the kitchen."],
+["vacuum","/ˈvækjuːm/","VAK-yoom","hút bụi","Can you vacuum the living room?"],
+["pick up","/pɪk ʌp/","PIK UP","nhặt lên","Pick up the toys, please."],
+["move","/muːv/","MOOV","di chuyển","Move the chairs so I can sweep."],
+["sweep up","/swiːp ʌp/","SWEEP UP","quét gom lại","Sweep up the crumbs."],
+["fill","/fɪl/","FILL","đổ đầy","Fill the bucket halfway."],
+["wring out","/rɪŋ aʊt/","RING OWT","vắt (giẻ, cây lau)","Wring out the mop well."],
+["scrub","/skrʌb/","SKRUB","chà","Scrub the sticky stain."],
+["dry","/draɪ/","DRY","để khô","Wait for the floor to dry."],
+["slip","/slɪp/","SLIP","trượt","Careful, don't slip!"],
+["empty","/ˈempti/","EMP-tee","đổ (cho rỗng)","Empty the dustpan into the bin."],
+["shake out","/ʃeɪk aʊt/","SHAYK OWT","giũ","Shake out the rug outside."],
+["rinse","/rɪns/","RINSS","giặt sạch, xả","Rinse the mop when you finish."]
+],
+"expr":[
+["The floor **needs** a good **sweep**.","Sàn cần quét kỹ một lượt."],
+["Can you **move** your **feet**?","Con nhấc chân lên được không?"],
+["**Careful**, the floor is **wet**.","Cẩn thận, sàn ướt đấy."],
+["**Don't walk** on it until it's **dry**.","Đừng đi lên cho đến khi khô."],
+["**Take** your **shoes off**, please.","Cởi giày ra nhé."],
+["**Pick up** your **toys** first.","Nhặt đồ chơi lên trước đã."],
+["There are **crumbs everywhere**.","Vụn bánh khắp nơi."],
+["Look at all this **dust**!","Nhìn chỗ bụi này xem!"],
+["I'll **sweep**, you **mop**.","Tôi quét, bạn lau."],
+["The water's **dirty**. I'll **change** it.","Nước bẩn rồi. Tôi thay nước."],
+["**Wring** the mop out **well**.","Vắt cây lau thật kỹ."],
+["**Who** spilled **juice** here?","Ai làm đổ nước trái cây ở đây?"],
+["The robot **vacuum** is **stuck** again.","Robot hút bụi lại bị kẹt rồi."],
+["The floor is **sparkling** now.","Sàn sạch bóng rồi."],
+["**Thanks** for **mopping**!","Cảm ơn đã lau nhà!"],
+["It's **sticky** over **here**.","Chỗ này dính quá."]
+],
+"patterns":[
+["Can you + verb, please?","Can you move your chair, please?","Can you pick up your toys, please?"],
+["Don't + verb + until + clause","Don't walk on it until it's dry.","Don't come in until I finish."],
+["The floor needs + verb-ing","The floor needs sweeping.","The kitchen needs mopping."],
+["There's / There are + noun + place","There's dust under the bed.","There are crumbs under the table."],
+["I'll + verb, you + verb","I'll sweep, you mop.","I'll do the kitchen, you do the bedroom."],
+["Careful, + warning","Careful, it's slippery.","Careful, it's wet."],
+["Who + past verb + this?","Who spilled this?","Who left these shoes here?"],
+["Let me + verb + first","Let me move the chairs first.","Let me sweep first."],
+["How often do you + verb?","How often do you mop?","How often do you vacuum?"],
+["It's + adjective + now","It's clean now.","It's dry now."]
+],
+"convs":[
+["Cleaning together",[["A","The floor is so dusty. Let's clean it."],["B","OK. I'll sweep, you mop."],["A","Deal. Can you move the chairs first?"],["B","Sure. Wow, look at all the crumbs under the table."],["A","That's from breakfast. The kids eat like birds!"],["B","Done sweeping. It's all yours."]]],
+["Kids and a wet floor",[["Parent","Stop! Don't walk on the floor. It's wet."],["Child","But I need my ball!"],["Parent","Wait five minutes until it's dry."],["Child","Can I jump over it?"],["Parent","No, you'll slip. Go around through the kitchen."],["Child","OK. Is it dry now?"],["Parent","Almost. Thanks for waiting!"]]],
+["The robot vacuum",[["A","The robot vacuum stopped again."],["B","Where is it?"],["A","Under the sofa. I think it's stuck on a sock."],["B","Pick up the socks before you turn it on!"],["A","Good point. Also, the bin is full. I'll empty it."],["B","Great. Then start it again."]]]
+],
+"talks":[
+["Sweeping and mopping the house",[["The floor looks dirty. Time to clean.","Sàn trông bẩn. Đến lúc dọn rồi."],["First, I'll pick up the toys and shoes.","Trước tiên, nhặt đồ chơi và giày dép."],["I'll move the chairs out of the way.","Dời ghế ra chỗ khác."],["Now I'll sweep, starting from the corners.","Giờ quét, bắt đầu từ các góc."],["Lots of hair and crumbs under the table.","Nhiều tóc và vụn bánh dưới bàn."],["Sweep it into the dustpan and empty it into the bin.","Quét vào hốt rác rồi đổ vào thùng."],["Now I'll fill the bucket with warm water and floor cleaner.","Giờ đổ nước ấm và nước lau sàn vào xô."],["Wring out the mop well. Not too wet.","Vắt cây lau thật kỹ. Đừng ướt quá."],["I'll mop from the back of the room to the door.","Lau từ cuối phòng ra cửa."],["This sticky stain needs a scrub.","Vết dính này phải chà mới được."],["Done. Now nobody walk on it until it's dry!","Xong. Giờ không ai đi lên đến khi khô nhé!"]]],
+["Quick clean before guests",[["Guests are coming in twenty minutes!","Hai mươi phút nữa khách đến!"],["I'll just vacuum the living room.","Chỉ hút bụi phòng khách thôi."],["Push the toys under the sofa. No, better put them in the box.","Đẩy đồ chơi xuống gầm sofa. Không, cho vào hộp thì hơn."],["Quick sweep at the door.","Quét nhanh chỗ cửa."],["Good enough. It looks clean.","Tạm ổn. Trông sạch rồi."]]],
+["When something goes wrong",[["Oops, I knocked over the bucket.","Ối, mình làm đổ xô nước."],["There's water everywhere!","Nước khắp nơi!"],["I'll grab some towels quickly.","Lấy khăn nhanh lên."],["Careful, it's slippery.","Cẩn thận, trơn lắm."],["The mop head is falling apart. I need a new one.","Đầu cây lau sắp rã rồi. Cần cái mới."]]],
+["Thoughts while cleaning",[["How does the floor get so dirty so fast?","Sao sàn bẩn nhanh vậy nhỉ?"],["I just mopped yesterday!","Hôm qua mới lau mà!"],["Maybe we need a 'no shoes' rule.","Có lẽ cần luật 'không đi giày vào nhà'."],["A robot vacuum would save me time.","Robot hút bụi sẽ giúp mình đỡ tốn thời gian."],["I feel so much better when the floor is clean.","Sàn sạch thì thấy dễ chịu hẳn."]]],
+["Questions you ask yourself",[["Where's the broom?","Cái chổi đâu rồi?"],["Did I do the corners?","Mình quét góc chưa?"],["Is the water too dirty?","Nước bẩn quá chưa?"],["Is it dry yet?","Khô chưa nhỉ?"],["Who left their shoes here?","Ai để giày ở đây vậy?"]]]
+],
+"qa":[
+["How often do you sweep the floor?","Every day, usually in the morning."],
+["Do you mop or vacuum?","Both. I vacuum first, then mop."],
+["Do you have a robot vacuum?","Yes, it cleans while we're at work."],
+["Which room gets dirty fastest?","The kitchen, because of the kids."],
+["Do you wear shoes inside?","No, we take them off at the door."],
+["What floor cleaner do you use?","A lemon floor cleaner. It smells nice."],
+["Do your kids help clean?","They pick up their toys before I sweep."],
+["Have you ever slipped on a wet floor?","Yes, once. Now I wait until it's dry."],
+["Do you like cleaning the floor?","It's OK. I listen to music while I do it."],
+["How long does it take you?","About twenty minutes for the whole house."]
+],
+"exercises":[
+["Shadowing","Play Conversation 2 and repeat each line. Focus on the /w/ in wet and wait, and the final /p/ in mop and slip."],
+["Describe it live","Next time you clean the floor, say Script 1 out loud, step by step."],
+["Give instructions","Pretend you're telling a child how to sweep. Give 5 instructions without looking: \"First, pick up...\""]
+],
+"mistakes":[
+["Clean the floor by the mop.","Mop the floor. / Clean the floor with a mop.","\"Mop\" is also a verb. Use \"with\" for tools."],
+["Lau the floor = wipe the floor.","Mop the floor.","\"Wipe\" is for tables. Floors are mopped."],
+["Sweep the dust go out.","Sweep the dust out.","No extra verb needed."],
+["The floor is slip.","The floor is slippery.","The adjective is \"slippery\"."],
+["Don't go on the floor when it wet.","Don't walk on the floor while it's wet.","Remember \"it's\" (it is)."]
+],
+"natural":[
+["Please do not step on the floor because it is wet.","Careful, the floor's wet!"],
+["Please collect your toys.","Pick up your toys, please."],
+["The floor is very clean now.","The floor's sparkling now."],
+["I will use the broom and you will use the mop.","I'll sweep, you mop."],
+["Please change your position so I can clean.","Can you move your feet?"]
+],
+"tips":["broom has a long /uː/: BROOM, like \"room\".","sweep has a long /iː/: don't make it short like \"swip\".","vacuum: VAK-yoom, two syllables.","floor ends with an /r/ sound in American English."]
+}
