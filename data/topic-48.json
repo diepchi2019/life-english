@@ -1,0 +1,115 @@
+{"n":48,
+"objects":[
+["supermarket","/ˈsuːpərmɑːrkɪt/","SOO-per-mar-kit","siêu thị","I go to the supermarket on Saturday."],
+["shopping cart / trolley","/ˈʃɑːpɪŋ kɑːrt/ · /ˈtrɑːli/","SHOP-ing KART · TROL-ee","xe đẩy","Grab a shopping cart."],
+["basket","/ˈbæskɪt/","BAS-kit","giỏ","I only need a basket."],
+["shopping list","/ˈʃɑːpɪŋ lɪst/","SHOP-ing LIST","danh sách mua sắm","Did you bring the shopping list?"],
+["aisle","/aɪl/","ILE (s câm)","lối đi giữa kệ","Rice is in aisle five."],
+["shelf","/ʃelf/","SHELF","kệ","It's on the top shelf."],
+["fruit and vegetables","/fruːt/ · /ˈvedʒtəblz/","FROOT and VEJ-ta-blz","rau quả","Fruit and vegetables are at the front."],
+["dairy","/ˈderi/","DAIR-ee","sản phẩm từ sữa","Milk is in the dairy section."],
+["meat and fish","/miːt/ · /fɪʃ/","MEET and FISH","thịt và cá","The meat counter is at the back."],
+["frozen food","/ˈfroʊzn fuːd/","FROH-zn FOOD","đồ đông lạnh","Frozen food goes in last."],
+["snacks","/snæks/","SNAKS","đồ ăn vặt","The kids want snacks."],
+["price","/praɪs/","PRICE","giá","What's the price?"],
+["price tag","/ˈpraɪs tæɡ/","PRICE tag","nhãn giá","There's no price tag."],
+["special offer / on sale","/ˈspeʃl ˈɔːfər/","SPESH-ul OF-er","khuyến mãi","Eggs are on sale."],
+["expiry date","/ɪkˈspaɪəri deɪt/","ik-SPY-ree DAYT","hạn sử dụng","Check the expiry date."],
+["checkout","/ˈtʃekaʊt/","CHEK-owt","quầy thanh toán","The checkout is busy."],
+["cashier","/kæˈʃɪr/","ka-SHEER","thu ngân","Pay the cashier."],
+["receipt","/rɪˈsiːt/","ri-SEET (p câm)","hóa đơn","Keep the receipt."],
+["shopping bag","/ˈʃɑːpɪŋ bæɡ/","SHOP-ing BAG","túi mua sắm","I brought my own shopping bag."],
+["loyalty card","/ˈlɔɪəlti kɑːrd/","LOY-al-tee KARD","thẻ thành viên","Do you have a loyalty card?"],
+["staff","/stæf/","STAF","nhân viên","Ask a member of staff."]
+],
+"actions":[
+["go shopping","/ˈʃɑːpɪŋ/","goh SHOP-ing","đi mua sắm","Let's go shopping."],
+["make a list","/lɪst/","MAYK a LIST","lập danh sách","Make a shopping list."],
+["look for","/lʊk fɔːr/","LOOK for","tìm","I'm looking for rice."],
+["find","/faɪnd/","FIND","tìm thấy","I can't find the eggs."],
+["pick up","/pɪk ʌp/","PIK UP","lấy, nhặt","Pick up some milk."],
+["compare (prices)","/kəmˈper/","kom-PAIR","so sánh (giá)","Compare the prices."],
+["check","/tʃek/","CHEK","kiểm tra","Check the expiry date."],
+["weigh","/weɪ/","WAY","cân","Weigh the apples here."],
+["queue / wait in line","/kjuː/","KYOO","xếp hàng","Queue at the checkout."],
+["pay (by card / in cash)","/peɪ/","PAY","trả tiền","I'll pay by card."],
+["scan","/skæn/","SKAN","quét mã","Scan the barcode."],
+["pack (the bags)","/pæk/","PAK","xếp đồ vào túi","Pack the heavy things first."],
+["cost","/kɔːst/","KAWST","có giá","How much does it cost?"],
+["run out of","/rʌn aʊt əv/","RUN OWT of","hết","We ran out of rice."]
+],
+"expr":[
+["**Excuse** me, where can I **find** the **rice**?","Xin lỗi, gạo ở đâu ạ?"],
+["It's in **aisle five**.","Ở lối số năm."],
+["It's on the **top shelf**.","Ở kệ trên cùng."],
+["**Do** you have any **fresh fish**?","Có cá tươi không ạ?"],
+["**How much** is **this**?","Cái này bao nhiêu?"],
+["Is this **on sale**?","Cái này có khuyến mãi không?"],
+["**Buy one**, **get one free**!","Mua một tặng một!"],
+["**Check** the **expiry date**.","Xem hạn sử dụng đi."],
+["We're **running low** on **eggs**.","Sắp hết trứng rồi."],
+["Is that **everything** on the **list**?","Đủ hết trong danh sách chưa?"],
+["**Cash** or **card**?","Tiền mặt hay thẻ?"],
+["Do you **need** a **bag**?","Bạn cần túi không?"],
+["**No thanks**, I **brought** my **own**.","Không cần, tôi mang túi riêng."],
+["Can I **have** the **receipt**, please?","Cho tôi xin hóa đơn."],
+["This **line** is **so long**.","Hàng này dài quá."],
+["**Don't** put the **eggs** at the **bottom**!","Đừng để trứng ở dưới đáy!"]
+],
+"patterns":[
+["Excuse me, where can I find + noun?","Excuse me, where can I find the milk?","Excuse me, where can I find the fish sauce?"],
+["It's in / on + place","It's in aisle three.","It's on the bottom shelf."],
+["Do you have any + noun?","Do you have any fresh fish?","Do you have any brown rice?"],
+["How much is / are + noun?","How much is this?","How much are the apples?"],
+["Is this + on sale?","Is this on sale?","Are these on special offer?"],
+["We're running low on + noun","We're running low on eggs.","We're running low on cooking oil."],
+["I'm looking for + noun","I'm looking for coconut milk.","I'm looking for baby food."],
+["Can I pay by + method?","Can I pay by card?","Can I pay with my phone?"],
+["Don't forget + noun","Don't forget the milk.","Don't forget the loyalty card."],
+["I'll + verb + while you + verb","I'll get the vegetables while you get the meat.","I'll queue while you find the bread."]
+],
+"convs":[
+["Asking for help",[["You","Excuse me, where can I find the coconut milk?"],["Staff","It's in aisle six, next to the canned food."],["You","Thanks. And do you have any fresh fish today?"],["Staff","Yes, the fish counter is at the back."],["You","Great, thank you."],["Staff","You're welcome."]]],
+["At the checkout",[["Cashier","Hi. Do you have a loyalty card?"],["You","Yes, here you are."],["Cashier","That's 450,000 dong. Cash or card?"],["You","Card, please."],["Cashier","Do you need a bag?"],["You","No thanks, I brought my own. Can I have the receipt?"]]],
+["Shopping together",[["A","Do you have the shopping list?"],["B","Yes. Eggs, milk, rice, vegetables, and fish."],["A","I'll get the vegetables while you get the fish."],["B","OK. Look, eggs are on sale!"],["A","Buy two boxes then. Check the expiry date."],["B","Is that everything? Let's pay."]]]
+],
+"talks":[
+["Weekly supermarket trip",[["OK, I have my shopping list.","Có danh sách mua sắm rồi."],["I'll grab a cart. It's a big shop today.","Lấy xe đẩy. Hôm nay mua nhiều."],["Vegetables first. Carrots, cabbage, tomatoes.","Rau trước. Cà rốt, bắp cải, cà chua."],["Now the meat counter. Half a kilo of pork.","Giờ đến quầy thịt. Nửa cân thịt lợn."],["Where's the fish sauce? Aisle four?","Nước mắm đâu? Lối bốn?"],["Eggs are on sale. I'll get two boxes.","Trứng khuyến mãi. Lấy hai hộp."],["Let me check the expiry date on the milk.","Xem hạn sử dụng hộp sữa."],["Frozen food last so it stays cold.","Đồ đông lạnh lấy cuối cho khỏi tan."],["The checkout lines are long. I'll use that one.","Hàng thanh toán dài. Xếp hàng kia."],["Card, my own bags, and the receipt. Done!","Thẻ, túi riêng, và hóa đơn. Xong!"]]],
+["Quick shop",[["I just need three things.","Chỉ cần ba thứ."],["Milk, bread and bananas.","Sữa, bánh mì và chuối."],["Just a basket today.","Hôm nay chỉ cần giỏ."],["Self-checkout. Scan, pay, go.","Tự thanh toán. Quét, trả, đi."],["In and out in ten minutes.","Mười phút là xong."]]],
+["When something goes wrong",[["I can't find the coconut milk.","Không tìm thấy nước cốt dừa."],["I'll ask a member of staff.","Hỏi nhân viên vậy."],["Oh no, my card was declined.","Ôi, thẻ bị từ chối."],["I'll pay in cash.","Trả tiền mặt vậy."],["And I forgot the most important thing: rice!","Và quên thứ quan trọng nhất: gạo!"]]],
+["Thoughts while shopping",[["Prices are going up every month.","Giá tăng hàng tháng."],["I'll buy the store brand. It's cheaper.","Mua hàng nhãn siêu thị. Rẻ hơn."],["The kids always want snacks.","Bọn trẻ lúc nào cũng đòi đồ ăn vặt."],["I should stick to my list.","Nên mua theo danh sách."],["Shopping hungry is a bad idea.","Đi mua sắm lúc đói là ý tồi."]]],
+["Questions you ask yourself",[["Do we still have rice at home?","Ở nhà còn gạo không?"],["Is this cheaper than last week?","Rẻ hơn tuần trước không?"],["Which aisle is it in?","Ở lối nào?"],["Did I forget anything?","Có quên gì không?"],["Do I have enough bags?","Có đủ túi không?"]]]
+],
+"qa":[
+["How often do you go to the supermarket?","Once a week, on Saturday."],
+["Do you make a shopping list?","Always. Otherwise I forget things."],
+["Do you prefer the supermarket or the market?","The market for fresh food, the supermarket for everything else."],
+["Do you bring your own bags?","Yes, I keep some in my motorbike."],
+["Do you pay by cash or card?","Usually by card or phone."],
+["Do you check the expiry dates?","Yes, especially for milk."],
+["Do your kids come shopping with you?","Sometimes. They always want snacks!"],
+["Do you buy things on sale?","Yes, if we need them."],
+["How much do you spend a week?","About one million dong."],
+["What do you always buy?","Eggs, milk, rice and vegetables."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Practise polite questions: Excuse me, where can I find...?"],
+["Describe it live","Next time you shop, say what you're doing in English (Script 1 or 2)."],
+["Make a list","Write your shopping list in English, then say where each item is: \"Milk is in the dairy section.\""]
+],
+"mistakes":[
+["Where is the rice? (to staff)","Excuse me, where can I find the rice?","More polite."],
+["How much this?","How much is this?","Don't forget \"is\"."],
+["Pay by money.","Pay in cash.","\"In cash\" or \"by card\"."],
+["The date of using.","The expiry date.","Fixed phrase."],
+["Discount buy one get one.","Buy one, get one free.","Fixed phrase."]
+],
+"natural":[
+["I would like to know the location of rice.","Where can I find the rice?"],
+["What is the cost of this item?","How much is this?"],
+["Is there a discount for this product?","Is this on sale?"],
+["Do you pay with money or a card?","Cash or card?"],
+["We have only a few eggs left.","We're running low on eggs."]
+],
+"tips":["aisle /aɪl/: the s is silent, sounds like \"I'll\".","receipt /rɪˈsiːt/: the p is silent.","supermarket: SOO-per-mar-kit, stress on SOO.","cashier: ka-SHEER, stress on the second syllable."]
+}

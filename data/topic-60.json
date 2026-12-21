@@ -1,0 +1,113 @@
+{"n":60,
+"objects":[
+["taxi","/ˈtæksi/","TAK-see","taxi","Let's take a taxi."],
+["ride-hailing app","/raɪd ˈheɪlɪŋ æp/","RIDE HAY-ling AP","ứng dụng gọi xe","I use a ride-hailing app."],
+["driver","/ˈdraɪvər/","DRY-ver","tài xế","The driver is two minutes away."],
+["pickup point","/ˈpɪkʌp pɔɪnt/","PIK-up POYNT","điểm đón","Set the pickup point."],
+["destination","/ˌdestɪˈneɪʃn/","des-ti-NAY-shun","điểm đến","Enter your destination."],
+["address","/əˈdres/","a-DRES","địa chỉ","Here's the address."],
+["fare","/fer/","FAIR","giá cước","The fare is 85,000."],
+["meter","/ˈmiːtər/","MEE-ter","đồng hồ tính tiền","Please turn on the meter."],
+["licence plate","/ˈlaɪsns pleɪt/","LY-sens PLAYT","biển số xe","Check the licence plate."],
+["car / bike option","/kɑːr/ · /baɪk/","KAR · BIKE","loại xe ô tô / xe máy","Book a car, not a bike."],
+["trunk / boot","/trʌŋk/ · /buːt/","TRUNK · BOOT","cốp xe","Put the suitcase in the trunk."],
+["seatbelt","/ˈsiːtbelt/","SEET-belt","dây an toàn","Fasten your seatbelt."],
+["back seat","/bæk siːt/","BAK SEET","ghế sau","Sit in the back seat."],
+["route","/ruːt/","ROOT","lộ trình","Is this the fastest route?"],
+["traffic jam","/ˈtræfɪk dʒæm/","TRAF-ik JAM","tắc đường","We're in a traffic jam."],
+["tip","/tɪp/","TIP","tiền boa","Leave a small tip."],
+["promo code","/ˈproʊmoʊ koʊd/","PROH-moh kohd","mã khuyến mãi","I have a promo code."],
+["rating","/ˈreɪtɪŋ/","RAY-ting","đánh giá","Give the driver five stars."],
+["corner","/ˈkɔːrnər/","KOR-ner","góc đường","Stop at the corner."]
+],
+"actions":[
+["take a taxi","/teɪk/","TAYK a TAK-see","đi taxi","Let's take a taxi."],
+["book (a ride)","/bʊk/","BOOK","đặt (xe)","I'll book a car."],
+["call (a taxi)","/kɔːl/","KAWL","gọi (taxi)","Can you call me a taxi?"],
+["wait for","/weɪt fɔːr/","WAYT for","đợi","I'm waiting for the driver."],
+["pick up","/pɪk ʌp/","PIK UP","đón","The driver will pick us up here."],
+["drop off","/drɑːp ɔːf/","DROP OFF","thả xuống","Drop me off at the gate."],
+["get in / get out","/ɡet ɪn/","get IN · get OWT","lên / xuống xe","Get in, quick!"],
+["pull over","/pʊl ˈoʊvər/","PULL OH-ver","tấp vào lề","Could you pull over here?"],
+["go straight","/streɪt/","goh STRAYT","đi thẳng","Go straight, then turn left."],
+["turn around","/tɜːrn əˈraʊnd/","TURN a-ROWND","quay đầu","Can you turn around?"],
+["cancel","/ˈkænsl/","KAN-sl","hủy","The driver cancelled."],
+["pay","/peɪ/","PAY","trả tiền","I'll pay in the app."],
+["rate","/reɪt/","RAYT","đánh giá","Rate the driver."],
+["track","/træk/","TRAK","theo dõi","I can track the car on the map."]
+],
+"expr":[
+["I'll **book** a **car**.","Tôi đặt xe nhé."],
+["The **driver** is **two minutes away**.","Tài xế cách hai phút."],
+["**Hi**, are you **Mr. Nam**?","Chào anh, anh là anh Nam phải không?"],
+["**Is this** my **car**?","Xe của tôi phải không?"],
+["To **this address**, please.","Đến địa chỉ này nhé."],
+["Could you **turn on** the **meter**?","Bật đồng hồ tính tiền giúp."],
+["Could you **turn** the **air-con up**?","Bật điều hòa mạnh hơn được không?"],
+["**Go straight**, then **turn left**.","Đi thẳng, rồi rẽ trái."],
+["Could you **stop here**, please?","Dừng ở đây giúp tôi."],
+["**Just** here is **fine**.","Ở đây được rồi."],
+["**How much** is it?","Bao nhiêu tiền?"],
+["**Keep** the **change**.","Không cần thối lại."],
+["I'm **in a hurry**.","Tôi đang vội."],
+["I'm **wearing** a **blue shirt**.","Tôi mặc áo xanh (để tài xế nhận ra)."],
+["I'm **at** the **main gate**.","Tôi đang ở cổng chính."],
+["**Thanks**, have a **good day**!","Cảm ơn, chúc anh ngày tốt lành!"]
+],
+"patterns":[
+["To + place, please","To the airport, please.","To this address, please."],
+["Could you + verb, please?","Could you stop here, please?","Could you open the trunk, please?"],
+["I'm at + place","I'm at the main gate.","I'm at the coffee shop on the corner."],
+["The driver is + time + away","The driver is two minutes away.","The driver is ten minutes away."],
+["How long will it take to + verb?","How long will it take to get there?","How long will it take to the airport?"],
+["Is this the + adjective + route?","Is this the fastest route?","Is this the right way?"],
+["Can you drop me off + place?","Can you drop me off at the corner?","Can you drop me off in front of the bank?"],
+["I'm in a hurry. + request","I'm in a hurry. Can we take the highway?","I'm in a hurry. Please go fast but safe."],
+["I'll pay by + method","I'll pay by card.","I'll pay in cash."],
+["I'm wearing + clothes","I'm wearing a red dress.","I'm wearing a white cap."]
+],
+"convs":[
+["Meeting the driver",[["Driver","Hello, are you Linh?"],["You","Yes, that's me. Hi!"],["Driver","Going to District 3?"],["You","Yes, to this address. How long will it take?"],["Driver","About twenty minutes. There's some traffic."],["You","OK. Could you turn the air-con up a little?"],["Driver","Sure."]]],
+["Giving directions",[["Driver","Is it this street?"],["You","Yes. Go straight, then turn left at the traffic light."],["Driver","Here?"],["You","Yes. Could you stop in front of the bank? Just here is fine."],["Driver","OK. It's already paid in the app."],["You","Great, thanks. Have a good day!"]]],
+["A problem",[["You","Excuse me, is this the right way? The map shows a different route."],["Driver","There's a traffic jam on the main road."],["You","Oh, I see. I'm in a bit of a hurry."],["Driver","Don't worry, this way is faster."],["You","Thank you."]]]
+],
+"talks":[
+["Taking a ride to a meeting",[["I'm late. I'll book a car.","Muộn rồi. Đặt xe thôi."],["Enter the destination. Car, not bike, because it might rain.","Nhập điểm đến. Ô tô, không phải xe máy, vì có thể mưa."],["The fare is 95,000. OK.","Giá 95 nghìn. Được."],["The driver is four minutes away.","Tài xế cách bốn phút."],["Let me check the licence plate. 51F... yes, that's it.","Kiểm tra biển số. 51F... đúng rồi."],["Get in the back seat. Fasten my seatbelt.","Ngồi ghế sau. Thắt dây an toàn."],["Traffic is heavy. I'll message the client.","Đường đông. Nhắn khách hàng."],["Almost there. Could you stop at the corner?","Gần đến rồi. Dừng ở góc đường giúp."],["Paid in the app. I'll give five stars.","Đã trả trong ứng dụng. Đánh giá năm sao."]]],
+["Taking a taxi from the airport",[["I'll take a taxi from the airport.","Đi taxi từ sân bay."],["Join the taxi queue.","Xếp hàng taxi."],["Could you open the trunk, please?","Mở cốp giúp tôi."],["Please turn on the meter.","Vui lòng bật đồng hồ."],["Here's the address.","Đây là địa chỉ."]]],
+["When something goes wrong",[["The driver cancelled!","Tài xế hủy chuyến!"],["I'll book another one.","Đặt chuyến khác."],["He can't find me.","Tài xế không tìm thấy mình."],["I'll call him and explain where I am.","Gọi và giải thích chỗ mình đứng."],["I left my umbrella in the car! I'll contact support.","Để quên ô trên xe! Liên hệ hỗ trợ."]]],
+["Thoughts in the car",[["Ride apps are so convenient.","Ứng dụng gọi xe tiện thật."],["I know the price before I go.","Biết giá trước khi đi."],["But traffic is still a problem.","Nhưng tắc đường vẫn là vấn đề."],["I could practise English with foreign drivers abroad.","Có thể luyện tiếng Anh với tài xế nước ngoài khi đi du lịch."],["Next time I'll leave earlier.","Lần sau sẽ đi sớm hơn."]]],
+["Questions you ask yourself",[["Car or bike?","Ô tô hay xe máy?"],["Is this my driver?","Đây có phải tài xế của mình không?"],["Did I set the right pickup point?","Mình đặt đúng điểm đón chưa?"],["How long will it take?","Mất bao lâu?"],["Did I leave anything in the car?","Có để quên gì trên xe không?"]]]
+],
+"qa":[
+["Do you use ride-hailing apps?","Yes, almost every week."],
+["Car or motorbike taxi?","Motorbike when I'm alone, car with my family."],
+["How do you pay?","In the app, by card."],
+["Have you ever had a bad driver?","Once. He drove too fast."],
+["Do you give tips?","Sometimes, for a long trip."],
+["Do you talk to drivers?","Sometimes we chat about the traffic."],
+["Have you ever left something in a taxi?","Yes, my umbrella!"],
+["Do you rate your drivers?","Yes, usually five stars."],
+["What do you do when the driver can't find you?","I call and describe where I am."],
+["Do you take taxis when you travel?","Yes, from the airport to the hotel."]
+],
+"exercises":[
+["Shadowing","Play Conversation 2. Practise giving directions with clear stress: Go STRAIGHT, then turn LEFT."],
+["Role-play","Be the passenger. Tell an imaginary driver how to get from the main road to your house."],
+["Describe it live","Next time you take a ride, say Script 1 in your head."]
+],
+"mistakes":[
+["Catch a Grab.","Book a Grab. / Book a ride.","\"Book\" is used with apps."],
+["Stop at here.","Stop here.","No \"at\" before \"here\"."],
+["Go thẳng.","Go straight.","Straight /streɪt/."],
+["Open the air-con stronger.","Turn the air-con up.","Use \"turn up\"."],
+["Get down the car.","Get out of the car.","Use \"get out of\" for cars."]
+],
+"natural":[
+["Please go to this location.","To this address, please."],
+["Please stop the car at this place.","Just here is fine."],
+["You do not need to give me the remaining money.","Keep the change."],
+["The driver will arrive in two minutes.","The driver's two minutes away."],
+["Please make the air conditioner colder.","Could you turn the air-con up?"]
+],
+"tips":["taxi: TAK-see, stress on TAK.","route: ROOT in British, ROWT or ROOT in American.","address: a-DRES (verb and American noun), stress on the second syllable.","straight: STRAYT, the gh is silent."]
+}

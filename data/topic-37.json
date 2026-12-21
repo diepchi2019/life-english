@@ -1,0 +1,112 @@
+{"n":37,
+"objects":[
+["game","/ɡeɪm/","GAYM","trò chơi","Let's play a game."],
+["board game","/ˈbɔːrd ɡeɪm/","BORD gaym","trò chơi trên bàn cờ","We play board games on Sunday."],
+["dice","/daɪs/","DICE","xúc xắc","Roll the dice."],
+["cards","/kɑːrdz/","KARDZ","bài","Shuffle the cards."],
+["blocks / Lego","/blɑːks/ · /ˈleɡoʊ/","BLOKS · LEG-oh","đồ chơi xếp hình","Build a tower with the blocks."],
+["puzzle","/ˈpʌzl/","PUZ-l","trò ghép hình","This puzzle has 100 pieces."],
+["ball","/bɔːl/","BAWL","quả bóng","Throw the ball!"],
+["doll","/dɑːl/","DOL","búp bê","She's playing with her doll."],
+["crayons","/ˈkreɪɑːnz/","KRAY-onz","bút sáp màu","Use your crayons."],
+["paper","/ˈpeɪpər/","PAY-per","giấy","Draw on the paper."],
+["playground","/ˈpleɪɡraʊnd/","PLAY-grownd","sân chơi","Let's go to the playground."],
+["slide","/slaɪd/","SLIDE","cầu trượt","Go down the slide."],
+["swing","/swɪŋ/","SWING","xích đu","Push me on the swing!"],
+["bike","/baɪk/","BIKE","xe đạp","Ride your bike."],
+["turn","/tɜːrn/","TURN","lượt","It's your turn."],
+["team","/tiːm/","TEEM","đội","You're on my team."],
+["winner","/ˈwɪnər/","WIN-er","người thắng","Who's the winner?"],
+["hide-and-seek","/ˌhaɪd ən ˈsiːk/","hide and SEEK","trốn tìm","Let's play hide-and-seek."]
+],
+"actions":[
+["play","/pleɪ/","PLAY","chơi","Let's play!"],
+["take turns","/teɪk tɜːrnz/","TAYK TURNZ","thay phiên","Take turns, please."],
+["roll (the dice)","/roʊl/","ROHL","đổ (xúc xắc)","Roll the dice."],
+["throw","/θroʊ/","THROH","ném","Throw the ball to me."],
+["catch","/kætʃ/","KACH","bắt","Catch!"],
+["kick","/kɪk/","KIK","đá","Kick the ball."],
+["build","/bɪld/","BILD","xây","Let's build a castle."],
+["draw","/drɔː/","DRAW","vẽ","Draw a cat."],
+["colour (in)","/ˈkʌlər/","KUL-er","tô màu","Colour it in."],
+["hide","/haɪd/","HIDE","trốn","Go and hide!"],
+["count","/kaʊnt/","KOWNT","đếm","I'll count to ten."],
+["win / lose","/wɪn/ · /luːz/","WIN · LOOZ","thắng / thua","It's OK to lose."],
+["cheat","/tʃiːt/","CHEET","gian lận","No cheating!"],
+["pretend","/prɪˈtend/","pri-TEND","giả vờ","Let's pretend we're pirates."]
+],
+"expr":[
+["**Let's play**!","Chơi thôi!"],
+["**What** do you **want** to **play**?","Con muốn chơi gì?"],
+["**It's** your **turn**.","Đến lượt con."],
+["**Whose turn** is it?","Đến lượt ai?"],
+["**My turn**!","Đến lượt tôi!"],
+["**Ready**, **set**, **go**!","Chuẩn bị, sẵn sàng, chạy!"],
+["**Catch**!","Bắt này!"],
+["**Nice** throw!","Ném hay lắm!"],
+["**You win**! / **I win**!","Con thắng! / Bố thắng!"],
+["**It's OK** to **lose**.","Thua cũng không sao."],
+["**No cheating**!","Không được ăn gian!"],
+["**Ready** or **not**, here I **come**!","Dù sẵn sàng hay chưa, mẹ đến đây!"],
+["**Found** you!","Tìm thấy rồi!"],
+["**One more** game!","Thêm một ván nữa!"],
+["**Push** me **higher**!","Đẩy cao hơn đi!"],
+["Let's **pretend**...","Mình giả vờ là..."]
+],
+"patterns":[
+["Let's + verb","Let's play hide-and-seek.","Let's build a tower."],
+["What do you want to + verb?","What do you want to play?","What do you want to draw?"],
+["It's + possessive + turn","It's your turn.","It's my turn."],
+["Can I + verb + too?","Can I play too?","Can I have a turn too?"],
+["I'll + verb + to + number","I'll count to ten.","I'll count to twenty."],
+["Let's pretend + clause","Let's pretend we're doctors.","Let's pretend the floor is lava."],
+["Who wants to + verb?","Who wants to go first?","Who wants to be the teacher?"],
+["Nice + noun!","Nice throw!","Nice drawing!"],
+["You're + adjective + at + noun","You're good at puzzles.","You're fast at running."],
+["One more + noun, then + noun","One more game, then dinner.","One more go, then home."]
+],
+"convs":[
+["A board game",[["Parent","What do you want to play?"],["Child","The snake game!"],["Parent","OK. Who wants to go first?"],["Child","Me! Roll the dice... six!"],["Parent","Nice! My turn. Two. Oh no, a snake!"],["Child","I win! One more game!"],["Parent","One more, then dinner."]]],
+["Hide-and-seek",[["Child","Let's play hide-and-seek!"],["Parent","OK, I'll count to twenty. Go and hide!"],["Child","Don't look!"],["Parent","Eighteen, nineteen, twenty. Ready or not, here I come!"],["Parent","Is he under the bed? No... Behind the curtain? Found you!"],["Child","Again! Your turn to hide."]]],
+["At the playground",[["Child","Push me on the swing!"],["Parent","Hold on tight. Ready?"],["Child","Higher, higher!"],["Parent","That's high enough. Be careful."],["Child","Now the slide!"],["Parent","OK, take turns with the other kids."]]]
+],
+"talks":[
+["Playing with my kids on Sunday",[["It's Sunday afternoon. Let's play.","Chiều Chủ nhật. Chơi thôi."],["What do they want to play? Building blocks.","Chúng muốn chơi gì? Xếp hình."],["Let's build a tall tower together.","Cùng xây tháp cao nào."],["Red block, blue block, careful...","Khối đỏ, khối xanh, cẩn thận..."],["Oh no, it fell down! Let's try again.","Ôi, đổ rồi! Thử lại nào."],["Now a board game. I'll let them roll first.","Giờ chơi cờ. Để chúng đổ xúc xắc trước."],["My son lost. He's upset.","Thằng bé thua. Nó buồn."],["It's OK to lose. Let's play again.","Thua cũng không sao. Chơi lại nào."],["They're laughing. This is the best part of my week.","Chúng đang cười. Đây là lúc tuyệt nhất trong tuần."]]],
+["At the playground",[["The playground is busy today.","Hôm nay sân chơi đông."],["Swing first, then the slide.","Xích đu trước, rồi cầu trượt."],["Wait for your turn.","Đợi đến lượt nhé."],["Careful on the climbing frame.","Cẩn thận ở khung leo."],["Five more minutes, then home.","Năm phút nữa rồi về."]]],
+["When play goes wrong",[["They're arguing about the ball.","Chúng cãi nhau vì quả bóng."],["Take turns. Five minutes each.","Thay phiên. Mỗi đứa năm phút."],["He says she cheated.","Nó bảo con bé ăn gian."],["Let's check the rules together.","Cùng xem lại luật nào."],["OK, now shake hands.","Được rồi, bắt tay nhau đi."]]],
+["Thoughts while playing",[["I should put my phone away.","Nên cất điện thoại đi."],["They just want my attention.","Chúng chỉ muốn mình quan tâm."],["Playing is a great way to learn English.","Chơi là cách tuyệt vời để học tiếng Anh."],["I'll count in English when we play.","Khi chơi sẽ đếm bằng tiếng Anh."],["Time goes so fast with them.","Thời gian bên chúng trôi nhanh quá."]]],
+["Questions you ask yourself",[["What can we play today?","Hôm nay chơi gì nhỉ?"],["Is it safe?","Có an toàn không?"],["Whose turn is it?","Đến lượt ai?"],["Should I let him win?","Có nên để nó thắng không?"],["Are they having fun?","Chúng có vui không?"]]]
+],
+"qa":[
+["What games do you play with your kids?","Board games and hide-and-seek."],
+["How often do you play together?","Every evening for a little while."],
+["Do you let your kids win?","Sometimes, when they're small."],
+["What's your child's favourite toy?","Lego."],
+["Do you go to the playground?","Yes, at the weekend."],
+["What did you play as a child?","Jump rope and marbles."],
+["Do your kids play outside?","Yes, in the afternoon when it's cooler."],
+["What do you do when they fight over a toy?","I tell them to take turns."],
+["Do you play video games together?","Sometimes, on Saturday."],
+["What's the best thing about playing with kids?","Their laughter."]
+],
+"exercises":[
+["Shadowing","Play Conversation 2 and repeat with energy. Count from 1 to 20 in English quickly."],
+["Play in English","Next time you play with your kids, use 5 expressions: Let's play! Your turn! Nice throw! I win! One more game!"],
+["Teach a game","Explain the rules of a simple game you know in 5 sentences."]
+],
+"mistakes":[
+["Let's play together game.","Let's play a game together.","Word order: verb + object + together."],
+["It's turn of you.","It's your turn.","Use the possessive: your turn."],
+["Play the slide.","Go down the slide.","Use \"go down\" for slides."],
+["Play hide and find.","Play hide-and-seek.","The fixed name: hide-and-seek."],
+["I'm winner!","I won! / I'm the winner!","Use \"I won\" or \"the winner\"."]
+],
+"natural":[
+["Please wait, it is my turn now.","My turn!"],
+["Let us start playing.","Let's play!"],
+["You did a good throw.","Nice throw!"],
+["We will play another game.","One more game!"],
+["Please push the swing harder.","Push me higher!"]
+],
+"tips":["throw starts with /θ/: tongue between the teeth.","catch ends with ch: KACH.","turn: TURN, the r is strong in American English.","puzzle: PUZ-l, two syllables."]
+}

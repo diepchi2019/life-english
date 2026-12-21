@@ -1,0 +1,112 @@
+{"n":51,
+"objects":[
+["shoes","/ʃuːz/","SHOOZ","giày","I need new shoes."],
+["pair","/per/","PAIR","đôi","A pair of sneakers."],
+["sneakers / trainers","/ˈsniːkərz/ · /ˈtreɪnərz/","SNEE-kerz · TRAY-nerz","giày thể thao","White sneakers."],
+["sandals","/ˈsændlz/","SAN-dlz","dép quai hậu, xăng đan","Sandals for summer."],
+["flip-flops","/ˈflɪp flɑːps/","FLIP-flops","dép tông","Cheap flip-flops for the beach."],
+["boots","/buːts/","BOOTS","ủng, bốt","Rain boots for the kids."],
+["high heels","/haɪ hiːlz/","HIGH HEELZ","giày cao gót","I can't walk in high heels."],
+["school shoes","/skuːl ʃuːz/","SKOOL SHOOZ","giày đi học","Black school shoes."],
+["size","/saɪz/","SIZE","cỡ","What size are you?"],
+["heel","/hiːl/","HEEL","gót giày","The heel is too high."],
+["sole","/soʊl/","SOHL","đế giày","The sole is soft."],
+["laces","/ˈleɪsɪz/","LAY-siz","dây giày","Tie your laces."],
+["Velcro","/ˈvelkroʊ/","VEL-kroh","khóa dán","Velcro shoes for the kids."],
+["toe","/toʊ/","TOH","ngón chân, mũi giày","My toes hurt."],
+["leather","/ˈleðər/","LETH-er","da","Real leather shoes."],
+["shoe box","/ˈʃuː bɑːks/","SHOO boks","hộp giày","Keep the shoe box."],
+["shoe shop","/ˈʃuː ʃɑːp/","SHOO shop","cửa hàng giày","There's a shoe shop in the mall."],
+["sales assistant","/seɪlz əˈsɪstənt/","SAYLZ a-SIS-tant","nhân viên bán hàng","Ask the sales assistant."],
+["socks","/sɑːks/","SOKS","tất","Try them on with socks."]
+],
+"actions":[
+["try on","/traɪ ɑːn/","TRY ON","đi thử","Can I try these on?"],
+["walk around","/wɔːk əˈraʊnd/","WAWK a-ROWND","đi thử vài bước","Walk around in them."],
+["fit","/fɪt/","FIT","vừa","They fit perfectly."],
+["pinch","/pɪntʃ/","PINCH","bị kẹp, chật","They pinch my toes."],
+["rub","/rʌb/","RUB","cọ xát","The back rubs my heel."],
+["tie (laces)","/taɪ/","TIE","buộc","Tie your laces."],
+["measure (feet)","/ˈmeʒər/","MEZH-er","đo (chân)","Let's measure your feet."],
+["break in","/breɪk ɪn/","BRAYK IN","đi cho quen (giày mới)","New shoes need breaking in."],
+["return / exchange","/rɪˈtɜːrn/ · /ɪksˈtʃeɪndʒ/","ri-TURN · iks-CHAYNJ","trả / đổi","Can I exchange them?"],
+["pay","/peɪ/","PAY","trả tiền","I'll pay by card."],
+["grow out of","/ɡroʊ aʊt əv/","GROH OWT of","lớn không vừa nữa","He grew out of his shoes."],
+["polish","/ˈpɑːlɪʃ/","POL-ish","đánh bóng","Polish your shoes."],
+["wear out","/wer aʊt/","WAIR OWT","mòn, hỏng","My sneakers are worn out."]
+],
+"expr":[
+["**Can** I **try** these **on**?","Tôi đi thử được không?"],
+["**What size** are you?","Bạn đi cỡ nào?"],
+["I'm a **size thirty-eight**.","Tôi đi cỡ 38."],
+["Do you have these in a **bigger size**?","Có cỡ to hơn không?"],
+["Do you have them in **black**?","Có màu đen không?"],
+["**How** do they **feel**?","Đi thấy thế nào?"],
+["They're **too tight**.","Chật quá."],
+["They're **a bit loose**.","Hơi rộng."],
+["They **fit perfectly**!","Vừa khít!"],
+["They're **really comfortable**.","Rất thoải mái."],
+["They **pinch** my **toes**.","Bị kẹp ngón chân."],
+["**Walk around** in them.","Đi thử vài bước."],
+["**How much** are **they**?","Bao nhiêu tiền?"],
+["Is there **any discount**?","Có giảm giá không?"],
+["**I'll take** them.","Tôi lấy đôi này."],
+["Can I **exchange** them if they **don't fit**?","Không vừa có đổi được không?"]
+],
+"patterns":[
+["Can I try + these / this + on?","Can I try these on?","Can I try this pair on?"],
+["Do you have these in + size / colour?","Do you have these in size 40?","Do you have these in white?"],
+["They're too + adjective","They're too tight.","They're too big."],
+["They're a bit + adjective","They're a bit loose.","They're a bit small."],
+["How do they + verb?","How do they feel?","How do they look?"],
+["They + verb + my + body part","They pinch my toes.","They rub my heel."],
+["I'm a size + number","I'm a size 38.","My son is a size 32."],
+["How much are + noun?","How much are these sneakers?","How much are the sandals?"],
+["I'll take + them / it","I'll take them.","I'll take the black ones."],
+["He's grown out of + noun","He's grown out of his shoes.","She's grown out of her sandals."]
+],
+"convs":[
+["In the shoe shop",[["Assistant","Hi, can I help you?"],["You","Yes, can I try these sneakers on?"],["Assistant","Sure. What size are you?"],["You","Thirty-nine."],["Assistant","Here you go. How do they feel?"],["You","A bit tight. Do you have them in a forty?"],["Assistant","Let me check. Yes, here."],["You","Perfect. How much are they?"]]],
+["Shoes for a child",[["Parent","My son needs new school shoes. He's grown out of his old ones."],["Assistant","Let's measure his feet. He's a size thirty-two."],["Parent","Do you have black ones with Velcro?"],["Assistant","Yes, these are very popular."],["Parent","Walk around in them, sweetie. How do they feel?"],["Child","Comfortable!"],["Parent","Great. We'll take them."]]],
+["Exchanging shoes",[["You","Hi, I bought these yesterday, but they rub my heel."],["Assistant","Do you have the receipt?"],["You","Yes, here it is."],["Assistant","Would you like a different size or a refund?"],["You","Can I try a half size bigger?"],["Assistant","Of course."]]]
+],
+"talks":[
+["Buying new sneakers",[["My old sneakers are worn out. Time for new ones.","Đôi giày cũ mòn rồi. Đến lúc mua mới."],["I'll look at the running shoes.","Xem giày chạy bộ."],["I like these white ones.","Thích đôi trắng này."],["Excuse me, can I try these on in a thirty-nine?","Xin lỗi, cho tôi thử cỡ 39."],["Hmm, they pinch my toes a little.","Hừm, hơi kẹp ngón chân."],["Let me try a forty.","Thử cỡ 40."],["Walk around... Yes, much better.","Đi thử vài bước... Đúng, tốt hơn nhiều."],["They're comfortable and light.","Thoải mái và nhẹ."],["How much? Is there a discount?","Bao nhiêu? Có giảm giá không?"],["I'll take them. I'll pay by card.","Lấy đôi này. Trả bằng thẻ."]]],
+["Shoes for the kids",[["The kids grow so fast.","Bọn trẻ lớn nhanh quá."],["Their shoes are too small again.","Giày lại chật rồi."],["Let's measure their feet.","Đo chân chúng."],["Velcro for my son. He can't tie laces yet.","Khóa dán cho con trai. Nó chưa biết buộc dây."],["Leave a little space for growing.","Chừa chút chỗ để chân lớn."]]],
+["When something goes wrong",[["My new shoes hurt.","Giày mới đau chân quá."],["They rub the back of my heel.","Cọ vào gót chân."],["I have a blister now.","Giờ bị phồng rộp."],["I'll take them back and exchange them.","Mang đi đổi."],["Good thing I kept the receipt.","May mà giữ hóa đơn."]]],
+["Thoughts in the shoe shop",[["Comfort is more important than style.","Thoải mái quan trọng hơn kiểu dáng."],["But these look really nice.","Nhưng đôi này đẹp thật."],["Do I really need another pair?","Mình có thật sự cần thêm đôi nữa không?"],["My old ones are broken. Yes, I do.","Đôi cũ hỏng rồi. Có, cần."],["One good pair is better than three cheap ones.","Một đôi tốt hơn ba đôi rẻ."]]],
+["Questions you ask yourself",[["What size am I in this brand?","Hãng này mình đi cỡ nào?"],["Do they fit?","Có vừa không?"],["Can I walk all day in these?","Đi cả ngày được không?"],["Do they go with my clothes?","Có hợp quần áo không?"],["Is the price OK?","Giá có ổn không?"]]]
+],
+"qa":[
+["What size shoes do you wear?","Size thirty-nine."],
+["What kind of shoes do you wear most?","Sneakers."],
+["Where do you buy shoes?","At a shoe shop in the mall, or online."],
+["Do you buy shoes online?","Sometimes, but sizes are a problem."],
+["How often do you buy new shoes?","About once a year."],
+["Do your kids need new shoes often?","Yes, every few months!"],
+["Comfort or style?","Comfort, always."],
+["Have you ever bought shoes that hurt?","Yes, I got blisters."],
+["Do you wear shoes inside your house?","No, we take them off at the door."],
+["How many pairs of shoes do you have?","About six pairs."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Practise shoes /ʃuːz/ (sh + z at the end) and size /saɪz/."],
+["Role-play","Act out Conversation 1, but change the problem: wrong colour, too expensive, too loose."],
+["Describe your shoes","Describe the shoes you are wearing: type, colour, how they feel."]
+],
+"mistakes":[
+["Can I wear these to try?","Can I try these on?","Use \"try on\"."],
+["My shoes size is 39.","My shoe size is 39. / I'm a size 39.","\"Shoe size\" (no s)."],
+["These shoes are narrow for me.","These shoes are too tight.","\"Too tight\" is more common."],
+["A shoe (for a pair).","A pair of shoes.","Use \"a pair of\"."],
+["The shoes is comfortable.","The shoes are comfortable.","Shoes = plural."]
+],
+"natural":[
+["Can I put these shoes on to test them?","Can I try these on?"],
+["What is your shoe number?","What size are you?"],
+["These shoes are the correct size.","They fit perfectly!"],
+["These shoes squeeze my toes.","They pinch my toes."],
+["I will buy these shoes.","I'll take them."]
+],
+"tips":["shoes /ʃuːz/: ends with a /z/ sound.","pair sounds like \"pear\".","sneakers: SNEE-kerz, long ee.","sandals: SAN-dlz, two syllables."]
+}

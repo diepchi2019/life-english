@@ -1,0 +1,111 @@
+{"n":63,
+"objects":[
+["school","/skuːl/","SKOOL","trường","We leave for school at 6:45."],
+["school gate","/skuːl ɡeɪt/","SKOOL GAYT","cổng trường","I'll meet you at the school gate."],
+["classroom","/ˈklæsruːm/","KLAS-room","lớp học","Go straight to your classroom."],
+["teacher","/ˈtiːtʃər/","TEE-cher","giáo viên","Say hello to your teacher."],
+["school bag / backpack","/ˈskuːl bæɡ/","SKOOL bag","cặp sách","Your school bag is heavy!"],
+["uniform","/ˈjuːnɪfɔːrm/","YOO-ni-form","đồng phục","Is your uniform clean?"],
+["water bottle","/ˈwɔːtər ˌbɑːtl/","WAW-ter BOT-l","bình nước","Don't forget your water bottle."],
+["lunch box","/ˈlʌntʃ bɑːks/","LUNCH boks","hộp cơm","Here's your lunch box."],
+["homework","/ˈhoʊmwɜːrk/","HOHM-wurk","bài tập về nhà","Did you pack your homework?"],
+["pencil case","/ˈpensl keɪs/","PEN-sl kays","hộp bút","Where's your pencil case?"],
+["school bus","/ˈskuːl bʌs/","SKOOL bus","xe buýt trường","The school bus is late."],
+["pickup time","/ˈpɪkʌp taɪm/","PIK-up time","giờ đón","Pickup time is 4:30."],
+["traffic","/ˈtræfɪk/","TRAF-ik","giao thông","The traffic near school is crazy."],
+["crossing","/ˈkrɔːsɪŋ/","KRAW-sing","vạch sang đường","Use the crossing."],
+["security guard","/sɪˈkjʊrəti ɡɑːrd/","si-KYOOR-i-tee GARD","bảo vệ","Say good morning to the guard."],
+["parents","/ˈperənts/","PAIR-ents","phụ huynh","Lots of parents are waiting."],
+["after-school class","/ˈæftər skuːl klæs/","AF-ter skool KLAS","lớp học thêm","She has an after-school class today."],
+["note","/noʊt/","NOHT","giấy nhắn","The teacher sent a note."]
+],
+"actions":[
+["take (kids) to school","/teɪk/","TAYK to SKOOL","đưa (con) đi học","I take the kids to school."],
+["drop off","/drɑːp ɔːf/","DROP OFF","đưa đến, thả xuống","I drop them off at 7."],
+["pick up","/pɪk ʌp/","PIK UP","đón","Who's picking them up today?"],
+["get ready","/ˈredi/","get RED-ee","chuẩn bị","Get ready for school."],
+["hurry","/ˈhɜːri/","HUR-ee","nhanh lên","Hurry, we're late!"],
+["say goodbye","/ɡʊdˈbaɪ/","SAY good-BYE","chào tạm biệt","Say goodbye to Mummy."],
+["wave","/weɪv/","WAYV","vẫy tay","Wave to your friends."],
+["hold hands","/hoʊld hændz/","HOHLD HANDZ","nắm tay","Hold my hand when we cross."],
+["cross the road","/krɔːs/","KRAWS the ROHD","sang đường","Look both ways before you cross the road."],
+["be late","/leɪt/","be LAYT","bị muộn","We're going to be late!"],
+["sign (a form)","/saɪn/","SINE","ký","I need to sign this form."],
+["wait for","/weɪt fɔːr/","WAYT for","đợi","Wait for me at the gate."],
+["carry","/ˈkæri/","KAR-ee","mang, xách","Can you carry your own bag?"]
+],
+"expr":[
+["**Time** for **school**!","Đến giờ đi học!"],
+["**Have** you got **everything**?","Có đủ đồ chưa con?"],
+["We're **going** to be **late**!","Mình sẽ muộn mất!"],
+["**Have** a **good day**!","Chúc con một ngày vui!"],
+["**Be good** and **listen** to your **teacher**.","Ngoan và nghe lời cô nhé."],
+["**See** you at **four thirty**.","Bốn rưỡi gặp lại."],
+["**Wait** for me at the **gate**.","Đợi mẹ ở cổng nhé."],
+["**Who's picking** them **up** today?","Hôm nay ai đón bọn trẻ?"],
+["I'll **pick** you **up** after **school**.","Tan học mẹ đón con."],
+["**Hold** my **hand**, please.","Nắm tay mẹ nào."],
+["**Look** both **ways**.","Nhìn cả hai phía."],
+["The **traffic** is **crazy** this **morning**.","Sáng nay đường đông kinh khủng."],
+["**Give** me a **kiss**. **Bye**!","Thơm mẹ cái nào. Tạm biệt!"],
+["**Did** you **have fun** today?","Hôm nay con có vui không?"],
+["**Sorry** I'm **late**!","Xin lỗi mẹ đến muộn!"],
+["**Let me** carry your **bag**.","Để mẹ xách cặp cho."]
+],
+"patterns":[
+["Time for + noun","Time for school!","Time for class!"],
+["Have you got + noun?","Have you got your water bottle?","Have you got your homework?"],
+["We're going to be + adjective","We're going to be late!","We're going to be early today."],
+["Who's + verb-ing + them + up today?","Who's picking them up today?","Who's taking them today?"],
+["I'll pick you up + time","I'll pick you up at 4:30.","I'll pick you up after your class."],
+["Wait for me at + place","Wait for me at the gate.","Wait for me by the guard's room."],
+["Be + adjective + and + verb","Be good and listen to your teacher.","Be careful and walk slowly."],
+["Did you have + noun + today?","Did you have fun today?","Did you have a test today?"],
+["Look + direction + before you + verb","Look both ways before you cross.","Look left before you go."],
+["Let me + verb + your + noun","Let me carry your bag.","Let me check your homework."]
+],
+"convs":[
+["The morning drop-off",[["Parent","Time for school! Have you got everything?"],["Child","Yes. Bag, water bottle, lunch box."],["Parent","Helmet on. Let's go. We're going to be late!"],["Child","The traffic is so slow."],["Parent","Here we are. Have a good day! Be good."],["Child","Bye, Mum!"],["Parent","See you at four thirty. Wait for me at the gate."]]],
+["Who's picking up?",[["A","Who's picking the kids up today?"],["B","I can't. I have a meeting until five."],["A","OK, I'll do it. Then I'll take her to her swimming class."],["B","Thanks. I'll cook dinner."],["A","Deal."]]],
+["After school",[["Parent","Hi sweetie! Sorry I'm late."],["Child","That's OK. I was talking with my friend."],["Parent","Did you have fun today?"],["Child","Yes! We did a science experiment."],["Parent","Cool! Let me carry your bag. Tell me everything."]]]
+],
+"talks":[
+["Morning school run",[["6:40. Time to take the kids to school.","Sáu giờ bốn mươi. Đến giờ đưa con đi học."],["Bags, water bottles, lunch boxes. Check.","Cặp, bình nước, hộp cơm. Đủ."],["Helmets on, everyone.","Mọi người đội mũ bảo hiểm."],["Raincoats under the seat, just in case.","Áo mưa dưới yên, phòng khi mưa."],["The traffic near the school is crazy.","Đường gần trường đông kinh khủng."],["I'll drop them off at the side gate.","Thả chúng ở cổng phụ."],["Have a good day, kids! Listen to your teacher.","Chúc các con ngày vui! Nghe lời cô nhé."],["They're waving. So cute.","Chúng đang vẫy tay. Dễ thương quá."],["OK, now to work.","Giờ đi làm thôi."]]],
+["Afternoon pickup",[["Pickup time is 4:30.","Giờ đón là bốn rưỡi."],["I'll leave work at 4:00.","Rời chỗ làm lúc bốn giờ."],["Lots of parents waiting.","Nhiều phụ huynh đang đợi."],["There she is!","Con bé kia rồi!"],["How was your day, sweetie?","Hôm nay thế nào con?"]]],
+["When something goes wrong",[["Oh no, he forgot his homework.","Ôi, thằng bé quên bài tập."],["I'll have to go back home.","Phải quay về nhà."],["Now we're really late.","Giờ thì muộn thật rồi."],["I'll explain to the teacher.","Sẽ giải thích với cô giáo."],["I'm stuck in traffic for pickup. I'll call the school.","Bị kẹt xe giờ đón. Gọi cho trường."]]],
+["Thoughts on the school run",[["Mornings are always a rush.","Buổi sáng lúc nào cũng vội."],["I love these few minutes with them, though.","Dù vậy vẫn thích mấy phút bên chúng."],["We talk about their friends on the way.","Trên đường nói chuyện về bạn bè chúng."],["Soon they'll want to go alone.","Chẳng mấy chốc chúng muốn tự đi."],["I'll enjoy it while I can.","Tận hưởng khi còn có thể."]]],
+["Questions you ask yourself",[["Did they pack everything?","Chúng mang đủ đồ chưa?"],["Will we be on time?","Có kịp giờ không?"],["Who's picking them up?","Ai đón chúng?"],["Do they have a class after school?","Chúng có học thêm không?"],["Did I sign the form?","Mình ký giấy chưa?"]]]
+],
+"qa":[
+["Who takes your kids to school?","I do in the morning, my partner picks them up."],
+["How do you get to school?","By motorbike."],
+["How long does it take?","About fifteen minutes."],
+["What time does school start?","At 7:15."],
+["What time is pickup?","At 4:30."],
+["Is the traffic bad near the school?","Yes, terrible in the morning."],
+["What do you talk about on the way?","Their friends and what they'll do today."],
+["Have you ever been late for pickup?","Yes, once. I felt terrible."],
+["Do your kids have after-school classes?","My daughter has English and swimming."],
+["Do you know your children's teachers?","Yes, we chat at the gate sometimes."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 quickly, like a busy morning. Copy the energy."],
+["Speak with your kids","Tomorrow on the way to school, use 3 sentences in English: Time for school! Have a good day! See you at four thirty!"],
+["Describe it live","Say Script 1 in your head during the school run."]
+],
+"mistakes":[
+["I bring my kids to school.","I take my kids to school.","Use \"take\" when you go with them."],
+["I go to pick my kids.","I go to pick up my kids.","\"Pick up\" for collecting people."],
+["Learn well!","Have a good day! / Work hard!","\"Learn well\" isn't natural in English."],
+["Wait me at the gate.","Wait for me at the gate.","\"Wait for\" someone."],
+["Are you happy at school today?","Did you have fun today?","More natural question."]
+],
+"natural":[
+["It is time to go to school.","Time for school!"],
+["Do you have all your things?","Have you got everything?"],
+["I will come to take you home after school.","I'll pick you up after school."],
+["Please be a good student.","Be good!"],
+["The roads are very busy.","The traffic's crazy."]
+],
+"tips":["school: SKOOL, don't add a vowel before s.","teacher: TEE-cher, long ee.","pick up links: \"pi-kup\".","late /leɪt/: say the final t."]
+}

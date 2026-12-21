@@ -1,0 +1,112 @@
+{"n":36,
+"objects":[
+["child (children)","/tʃaɪld/ · /ˈtʃɪldrən/","CHILD · CHIL-dren","đứa trẻ (bọn trẻ)","My children are six and nine."],
+["kid","/kɪd/","KID","đứa trẻ (thân mật)","The kids are playing."],
+["son","/sʌn/","SUN","con trai","My son loves football."],
+["daughter","/ˈdɔːtər/","DAW-ter","con gái","My daughter is in grade three."],
+["school","/skuːl/","SKOOL","trường học","How was school?"],
+["teacher","/ˈtiːtʃər/","TEE-cher","giáo viên","What did your teacher say?"],
+["classmate","/ˈklæsmeɪt/","KLAS-mayt","bạn cùng lớp","Who's your new classmate?"],
+["friend","/frend/","FREND","bạn","Did you play with your friends?"],
+["homework","/ˈhoʊmwɜːrk/","HOHM-wurk","bài tập về nhà","Do you have homework?"],
+["test","/test/","TEST","bài kiểm tra","How was the test?"],
+["feelings","/ˈfiːlɪŋz/","FEE-lingz","cảm xúc","Let's talk about your feelings."],
+["rule","/ruːl/","ROOL","quy định","That's the rule."],
+["screen time","/ˈskriːn taɪm/","SKREEN time","thời gian dùng màn hình","One hour of screen time."],
+["toy","/tɔɪ/","TOY","đồ chơi","Put your toys away."],
+["hug","/hʌɡ/","HUG","cái ôm","Come here, give me a hug."],
+["sticker","/ˈstɪkər/","STIK-er","nhãn dán, sticker","You get a sticker!"],
+["mess","/mes/","MES","sự bừa bộn","What a mess!"],
+["good job","/ɡʊd dʒɑːb/","good JOB","làm tốt lắm","Good job!"]
+],
+"actions":[
+["ask","/æsk/","ASK","hỏi","Ask your teacher."],
+["tell","/tel/","TEL","kể, bảo","Tell me about your day."],
+["listen","/ˈlɪsn/","LIS-n","lắng nghe","Please listen to me."],
+["explain","/ɪkˈspleɪn/","ik-SPLAYN","giải thích","Let me explain."],
+["praise","/preɪz/","PRAYZ","khen","Praise your child often."],
+["encourage","/ɪnˈkɜːrɪdʒ/","in-KUR-ij","động viên","Encourage them to try."],
+["calm down","/kɑːm daʊn/","KAHM DOWN","bình tĩnh lại","Calm down, please."],
+["share","/ʃer/","SHAIR","chia sẻ","Share your toys."],
+["say sorry","/ˈsɑːri/","SAY SOR-ee","xin lỗi","Say sorry to your sister."],
+["say thank you","/θæŋk juː/","SAY THANK you","nói cảm ơn","Say thank you to Grandma."],
+["behave","/bɪˈheɪv/","bi-HAYV","ngoan, cư xử đúng","Behave at the restaurant."],
+["tidy up","/ˈtaɪdi ʌp/","TY-dee UP","dọn dẹp","Tidy up your room."],
+["hurry up","/ˈhɜːri ʌp/","HUR-ee UP","nhanh lên","Hurry up, please."],
+["cry","/kraɪ/","KRY","khóc","Why are you crying?"]
+],
+"expr":[
+["**How** was **school** today?","Hôm nay ở trường thế nào?"],
+["What did you **learn** today?","Hôm nay con học gì?"],
+["**Tell** me about your **day**.","Kể cho mẹ nghe về ngày của con."],
+["I'm **proud** of you.","Bố/mẹ tự hào về con."],
+["**Good job**! / **Well done**!","Giỏi lắm!"],
+["**Use** your **words**.","Nói ra bằng lời đi con."],
+["**What's wrong**?","Có chuyện gì vậy?"],
+["**It's OK** to feel **sad**.","Buồn cũng không sao đâu."],
+["**Look** at me, please.","Nhìn mẹ này."],
+["**Inside voice**, please.","Nói nhỏ thôi con."],
+["**Be gentle** with your **sister**.","Nhẹ nhàng với em nhé."],
+["**What do** you **say**?","Con nói gì nào? (nhắc cảm ơn)"],
+["**Five more minutes**, then **bath**.","Năm phút nữa rồi đi tắm."],
+["That's **not OK**.","Như vậy là không được."],
+["I **love** you **so much**.","Bố/mẹ yêu con nhiều lắm."],
+["**Give** me a **hug**.","Ôm mẹ cái nào."]
+],
+"patterns":[
+["How was + noun + today?","How was school today?","How was your test today?"],
+["What did you + verb + today?","What did you learn today?","What did you eat today?"],
+["I'm proud of you for + verb-ing","I'm proud of you for trying.","I'm proud of you for sharing."],
+["It's OK to + verb / feel + adjective","It's OK to feel sad.","It's OK to make mistakes."],
+["Be + adjective + with + person","Be gentle with your sister.","Be kind with your friends."],
+["number + more minutes, then + noun","Five more minutes, then bath.","Two more minutes, then bed."],
+["Can you + verb, please?","Can you tidy up, please?","Can you look at me, please?"],
+["Why are you + verb-ing?","Why are you crying?","Why are you so quiet?"],
+["Let's + verb + together","Let's read together.","Let's tidy up together."],
+["If you + verb, + result","If you finish your homework, we can play.","If you tidy up, you get a sticker."]
+],
+"convs":[
+["After school",[["Parent","Hi sweetie! How was school today?"],["Child","Good. We had art class."],["Parent","What did you make?"],["Child","A paper boat. Look!"],["Parent","Wow, good job! I'm proud of you."],["Child","Can I show Daddy?"],["Parent","Of course."]]],
+["Big feelings",[["Parent","What's wrong? Why are you crying?"],["Child","My friend didn't play with me."],["Parent","Oh, that's sad. It's OK to feel sad."],["Child","I want to play with her tomorrow."],["Parent","You can ask her nicely tomorrow. Give me a hug."]]],
+["Sharing",[["Parent","Be gentle with your sister. Please share the blocks."],["Child","But they're mine!"],["Parent","I know. Let's take turns. Five minutes each."],["Child","OK. You go first."],["Parent","Good job! What does your sister say?"],["Sister","Thank you!"]]]
+],
+"talks":[
+["Talking with my kids after school",[["The kids are home. I want to hear about their day.","Bọn trẻ về rồi. Muốn nghe chúng kể về một ngày."],["I'll ask open questions, not just 'Was it good?'","Hỏi câu mở, không chỉ 'Có vui không?'"],["What made you laugh today?","Hôm nay điều gì làm con cười?"],["Who did you play with?","Con chơi với ai?"],["She looks tired. I'll give her a snack first.","Con bé trông mệt. Cho ăn nhẹ trước đã."],["He's quiet today. Maybe something happened.","Hôm nay thằng bé im lặng. Có lẽ có chuyện gì."],["I'll just listen and not interrupt.","Chỉ lắng nghe, không ngắt lời."],["I'm proud of them.","Mình tự hào về chúng."]]],
+["Giving instructions",[["OK, kids, listen please.","Nào các con, nghe này."],["Shoes off, bags on the hook.","Cởi giày, treo cặp lên móc."],["Wash your hands.","Rửa tay."],["Snack, then homework.","Ăn nhẹ, rồi làm bài."],["Then you can play.","Sau đó được chơi."]]],
+["When it gets difficult",[["They're fighting again.","Chúng lại cãi nhau."],["Stay calm. Don't shout.","Bình tĩnh. Đừng quát."],["Let's take a deep breath, everyone.","Mọi người hít thở sâu nào."],["What happened? One at a time.","Chuyện gì vậy? Từng đứa một."],["OK, say sorry and let's start again.","Được rồi, xin lỗi nhau và bắt đầu lại."]]],
+["Thoughts as a parent",[["They grow up so fast.","Chúng lớn nhanh quá."],["I want to speak English with them more.","Muốn nói tiếng Anh với chúng nhiều hơn."],["Maybe at dinner time.","Có lẽ vào giờ ăn tối."],["Learning together is fun.","Học cùng nhau thật vui."],["I'm a lucky parent.","Mình là phụ huynh may mắn."]]],
+["Questions you ask yourself",[["Is she OK?","Con bé có ổn không?"],["Did he eat enough today?","Hôm nay thằng bé ăn đủ chưa?"],["Am I too strict?","Mình có nghiêm khắc quá không?"],["How can I help them?","Làm sao giúp chúng đây?"],["Did I tell them I love them today?","Hôm nay mình nói yêu chúng chưa?"]]]
+],
+"qa":[
+["How old are your children?","Six and nine."],
+["What do you talk about after school?","Their friends and what they learned."],
+["Do you speak English with your kids?","A little, at dinner time."],
+["How do you praise your children?","I say \"Good job\" and give them a hug."],
+["What do you do when they fight?","I ask them to calm down and talk."],
+["Do your kids have screen time rules?","Yes, one hour a day."],
+["What's your child's favourite subject?","Art for my daughter, maths for my son."],
+["How do you calm your child down?","We breathe slowly together."],
+["What do you love most about your kids?","Their laughter."],
+["Do your children say thank you?","Usually, but sometimes I need to remind them."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 with a warm, happy voice. Copy the rising tone in questions."],
+["Speak with your kids","Today, ask your children 3 questions in English: How was school? What did you learn? Who did you play with?"],
+["Praise list","Say 8 ways to praise a child in English: Good job! Well done! I'm proud of you!..."]
+],
+"mistakes":[
+["How was your school today?","How was school today?","No \"your\" needed."],
+["What you learn today?","What did you learn today?","Past question: did + verb."],
+["Don't cry anymore!","It's OK. Tell me what's wrong.","Kinder and more natural."],
+["You are very good boy.","You're a very good boy.","Remember \"a\"."],
+["Give me hug.","Give me a hug.","\"A hug\"."]
+],
+"natural":[
+["Please tell me what happened at school.","How was school?"],
+["You did it very well.","Good job!"],
+["Please speak quietly.","Inside voice, please."],
+["What is the problem?","What's wrong?"],
+["I feel proud because of you.","I'm proud of you."]
+],
+"tips":["children: CHIL-dren, two syllables.","daughter: DAW-ter, the gh is silent.","proud /praʊd/: say the final d.","school: SKOOL, no extra vowel before the s."]
+}
