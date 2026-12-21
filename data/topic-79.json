@@ -1,0 +1,114 @@
+{"n":79,
+"objects":[
+["exercise / workout","/ˈeksərsaɪz/ · /ˈwɜːrkaʊt/","EK-ser-size · WURK-owt","bài tập thể dục","A 20-minute workout."],
+["yoga mat","/ˈjoʊɡə mæt/","YOH-ga MAT","thảm tập yoga","Roll out the yoga mat."],
+["dumbbells","/ˈdʌmbelz/","DUM-belz","tạ tay","Use light dumbbells."],
+["resistance band","/rɪˈzɪstəns bænd/","ri-ZIS-tans BAND","dây kháng lực","Pull the resistance band."],
+["jump rope","/ˈdʒʌmp roʊp/","JUMP rohp","dây nhảy","Skip with the jump rope."],
+["video","/ˈvɪdioʊ/","VID-ee-oh","video","I follow a workout video."],
+["timer","/ˈtaɪmər/","TY-mer","đồng hồ hẹn giờ","Set the timer for 30 seconds."],
+["set","/set/","SET","hiệp","Do three sets."],
+["rep (repetition)","/rep/","REP","lần lặp","Ten reps."],
+["push-up","/ˈpʊʃ ʌp/","PUSH-up","chống đẩy","Do ten push-ups."],
+["squat","/skwɑːt/","SKWOT","động tác squat","Fifteen squats."],
+["sit-up","/ˈsɪt ʌp/","SIT-up","gập bụng","Twenty sit-ups."],
+["plank","/plæŋk/","PLANK","động tác plank","Hold the plank."],
+["lunge","/lʌndʒ/","LUNJ","chùng chân","Ten lunges each leg."],
+["stretch","/stretʃ/","STRECH","bài giãn cơ","Do some stretches."],
+["muscles","/ˈmʌslz/","MUS-lz","cơ bắp","My muscles hurt."],
+["sweat","/swet/","SWET","mồ hôi","I'm covered in sweat."],
+["water","/ˈwɔːtər/","WAW-ter","nước","Drink some water."],
+["towel","/ˈtaʊəl/","TOW-el","khăn","Wipe your face with a towel."],
+["breath","/breθ/","BRETH","hơi thở","Catch your breath."]
+],
+"actions":[
+["work out / exercise","/wɜːrk aʊt/","WURK OWT","tập thể dục","I work out at home."],
+["warm up","/wɔːrm ʌp/","WORM UP","khởi động","Warm up for five minutes."],
+["cool down","/kuːl daʊn/","KOOL DOWN","thả lỏng","Cool down and stretch."],
+["stretch","/stretʃ/","STRECH","giãn cơ","Stretch your legs."],
+["bend","/bend/","BEND","cúi, gập","Bend your knees."],
+["lift","/lɪft/","LIFT","nâng","Lift your arms."],
+["hold","/hoʊld/","HOHLD","giữ","Hold for 30 seconds."],
+["breathe (in / out)","/briːð/","BREETH","hít / thở","Breathe in... breathe out."],
+["jump","/dʒʌmp/","JUMP","nhảy","Jump on the spot."],
+["count","/kaʊnt/","KOWNT","đếm","Count to ten."],
+["rest","/rest/","REST","nghỉ","Rest for 20 seconds."],
+["repeat","/rɪˈpiːt/","ri-PEET","lặp lại","Repeat three times."],
+["keep going","/kiːp ˈɡoʊɪŋ/","KEEP GOH-ing","tiếp tục","Keep going!"],
+["sweat","/swet/","SWET","đổ mồ hôi","I sweat a lot."]
+],
+"expr":[
+["**Let's** work **out**!","Tập thôi!"],
+["**Warm up** first.","Khởi động trước."],
+["**Keep** your **back straight**.","Giữ lưng thẳng."],
+["**Bend** your **knees**.","Gập đầu gối."],
+["**Hold** it... **hold** it...","Giữ... giữ..."],
+["**Breathe**!","Thở đi!"],
+["**Ten more** seconds!","Thêm mười giây!"],
+["**Keep going**, you can **do** it!","Tiếp tục, bạn làm được!"],
+["**Almost** there!","Sắp xong rồi!"],
+["I'm **out** of **breath**.","Tôi hụt hơi rồi."],
+["I'm **so sweaty**.","Tôi ướt đẫm mồ hôi."],
+["My **legs** are **killing** me.","Chân tôi đau chết đi được."],
+["I **feel** the **burn**!","Thấy cơ nóng lên rồi!"],
+["**Good** workout!","Buổi tập tốt!"],
+["**No pain**, **no gain**.","Không có đau thì không có tiến bộ."],
+["**Same time** tomorrow?","Mai cùng giờ nhé?"]
+],
+"patterns":[
+["Do + number + noun","Do ten push-ups.","Do three sets."],
+["Hold for + time","Hold for 30 seconds.","Hold for one minute."],
+["Keep your + body part + adjective","Keep your back straight.","Keep your arms up."],
+["Rest for + time + then + verb","Rest for 20 seconds, then repeat.","Rest for a minute, then do squats."],
+["I'm out of + noun","I'm out of breath.","I'm out of energy."],
+["My + body part + hurt(s)","My legs hurt.","My arms hurt."],
+["I work out + frequency","I work out three times a week.","I work out every morning."],
+["number + more + noun!","Five more reps!","Ten more seconds!"],
+["It's good for + noun","It's good for your back.","It's good for your heart."],
+["I want to + verb","I want to get stronger.","I want to lose weight."]
+],
+"convs":[
+["Working out together",[["A","Let's work out! Warm up first."],["B","OK. Jumping jacks for one minute?"],["A","Good. Now ten squats. Keep your back straight."],["B","Like this?"],["A","Bend your knees more. Perfect!"],["B","I'm out of breath already!"],["A","Keep going, almost there!"]]],
+["With a child",[["Child","Can I exercise with you?"],["Parent","Sure! Let's do star jumps. Ready?"],["Child","One, two, three..."],["Parent","Great! Now let's hold a plank. Ten seconds."],["Child","This is hard!"],["Parent","Five, four, three, two, one. You did it!"]]],
+["Talking about exercise",[["Colleague","You look fit. Do you go to the gym?"],["You","No, I work out at home. Just twenty minutes a day."],["Colleague","Really? What do you do?"],["You","I follow a video. Squats, push-ups, planks."],["Colleague","Maybe I should try that."]]]
+],
+"talks":[
+["My 20-minute home workout",[["OK, workout time. Twenty minutes.","Giờ tập rồi. Hai mươi phút."],["Roll out the mat and get some water.","Trải thảm và lấy nước."],["Warm up: march on the spot for two minutes.","Khởi động: dậm chân tại chỗ hai phút."],["Now fifteen squats. Bend the knees, back straight.","Giờ mười lăm cái squat. Gập gối, lưng thẳng."],["Ten push-ups. On my knees is OK.","Mười cái chống đẩy. Chống gối cũng được."],["Hold the plank for thirty seconds. Breathe!","Giữ plank ba mươi giây. Thở!"],["Rest for twenty seconds.","Nghỉ hai mươi giây."],["Repeat. Second set.","Lặp lại. Hiệp hai."],["I'm sweating a lot. Keep going!","Ra nhiều mồ hôi. Tiếp tục!"],["Last set. Almost there.","Hiệp cuối. Sắp xong."],["Cool down and stretch. Good workout!","Thả lỏng và giãn cơ. Buổi tập tốt!"]]],
+["Morning stretches",[["Just a quick stretch this morning.","Sáng nay chỉ giãn cơ nhanh."],["Arms up, reach high.","Giơ tay lên cao."],["Touch my toes.","Chạm ngón chân."],["Roll my shoulders.","Xoay vai."],["I feel awake now.","Giờ thấy tỉnh táo rồi."]]],
+["When it goes wrong",[["Ouch, my back hurts.","Ối, lưng đau."],["I didn't warm up properly.","Mình không khởi động kỹ."],["I'll stop and rest today.","Hôm nay dừng và nghỉ."],["My legs are so sore from yesterday.","Chân đau nhức từ hôm qua."],["Easy workout today.","Hôm nay tập nhẹ thôi."]]],
+["Thoughts about exercise",[["I don't have time for the gym.","Không có thời gian đi gym."],["But twenty minutes at home is enough.","Nhưng hai mươi phút ở nhà là đủ."],["I feel better and sleep better.","Thấy khỏe hơn và ngủ ngon hơn."],["Exercise helps my back pain too.","Tập thể dục cũng đỡ đau lưng."],["The hardest part is starting.","Khó nhất là bắt đầu."]]],
+["Questions you ask yourself",[["How many reps was that?","Được mấy lần rồi?"],["Is my back straight?","Lưng thẳng chưa?"],["Can I do one more set?","Làm thêm một hiệp được không?"],["Did I drink enough water?","Uống đủ nước chưa?"],["When will I work out next?","Lần tới tập khi nào?"]]]
+],
+"qa":[
+["Do you exercise at home?","Yes, about twenty minutes a day."],
+["What exercises do you do?","Squats, push-ups and planks."],
+["When do you work out?","In the morning, before the kids wake up."],
+["Do you follow videos?","Yes, there are lots of free ones."],
+["How many push-ups can you do?","About fifteen."],
+["Do you warm up first?","Yes, always."],
+["Do your kids exercise with you?","Sometimes. They love jumping jacks."],
+["Why do you exercise?","To stay healthy and have more energy."],
+["What's the hardest exercise for you?","The plank!"],
+["Do you get sore muscles?","Yes, especially after squats."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 with energy, like a trainer. Count reps out loud in English."],
+["Workout in English","Do a short workout and count every rep in English. Say each instruction before you do it."],
+["Be the trainer","Give a friend (or yourself) 6 workout instructions in English."]
+],
+"mistakes":[
+["I play sport at home.","I work out at home. / I exercise at home.","Use \"work out\" or \"exercise\"."],
+["Do 10 times push-up.","Do 10 push-ups.","Number + plural noun."],
+["I'm tired breath.","I'm out of breath.","Fixed phrase."],
+["My legs are pain.","My legs hurt. / My legs are sore.","Use \"hurt\" or \"sore\"."],
+["Make exercise.","Do exercise. / Exercise.","Use \"do\" or the verb itself."]
+],
+"natural":[
+["Please continue, you are able to finish.","Keep going, you can do it!"],
+["I cannot breathe well now.","I'm out of breath."],
+["My legs feel very painful.","My legs are killing me."],
+["The workout is nearly finished.","Almost there!"],
+["Shall we exercise at the same time tomorrow?","Same time tomorrow?"]
+],
+"tips":["muscles: MUS-lz, the c is silent.","breathe /briːð/ (verb) vs breath /breθ/ (noun).","exercise: EK-ser-size, stress on the first syllable.","squat: SKWOT, starts with /skw/."]
+}

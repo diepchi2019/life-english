@@ -1,0 +1,113 @@
+{"n":91,
+"objects":[
+["suitcase","/ˈsuːtkeɪs/","SOOT-kays","va li","Pack your suitcase."],
+["carry-on bag","/ˈkæri ɑːn bæɡ/","KAR-ee on BAG","hành lý xách tay","One carry-on bag only."],
+["backpack","/ˈbækpæk/","BAK-pak","ba lô","I'll take a backpack."],
+["passport","/ˈpæspɔːrt/","PAS-port","hộ chiếu","Don't forget your passport."],
+["ticket","/ˈtɪkɪt/","TIK-it","vé","Print the tickets."],
+["checklist","/ˈtʃeklɪst/","CHEK-list","danh sách kiểm tra","Use a packing checklist."],
+["clothes","/kloʊðz/","KLOHZ","quần áo","Pack clothes for five days."],
+["swimsuit","/ˈswɪmsuːt/","SWIM-soot","đồ bơi","Bring your swimsuit."],
+["toiletries","/ˈtɔɪlətriz/","TOY-li-treez","đồ vệ sinh cá nhân","Put the toiletries in a bag."],
+["toothbrush","/ˈtuːθbrʌʃ/","TOOTH-brush","bàn chải","Did you pack your toothbrush?"],
+["charger","/ˈtʃɑːrdʒər/","CHAR-jer","sạc","Phone charger!"],
+["adapter","/əˈdæptər/","a-DAP-ter","ổ chuyển đổi","Do we need an adapter?"],
+["medicine","/ˈmedsn/","MED-sin","thuốc","Pack some medicine."],
+["sunscreen","/ˈsʌnskriːn/","SUN-skreen","kem chống nắng","Don't forget sunscreen."],
+["snacks","/snæks/","SNAKS","đồ ăn vặt","Snacks for the kids."],
+["zip / zipper","/zɪp/","ZIP","khóa kéo","The zip won't close."],
+["weight limit","/ˈweɪt ˌlɪmɪt/","WAYT LIM-it","giới hạn cân nặng","The weight limit is 23 kilos."],
+["luggage tag","/ˈlʌɡɪdʒ tæɡ/","LUG-ij TAG","thẻ hành lý","Put a luggage tag on it."],
+["scale","/skeɪl/","SKAYL","cái cân","Weigh it on the scale."],
+["liquids","/ˈlɪkwɪdz/","LIK-widz","chất lỏng","Liquids in a small bag."]
+],
+"actions":[
+["pack","/pæk/","PAK","xếp đồ, đóng gói","I pack the night before."],
+["unpack","/ʌnˈpæk/","un-PAK","dỡ đồ","Let's unpack at the hotel."],
+["fold","/foʊld/","FOHLD","gấp","Fold the shirts."],
+["roll","/roʊl/","ROHL","cuộn","Roll your clothes to save space."],
+["fit","/fɪt/","FIT","vừa, nhét vừa","It won't fit."],
+["zip up","/zɪp ʌp/","ZIP UP","kéo khóa","Zip up the suitcase."],
+["weigh","/weɪ/","WAY","cân","Weigh the suitcase."],
+["check (off)","/tʃek/","CHEK","đánh dấu","Check it off the list."],
+["leave out","/liːv aʊt/","LEEV OWT","bỏ lại","Leave out the heavy jacket."],
+["take out","/teɪk aʊt/","TAYK OWT","lấy ra","Take out some shoes."],
+["forget","/fərˈɡet/","fer-GET","quên","Don't forget anything!"],
+["sit on (the suitcase)","/sɪt ɑːn/","SIT ON","ngồi lên (va li)","Sit on it so I can close it!"],
+["label","/ˈleɪbl/","LAY-bl","dán nhãn","Label your bag."]
+],
+"expr":[
+["Have you **started packing**?","Bạn bắt đầu xếp đồ chưa?"],
+["**Don't forget** your **passport**!","Đừng quên hộ chiếu!"],
+["**What** should I **bring**?","Mình nên mang gì?"],
+["**Pack light**.","Mang ít đồ thôi."],
+["I **always** pack **too much**.","Tôi lúc nào cũng mang quá nhiều."],
+["It **won't close**!","Không đóng được!"],
+["**Sit on** it while I **zip** it **up**.","Ngồi lên đi để tôi kéo khóa."],
+["It's **over** the **weight limit**.","Quá cân rồi."],
+["**Take something out**.","Bỏ bớt cái gì ra."],
+["**Roll** your clothes to **save space**.","Cuộn quần áo cho đỡ tốn chỗ."],
+["**Just in case**.","Phòng khi cần."],
+["Is that **everything**?","Đủ hết chưa?"],
+["Let me **check** the **list** again.","Để tôi xem lại danh sách."],
+["**Did** you **pack** the **chargers**?","Bạn bỏ sạc vào chưa?"],
+["We can **buy it there**.","Mình có thể mua ở đó."],
+["**Ready** to **go**!","Sẵn sàng lên đường!"]
+],
+"patterns":[
+["Have you + past participle + ...?","Have you started packing?","Have you packed your swimsuit?"],
+["Don't forget + noun","Don't forget your passport.","Don't forget the adapter."],
+["What should I + verb?","What should I bring?","What should I wear on the plane?"],
+["It won't + verb","It won't close.","It won't fit."],
+["It's over the + noun","It's over the weight limit.","It's over the size limit."],
+["verb + to + verb","Roll your clothes to save space.","Weigh it to check the limit."],
+["Bring + noun, just in case","Bring a jacket, just in case.","Bring medicine, just in case."],
+["Did you pack + noun?","Did you pack the chargers?","Did you pack my glasses?"],
+["We can buy + it / them + there","We can buy sunscreen there.","We can buy snacks there."],
+["I always + verb + too much","I always pack too much.","I always bring too many shoes."]
+],
+"convs":[
+["Packing together",[["A","Have you started packing?"],["B","Not yet. What should I bring? It's three days at the beach."],["A","Swimsuits, T-shirts, shorts, and sunscreen."],["B","Should I bring a jacket?"],["A","A light one, just in case. And pack light!"],["B","I always pack too much."]]],
+["The suitcase won't close",[["A","It won't close!"],["B","Sit on it while I zip it up."],["A","OK... it's closed!"],["B","Let me weigh it. Oh no, it's over the weight limit."],["A","Take out some shoes. You have four pairs!"],["B","Fine. Two pairs."]]],
+["Last check",[["A","Passports?"],["B","In my bag."],["A","Tickets? Chargers?"],["B","Yes and yes. And the kids' medicine."],["A","Is that everything?"],["B","Let me check the list again... Ready to go!"]]]
+],
+"talks":[
+["Packing for a family trip",[["We leave tomorrow. Time to pack.","Mai đi rồi. Xếp đồ thôi."],["I'll make a checklist first.","Lập danh sách trước."],["Clothes for four days. Roll them to save space.","Quần áo cho bốn ngày. Cuộn lại cho đỡ chỗ."],["Swimsuits, hats, sunscreen.","Đồ bơi, mũ, kem chống nắng."],["Toiletries in a small bag.","Đồ vệ sinh vào túi nhỏ."],["Medicine for the kids, just in case.","Thuốc cho bọn trẻ, phòng khi cần."],["Phone chargers and the power bank.","Sạc điện thoại và sạc dự phòng."],["Passports and tickets in my carry-on.","Hộ chiếu và vé trong hành lý xách tay."],["Let me weigh the suitcase. Twenty kilos. OK.","Cân va li. Hai mươi cân. Ổn."],["Check the list one more time. Ready!","Xem danh sách lần nữa. Xong!"]]],
+["Packing light for a work trip",[["Just two nights. One small bag.","Chỉ hai đêm. Một túi nhỏ."],["Two shirts, one pair of trousers.","Hai áo sơ mi, một quần."],["Laptop and charger.","Laptop và sạc."],["No checked bag. Faster at the airport.","Không ký gửi. Nhanh hơn ở sân bay."],["Done in fifteen minutes.","Xong trong mười lăm phút."]]],
+["When something goes wrong",[["The zip is broken!","Khóa kéo hỏng rồi!"],["I'll use the old suitcase.","Dùng va li cũ."],["Where's my passport? Not in the drawer!","Hộ chiếu đâu? Không có trong ngăn kéo!"],["Phew, it's in my jacket pocket.","May quá, trong túi áo khoác."],["I forgot the adapter. We can buy one there.","Quên ổ chuyển đổi. Mua ở đó vậy."]]],
+["Thoughts while packing",[["I always pack too much.","Mình lúc nào cũng mang quá nhiều."],["Do I really need five pairs of shoes?","Có thật cần năm đôi giày không?"],["Pack light, travel happy.","Mang nhẹ, đi vui."],["I'm so excited about this trip.","Háo hức chuyến đi quá."],["The kids can't sleep, they're so excited too.","Bọn trẻ cũng háo hức không ngủ được."]]],
+["Questions you ask yourself",[["Did I pack the passports?","Bỏ hộ chiếu chưa?"],["Will it be cold there?","Ở đó có lạnh không?"],["Is it over the weight limit?","Có quá cân không?"],["Can I take this on the plane?","Mang cái này lên máy bay được không?"],["What did I forget?","Mình quên gì nhỉ?"]]]
+],
+"qa":[
+["Do you pack light?","No, I always pack too much!"],
+["When do you pack?","The night before."],
+["Do you use a checklist?","Yes, on my phone."],
+["Do you roll or fold your clothes?","I roll them."],
+["What do you always forget?","My charger."],
+["What's in your carry-on bag?","Passport, wallet, phone, and snacks."],
+["Who packs for the kids?","I do. They'd only pack toys!"],
+["Have you ever been over the weight limit?","Yes, I had to pay extra."],
+["Do you bring medicine when you travel?","Yes, always."],
+["What's the most important thing to pack?","My passport."]
+],
+"exercises":[
+["Shadowing","Play Conversation 2 with feeling. Practise suitcase /ˈsuːtkeɪs/ and passport /ˈpæspɔːrt/."],
+["Your list","Say your packing list for a 3-day beach trip in English, 12 items."],
+["Describe it live","Next time you pack, say Script 1 or 2 in your head."]
+],
+"mistakes":[
+["Prepare the luggage.","Pack (my suitcase).","\"Pack\" is the natural verb."],
+["I bring too many luggages.","I bring too much luggage.","\"Luggage\" is uncountable."],
+["The suitcase is overweight 2 kilos.","The suitcase is 2 kilos over the limit.","Natural word order."],
+["Don't forget bring passport.","Don't forget to bring your passport.","\"Forget to + verb\"."],
+["I keep the passport in hand luggage.","I keep my passport in my carry-on.","\"Carry-on\" is common."]
+],
+"natural":[
+["Have you begun to put things in the suitcase?","Have you started packing?"],
+["Please bring only a few things.","Pack light!"],
+["The suitcase is too heavy.","It's over the weight limit."],
+["In case we need it.","Just in case."],
+["We have finished preparing.","Ready to go!"]
+],
+"tips":["suitcase: SOOT-kays, stress on SOOT.","luggage: LUG-ij, two syllables.","passport: PAS-port, stress on PAS.","weigh sounds like \"way\"."]
+}

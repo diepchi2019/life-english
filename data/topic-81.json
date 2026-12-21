@@ -1,0 +1,112 @@
+{"n":81,
+"objects":[
+["running shoes","/ˈrʌnɪŋ ʃuːz/","RUN-ing SHOOZ","giày chạy bộ","I need new running shoes."],
+["park","/pɑːrk/","PARK","công viên","I run in the park."],
+["lake","/leɪk/","LAYK","hồ","We walk around the lake."],
+["path / track","/pæθ/ · /træk/","PATH · TRAK","đường chạy","Stay on the path."],
+["route","/ruːt/","ROOT","lộ trình","This is my usual route."],
+["distance","/ˈdɪstəns/","DIS-tans","quãng đường","What distance do you run?"],
+["kilometre","/kɪˈlɑːmɪtər/","ki-LOM-i-ter","ki-lô-mét","I run five kilometres."],
+["pace","/peɪs/","PAYS","tốc độ","Slow down your pace."],
+["steps","/steps/","STEPS","bước chân","10,000 steps a day."],
+["running app","/ˈrʌnɪŋ æp/","RUN-ing AP","ứng dụng chạy bộ","My running app tracks my distance."],
+["smartwatch","/ˈsmɑːrtwɑːtʃ/","SMART-woch","đồng hồ thông minh","My smartwatch counts my steps."],
+["headphones","/ˈhedfoʊnz/","HED-fohnz","tai nghe","I listen to music with headphones."],
+["water bottle","/ˈwɔːtər ˌbɑːtl/","WAW-ter BOT-l","bình nước","Bring a water bottle."],
+["cap","/kæp/","KAP","mũ lưỡi trai","Wear a cap in the sun."],
+["sunrise","/ˈsʌnraɪz/","SUN-rize","bình minh","I run at sunrise."],
+["fresh air","/freʃ er/","FRESH AIR","không khí trong lành","I love the fresh air."],
+["side stitch","/saɪd stɪtʃ/","SIDE STICH","đau xóc hông","I have a side stitch."],
+["marathon","/ˈmærəθɑːn/","MAR-a-thon","marathon","Maybe I'll run a marathon one day."]
+],
+"actions":[
+["go for a run / walk","/rʌn/ · /wɔːk/","goh for a RUN · WAWK","đi chạy / đi bộ","Let's go for a walk."],
+["run","/rʌn/","RUN","chạy","I run three times a week."],
+["jog","/dʒɑːɡ/","JOG","chạy chậm","Let's jog slowly."],
+["walk","/wɔːk/","WAWK","đi bộ","I walk after dinner."],
+["speed up","/spiːd ʌp/","SPEED UP","tăng tốc","Speed up for the last kilometre."],
+["slow down","/sloʊ daʊn/","SLOH DOWN","chậm lại","Slow down, I can't keep up!"],
+["keep up (with)","/kiːp ʌp/","KEEP UP","theo kịp","I can't keep up with you."],
+["warm up","/wɔːrm ʌp/","WORM UP","khởi động","Warm up before you run."],
+["stretch","/stretʃ/","STRECH","giãn cơ","Stretch after running."],
+["track","/træk/","TRAK","ghi lại, theo dõi","The app tracks my run."],
+["catch (your) breath","/breθ/","KACH your BRETH","lấy lại hơi","Let me catch my breath."],
+["train (for)","/treɪn/","TRAYN","luyện tập (cho)","I'm training for a 10K."],
+["sweat","/swet/","SWET","ra mồ hôi","I sweat a lot in this heat."],
+["get fit","/fɪt/","get FIT","khỏe mạnh lên","I want to get fit."]
+],
+"expr":[
+["**Let's** go for a **walk**.","Đi dạo thôi."],
+["Do you **want** to **come** for a **run**?","Bạn muốn đi chạy cùng không?"],
+["I **run** around the **lake** every **morning**.","Sáng nào tôi cũng chạy quanh hồ."],
+["**Slow down**, I can't **keep up**!","Chậm lại, tôi theo không kịp!"],
+["Let me **catch** my **breath**.","Để tôi lấy lại hơi."],
+["**How far** did you **run**?","Bạn chạy bao xa?"],
+["I did **five K** today.","Hôm nay tôi chạy năm cây số."],
+["**Nice** and **easy**.","Nhẹ nhàng thôi."],
+["It's **too hot** to run **now**.","Giờ nóng quá không chạy được."],
+["**Early morning** is **best**.","Sáng sớm là tốt nhất."],
+["I **hit** **ten thousand** steps!","Tôi đạt mười nghìn bước!"],
+["I've got a **stitch**.","Tôi bị đau xóc hông."],
+["The **air** is **so fresh**.","Không khí trong lành quá."],
+["**Same route** as **usual**?","Đường quen như mọi khi?"],
+["**Good job**! **New record**!","Giỏi lắm! Kỷ lục mới!"],
+["**Let's walk** for a **bit**.","Đi bộ một chút nhé."]
+],
+"patterns":[
+["Let's go for a + noun","Let's go for a walk.","Let's go for a run."],
+["Do you want to come for a + noun?","Do you want to come for a run?","Do you want to come for a walk?"],
+["I + verb + around + place","I run around the lake.","I walk around the park."],
+["How far did you + verb?","How far did you run?","How far did you walk?"],
+["I can't keep up with + person","I can't keep up with you.","I can't keep up with the group."],
+["It's too + adjective + to + verb","It's too hot to run.","It's too late to walk."],
+["I'm training for + noun","I'm training for a 10K.","I'm training for a half marathon."],
+["I want to + verb + by + time","I want to run 10K by June.","I want to get fit by summer."],
+["Let me + verb","Let me catch my breath.","Let me drink some water."],
+["number + times a week","I run three times a week.","I walk five times a week."]
+],
+"convs":[
+["Running together",[["A","Do you want to come for a run tomorrow?"],["B","Sure. What time?"],["A","Five thirty, before it gets hot."],["B","That's early! How far do you usually run?"],["A","About five K around the lake."],["B","OK, but slow down if I can't keep up!"]]],
+["During the run",[["A","How are you doing?"],["B","I've got a stitch. Let me catch my breath."],["A","Let's walk for a bit."],["B","Thanks. OK, I'm ready."],["A","Nice and easy. One more lap."],["B","Done! New record for me!"]]],
+["Evening walk",[["Partner","Let's go for a walk after dinner."],["You","Good idea. I've only done four thousand steps today."],["Partner","Around the park?"],["You","Yes. Let's bring the kids."],["Partner","The air is so fresh tonight."]]]
+],
+"talks":[
+["Morning run around the lake",[["It's 5:30. Time for my run.","Năm rưỡi. Đến giờ chạy bộ."],["Running shoes, cap, water bottle.","Giày chạy, mũ, bình nước."],["Start the running app.","Bật ứng dụng chạy bộ."],["Warm up with a fast walk.","Khởi động bằng đi bộ nhanh."],["Now jog slowly. Nice and easy.","Giờ chạy chậm. Nhẹ nhàng thôi."],["Lots of people are exercising already.","Nhiều người đã tập rồi."],["Two kilometres. I feel good.","Hai cây số. Thấy ổn."],["Speed up a little for the last kilometre.","Tăng tốc chút cho cây số cuối."],["Done! Five K in thirty-two minutes.","Xong! Năm cây số trong ba mươi hai phút."],["Stretch, drink water, and watch the sunrise.","Giãn cơ, uống nước, ngắm bình minh."]]],
+["Evening walk with family",[["Let's go for a walk after dinner.","Đi dạo sau bữa tối."],["The kids ride their bikes.","Bọn trẻ đạp xe."],["We walk slowly and chat.","Chúng mình đi chậm và trò chuyện."],["Ten thousand steps today!","Hôm nay mười nghìn bước!"],["A great way to end the day.","Cách tuyệt vời để kết thúc ngày."]]],
+["When it goes wrong",[["I've got a stitch in my side.","Bị đau xóc hông."],["Slow down and breathe deeply.","Chậm lại và hít thở sâu."],["It's raining. I'll walk instead.","Trời mưa. Đi bộ thay vậy."],["My knee hurts a little.","Đầu gối hơi đau."],["I'll rest tomorrow.","Mai nghỉ."]]],
+["Thoughts while running",[["Running clears my mind.","Chạy bộ làm đầu óc thông thoáng."],["I have my best ideas here.","Mình nghĩ ra ý tưởng hay nhất ở đây."],["I was slower last month.","Tháng trước chạy chậm hơn."],["Maybe I'll try a 10K race this year.","Có lẽ năm nay thử giải 10 cây số."],["One step at a time.","Từng bước một."]]],
+["Questions you ask yourself",[["How far have I run?","Chạy được bao xa rồi?"],["Should I speed up or slow down?","Nên tăng tốc hay chậm lại?"],["Is it too hot to run?","Có nóng quá để chạy không?"],["How many steps today?","Hôm nay bao nhiêu bước?"],["Can I do one more lap?","Thêm một vòng được không?"]]]
+],
+"qa":[
+["Do you run or walk?","I walk every day and run twice a week."],
+["Where do you run?","Around the lake near my house."],
+["What time do you run?","Early in the morning, before it gets hot."],
+["How far do you run?","About five kilometres."],
+["Do you use a running app?","Yes, it tracks my distance and pace."],
+["Do you listen to music while running?","Yes, or English podcasts."],
+["How many steps do you walk a day?","About eight thousand."],
+["Have you ever run a race?","Not yet, but I want to."],
+["Do you run alone or with friends?","Usually alone, sometimes with a friend."],
+["Why do you like running?","It clears my mind."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Practise run /rʌn/ vs ran /ræn/, and walk /wɔːk/ (the l is silent)."],
+["Listen and run","On your next walk or run, say Script 1 in your head or listen to this topic's lines."],
+["Your routine","Describe your exercise week in 5 sentences: when, where, how far, how you feel."]
+],
+"mistakes":[
+["I go running at the lake around.","I run around the lake.","Simple word order."],
+["I walk 5 kilometer.","I walk 5 kilometres.","Plural after numbers."],
+["I'm very tired breath.","I'm out of breath.","Fixed phrase."],
+["Run slow.","Run slowly. / Slow down.","Use the adverb."],
+["I go to walk after dinner.","I go for a walk after dinner.","Use \"go for a walk\"."]
+],
+"natural":[
+["Would you like to walk with me?","Let's go for a walk."],
+["Please run slower, I cannot follow you.","Slow down, I can't keep up!"],
+["What distance did you complete?","How far did you run?"],
+["I need to rest and breathe.","Let me catch my breath."],
+["The weather is too hot for running now.","It's too hot to run now."]
+],
+"tips":["walk /wɔːk/: the l is silent.","kilometre: ki-LOM-i-ter (US) or KIL-o-mee-ter (UK).","route: ROOT or ROWT, both are OK.","breath /breθ/ ends with th."]
+}
