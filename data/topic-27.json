@@ -1,0 +1,112 @@
+{"n":27,
+"objects":[
+["shower","/ˈʃaʊər/","SHOW-er","vòi sen, việc tắm","I take a shower every morning."],
+["shower head","/ˈʃaʊər hed/","SHOW-er hed","đầu vòi sen","The shower head is blocked."],
+["hot water","/hɑːt ˈwɔːtər/","HOT WAW-ter","nước nóng","There's no hot water."],
+["water heater","/ˈwɔːtər ˌhiːtər/","WAW-ter hee-ter","bình nóng lạnh","Turn on the water heater."],
+["shampoo","/ʃæmˈpuː/","sham-POO","dầu gội","We're out of shampoo."],
+["conditioner","/kənˈdɪʃənər/","kon-DISH-un-er","dầu xả","Use some conditioner."],
+["shower gel / body wash","/ˈʃaʊər dʒel/","SHOW-er jel","sữa tắm","This shower gel smells nice."],
+["soap","/soʊp/","SOHP","xà phòng","The soap is slippery."],
+["sponge / loofah","/spʌndʒ/ · /ˈluːfə/","SPUNJ · LOO-fa","bông tắm","Use the loofah."],
+["towel","/ˈtaʊəl/","TOW-el","khăn tắm","Pass me a towel."],
+["bathrobe","/ˈbæθroʊb/","BATH-rohb","áo choàng tắm","I'll wear my bathrobe."],
+["hair dryer","/ˈher ˌdraɪər/","HAIR dry-er","máy sấy tóc","Where's the hair dryer?"],
+["bath mat","/ˈbæθ mæt/","BATH mat","thảm phòng tắm","Stand on the bath mat."],
+["shower curtain","/ˈʃaʊər ˌkɜːrtn/","SHOW-er KUR-tn","rèm phòng tắm","Close the shower curtain."],
+["bucket and scoop","/ˈbʌkɪt/ · /skuːp/","BUK-it · SKOOP","xô và gáo","Grandma uses a bucket and scoop."],
+["bubbles","/ˈbʌblz/","BUB-lz","bọt","The kids love bubbles."],
+["steam","/stiːm/","STEEM","hơi nước","The mirror is covered in steam."],
+["dirty clothes","/ˈdɜːrti kloʊðz/","DUR-tee KLOHZ","quần áo bẩn","Put your dirty clothes in the basket."]
+],
+"actions":[
+["take a shower","/teɪk ə ˈʃaʊər/","TAYK a SHOW-er","tắm vòi sen","I take a shower at night."],
+["have a bath","/hæv ə bæθ/","HAV a BATH","tắm bồn","The kids have a bath."],
+["turn on / off","/tɜːrn/","TURN on · TURN off","bật / tắt","Turn on the hot water."],
+["get undressed","/ʌnˈdrest/","get un-DREST","cởi đồ","Get undressed and get in."],
+["get in / get out","/ɡet ɪn/","get IN · get OWT","vào / ra","Get out, it's my turn!"],
+["wash your hair","/wɑːʃ jɔːr her/","WASH your HAIR","gội đầu","I wash my hair every day."],
+["rinse off","/rɪns ɔːf/","RINSS OFF","xả sạch","Rinse off the soap."],
+["scrub","/skrʌb/","SKRUB","kỳ cọ","Scrub your knees."],
+["lather","/ˈlæðər/","LATH-er","tạo bọt","Lather the shampoo."],
+["dry off","/draɪ ɔːf/","DRY OFF","lau khô người","Dry off with the towel."],
+["blow-dry","/ˈbloʊ draɪ/","BLOH-dry","sấy tóc","I blow-dry my hair."],
+["wrap (in a towel)","/ræp/","RAP","quấn (khăn)","Wrap the baby in a towel."],
+["get dressed","/ɡet drest/","get DREST","mặc đồ","Get dressed quickly, it's cold."],
+["adjust (the temperature)","/əˈdʒʌst/","a-JUST","điều chỉnh","Adjust the water temperature."]
+],
+"expr":[
+["I'm going to **take** a **shower**.","Tôi đi tắm đây."],
+["**Is anyone** in the **shower**?","Có ai trong phòng tắm không?"],
+["The water's **freezing**!","Nước lạnh cóng!"],
+["The water's **too hot**.","Nước nóng quá."],
+["There's **no hot water**.","Không có nước nóng."],
+["Did you **turn on** the **water heater**?","Bạn bật bình nóng lạnh chưa?"],
+["**Hurry up**, I need to **shower** too!","Nhanh lên, tôi cũng cần tắm!"],
+["**Don't** take **too long**.","Đừng tắm lâu quá."],
+["**Wash** behind your **ears**.","Rửa sau tai nữa."],
+["**Close** your **eyes**, shampoo **coming**!","Nhắm mắt lại, dầu gội đây!"],
+["**Rinse** all the **soap off**.","Xả hết xà phòng đi."],
+["**Careful**, the floor is **slippery**.","Cẩn thận, sàn trơn."],
+["Can you **pass** me a **towel**?","Đưa giúp cái khăn?"],
+["I **feel** so **fresh** now.","Giờ thấy sảng khoái quá."],
+["**Bath time**!","Đến giờ tắm rồi!"],
+["**Hang** your **towel** to **dry**.","Treo khăn cho khô."]
+],
+"patterns":[
+["I'm going to + verb","I'm going to take a shower.","I'm going to wash my hair."],
+["Is anyone in the + noun?","Is anyone in the shower?","Is anyone in the bathroom?"],
+["The water's too + adjective","The water's too hot.","The water's too cold."],
+["Did you + verb + the + noun?","Did you turn on the water heater?","Did you rinse off the soap?"],
+["Hurry up, I need to + verb + too","Hurry up, I need to shower too!","Hurry up, I need to brush my teeth too!"],
+["Don't take too + adjective","Don't take too long.","Don't use too much water."],
+["Can you pass me + noun?","Can you pass me a towel?","Can you pass me the shampoo?"],
+["I feel + adjective + now","I feel so fresh now.","I feel awake now."],
+["I take a shower + time","I take a shower every morning.","I take a shower after exercise."],
+["It's + noun + time","It's bath time!","It's shower time!"]
+],
+"convs":[
+["Waiting for the shower",[["A","Is anyone in the shower?"],["B","Yes, me! Five minutes."],["A","Hurry up, I need to shower too!"],["B","OK, OK. Just rinsing my hair."],["A","And don't use all the hot water!"],["B","Too late, sorry!"]]],
+["Bath time for a child",[["Parent","Bath time! Get undressed, please."],["Child","Can I have bubbles?"],["Parent","Yes. Is the water OK? Not too hot?"],["Child","It's perfect."],["Parent","Close your eyes, shampoo coming!"],["Child","Don't get it in my eyes!"],["Parent","All done. Let me wrap you in a towel."]]],
+["No hot water",[["A","The water's freezing!"],["B","Did you turn on the water heater?"],["A","Oh... no, I forgot."],["B","Turn it on and wait fifteen minutes."],["A","I don't have time. Cold shower it is!"]]]
+],
+"talks":[
+["My evening shower",[["I'm hot and sticky. Time for a shower.","Nóng và nhớp nháp quá. Đi tắm thôi."],["I'll turn on the water heater first.","Bật bình nóng lạnh trước."],["Get a clean towel and clean clothes.","Lấy khăn sạch và quần áo sạch."],["Put my dirty clothes in the basket.","Cho quần áo bẩn vào giỏ."],["Turn on the water. Hmm, a little too hot.","Mở nước. Hừm, hơi nóng."],["I'll adjust it. Perfect.","Chỉnh lại. Vừa rồi."],["Wash my hair with shampoo, then conditioner.","Gội đầu bằng dầu gội, rồi dầu xả."],["Now the shower gel. It smells like coconut.","Giờ sữa tắm. Thơm mùi dừa."],["Rinse everything off.","Xả sạch hết."],["Turn off the water and dry off.","Tắt nước và lau khô người."],["Careful, the floor is slippery. Ah, I feel so fresh.","Cẩn thận, sàn trơn. A, thấy sảng khoái quá."]]],
+["Giving the kids a bath",[["Bath time, kids!","Tắm thôi các con!"],["Fill the tub with warm water.","Đổ nước ấm vào chậu."],["Test the water with my elbow.","Thử nước bằng khuỷu tay."],["Wash their hair. Close your eyes!","Gội đầu. Nhắm mắt lại!"],["Scrub those dirty knees.","Kỳ đầu gối bẩn."],["Out you get! Wrap up in a towel.","Ra nào! Quấn khăn vào."]]],
+["When something goes wrong",[["The water is freezing!","Nước lạnh cóng!"],["I forgot to turn on the water heater.","Quên bật bình nóng lạnh."],["And the shower head is half blocked.","Và đầu vòi sen bị tắc một nửa."],["I'll soak it in vinegar tonight.","Tối nay ngâm giấm."],["And we're out of shampoo. I'll use the kids' one.","Hết dầu gội. Dùng của bọn trẻ vậy."]]],
+["Thoughts in the shower",[["The shower is the best place to think.","Phòng tắm là nơi suy nghĩ tốt nhất."],["I get my best ideas here.","Mình nảy ra ý tưởng hay nhất ở đây."],["I should take shorter showers to save water.","Nên tắm nhanh hơn để tiết kiệm nước."],["But it's so relaxing after a long day.","Nhưng thư giãn quá sau ngày dài."],["Five more minutes...","Năm phút nữa thôi..."]]],
+["Questions you ask yourself",[["Is the water hot yet?","Nước nóng chưa?"],["Did I bring a towel?","Mình mang khăn chưa?"],["Did I rinse all the shampoo out?","Xả hết dầu gội chưa?"],["Is it my turn?","Đến lượt mình chưa?"],["Should I wash my hair today?","Hôm nay có gội đầu không?"]]]
+],
+"qa":[
+["Do you shower in the morning or at night?","At night, before bed."],
+["How long are your showers?","About ten minutes."],
+["Do you wash your hair every day?","Every other day."],
+["Do you prefer hot or cold showers?","Warm, not too hot."],
+["Do you have a bathtub?","No, just a shower."],
+["Who bathes the kids?","My partner and I take turns."],
+["Do your kids like bath time?","They love it, especially with bubbles."],
+["What shower gel do you use?","One that smells like coconut."],
+["Do you blow-dry your hair?","Only when I'm in a hurry."],
+["Have you ever run out of hot water?","Yes, it's the worst!"]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 and repeat. Practise shower /ˈʃaʊər/ and shampoo /ʃæmˈpuː/: start with a clear \"sh\"."],
+["Describe it live","Tonight, say Script 1 in your head while you shower."],
+["Bath time","Describe how you give a child a bath in 6 sentences."]
+],
+"mistakes":[
+["I go to bath.","I'm going to take a shower. / I'm going to have a bath.","Use \"take a shower\" or \"have a bath\"."],
+["Wash my head.","Wash my hair.","In English we wash our hair."],
+["Open the hot water.","Turn on the hot water.","Use \"turn on\"."],
+["The water is very cold, can't bath.","The water's freezing!","Short and natural."],
+["Wipe my body with a towel.","Dry off with a towel.","Use \"dry off\"."]
+],
+"natural":[
+["I will go to wash my body now.","I'm going to take a shower."],
+["Is there a person using the shower?","Is anyone in the shower?"],
+["The water is extremely cold.","The water's freezing!"],
+["Please give me a towel.","Can you pass me a towel?"],
+["I feel very clean and fresh.","I feel so fresh now."]
+],
+"tips":["shower: SHOW-er, rhymes with \"flower\".","shampoo: sham-POO, stress on POO.","towel: TOW-el, two short syllables.","bath /bæθ/ ends with th: tongue between the teeth."]
+}

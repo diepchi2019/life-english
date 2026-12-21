@@ -1,5 +1,5 @@
 // Life English offline cache. Bump VERSION when files change.
-const VERSION='le-v6';
+const VERSION='le-v7';
 const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','data/topics.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

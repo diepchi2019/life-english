@@ -1,0 +1,112 @@
+{"n":32,
+"objects":[
+["sofa / couch","/ˈsoʊfə/ · /kaʊtʃ/","SOH-fa · KOWCH","ghế sofa","Let's sit on the sofa."],
+["TV","/ˌtiːˈviː/","tee-VEE","ti vi","What's on TV?"],
+["remote (control)","/rɪˈmoʊt/","ri-MOHT","điều khiển","Where's the remote?"],
+["series / show","/ˈsɪriːz/ · /ʃoʊ/","SEER-eez · SHOH","phim bộ / chương trình","Let's watch our show."],
+["episode","/ˈepɪsoʊd/","EP-i-sohd","tập phim","Just one more episode."],
+["movie / film","/ˈmuːvi/ · /fɪlm/","MOO-vee · FILM","phim","Let's watch a movie."],
+["book","/bʊk/","BOOK","sách","I'm reading a good book."],
+["phone","/foʊn/","FOHN","điện thoại","Put your phone down."],
+["social media","/ˈsoʊʃl ˈmiːdiə/","SOH-shul MEE-dee-a","mạng xã hội","I spend too much time on social media."],
+["music","/ˈmjuːzɪk/","MYOO-zik","âm nhạc","Put on some music."],
+["headphones","/ˈhedfoʊnz/","HED-fohnz","tai nghe","I use headphones at night."],
+["snack","/snæk/","SNAK","đồ ăn vặt","A small snack."],
+["cup of tea","/kʌp əv tiː/","KUP of TEE","tách trà","A cup of herbal tea."],
+["blanket","/ˈblæŋkɪt/","BLANG-kit","chăn","Get under the blanket."],
+["balcony","/ˈbælkəni/","BAL-ka-nee","ban công","Let's sit on the balcony."],
+["candle","/ˈkændl/","KAN-dl","nến","Light a candle."],
+["game","/ɡeɪm/","GAYM","trò chơi","Let's play a game."],
+["free time","/friː taɪm/","FREE TIME","thời gian rảnh","I don't have much free time."]
+],
+"actions":[
+["relax","/rɪˈlæks/","ri-LAKS","thư giãn","I relax after dinner."],
+["chill (out)","/tʃɪl/","CHILL","nghỉ ngơi (thân mật)","Let's just chill tonight."],
+["watch TV","/wɑːtʃ/","WOCH tee-VEE","xem ti vi","We watch TV together."],
+["binge-watch","/ˈbɪndʒ wɑːtʃ/","BINJ-woch","xem liền nhiều tập","We binge-watched the whole series."],
+["read","/riːd/","REED","đọc","I read before bed."],
+["scroll","/skroʊl/","SKROHL","lướt (điện thoại)","Stop scrolling!"],
+["listen to music","/ˈlɪsn/","LIS-n to MYOO-zik","nghe nhạc","I listen to music."],
+["lie down","/laɪ daʊn/","LIE DOWN","nằm xuống","I just want to lie down."],
+["put your feet up","/fiːt/","put your FEET UP","gác chân lên, nghỉ ngơi","Put your feet up."],
+["switch off","/swɪtʃ ɔːf/","SWICH OFF","tắt máy (thư giãn đầu óc)","I need to switch off from work."],
+["catch up (on)","/kætʃ ʌp/","KACH UP","xem tiếp, bắt kịp","I'm catching up on my show."],
+["chat","/tʃæt/","CHAT","tán gẫu","We chat about our day."],
+["stretch","/stretʃ/","STRECH","giãn cơ","I do some stretches."],
+["take a walk","/teɪk ə wɔːk/","TAYK a WAWK","đi dạo","Let's take a walk after dinner."]
+],
+"expr":[
+["**Finally**, some **time** for **me**.","Cuối cùng cũng có thời gian cho mình."],
+["I'm **exhausted**.","Tôi kiệt sức rồi."],
+["Let's **just chill** tonight.","Tối nay nghỉ ngơi thôi."],
+["**What's on** TV?","Ti vi có gì hay?"],
+["**Where's** the **remote**?","Điều khiển đâu?"],
+["**Just one more** episode!","Một tập nữa thôi!"],
+["**No spoilers**!","Đừng tiết lộ nội dung!"],
+["**Put** your **phone down**.","Bỏ điện thoại xuống đi."],
+["I've been **scrolling** for an **hour**.","Tôi lướt điện thoại cả tiếng rồi."],
+["**What** do you **feel** like **doing**?","Bạn muốn làm gì?"],
+["I **don't mind**. You **choose**.","Sao cũng được. Bạn chọn đi."],
+["**Put** your **feet up**.","Gác chân lên nghỉ đi."],
+["This is **so relaxing**.","Thư giãn quá."],
+["**How** was your **day**?","Hôm nay thế nào?"],
+["I **need** to **switch off**.","Tôi cần để đầu óc nghỉ ngơi."],
+["**It's late**. Let's **stop here**.","Muộn rồi. Dừng ở đây thôi."]
+],
+"patterns":[
+["Let's just + verb","Let's just chill tonight.","Let's just watch a movie."],
+["What do you feel like + verb-ing?","What do you feel like doing?","What do you feel like watching?"],
+["Just one more + noun","Just one more episode.","Just one more chapter."],
+["I've been + verb-ing + for + time","I've been scrolling for an hour.","I've been reading for twenty minutes."],
+["I need to + verb","I need to switch off.","I need to relax."],
+["I don't mind. You + verb","I don't mind. You choose.","I don't mind. You decide."],
+["Put your + noun + down / up","Put your phone down.","Put your feet up."],
+["How was your + noun?","How was your day?","How was work?"],
+["This is so + adjective","This is so relaxing.","This is so good."],
+["It's late. Let's + verb","It's late. Let's stop here.","It's late. Let's go to bed."]
+],
+"convs":[
+["After dinner",[["A","Finally, the kids are asleep. What do you feel like doing?"],["B","I'm exhausted. Let's just chill."],["A","Movie or our show?"],["B","Our show. We're on episode five."],["A","OK. Where's the remote?"],["B","Under the cushion. No spoilers, you watched ahead!"]]],
+["Too much phone",[["A","You've been on your phone for an hour."],["B","I know. I'm just scrolling."],["A","Put it down. Let's take a walk."],["B","Good idea. I need some fresh air."],["A","Fifteen minutes around the lake?"],["B","Perfect."]]],
+["Asking about the evening",[["Colleague","What do you usually do in the evening?"],["You","After the kids go to bed, I read or watch a series."],["Colleague","What are you watching now?"],["You","A Korean drama. It's really good."],["Colleague","I'll try it. No spoilers!"]]]
+],
+"talks":[
+["A relaxing evening",[["The kids are asleep. Finally, some time for me.","Bọn trẻ ngủ rồi. Cuối cùng cũng có thời gian cho mình."],["I'll make a cup of herbal tea.","Pha một tách trà thảo mộc."],["Turn off the big light. Just the small lamp.","Tắt đèn lớn. Chỉ để đèn nhỏ."],["Sit on the sofa and put my feet up.","Ngồi lên sofa và gác chân lên."],["Should I watch something or read?","Xem gì đó hay đọc sách nhỉ?"],["I'll read for thirty minutes.","Đọc ba mươi phút."],["Phone on silent. No work emails.","Điện thoại để im lặng. Không email công việc."],["This is so relaxing.","Thư giãn quá."],["OK, one episode of my show, then bed.","Được rồi, một tập phim rồi đi ngủ."]]],
+["Evening walk",[["It's cooler now. Let's take a walk.","Giờ mát rồi. Đi dạo thôi."],["The lake is beautiful at night.","Hồ về đêm đẹp quá."],["Lots of people are exercising.","Nhiều người đang tập thể dục."],["I feel better already.","Thấy dễ chịu rồi."],["We should do this every night.","Nên làm vậy mỗi tối."]]],
+["When it goes wrong",[["I said one episode. Now it's midnight.","Đã bảo một tập. Giờ nửa đêm rồi."],["I'll be so tired tomorrow.","Mai sẽ mệt lắm đây."],["And I've been scrolling for an hour.","Và lướt điện thoại cả tiếng."],["Where did the evening go?","Buổi tối đi đâu mất rồi?"],["Tomorrow: phone in another room.","Mai: để điện thoại phòng khác."]]],
+["Thoughts in the evening",[["Today was a long day.","Hôm nay là một ngày dài."],["I need to switch off from work.","Cần để đầu óc nghỉ ngơi khỏi công việc."],["Reading helps me more than my phone.","Đọc sách giúp mình hơn điện thoại."],["I want more evenings like this.","Muốn có nhiều buổi tối như thế này."],["Tomorrow will be better.","Mai sẽ tốt hơn."]]],
+["Questions you ask yourself",[["What should I watch tonight?","Tối nay xem gì?"],["Where's the remote?","Điều khiển đâu?"],["How long have I been on my phone?","Mình dùng điện thoại bao lâu rồi?"],["Is it time for bed?","Đến giờ ngủ chưa?"],["What can I do to relax?","Làm gì để thư giãn nhỉ?"]]]
+],
+"qa":[
+["What do you do to relax in the evening?","I read or watch a series."],
+["What are you watching at the moment?","A Korean drama."],
+["How much time do you spend on your phone?","Too much! About two hours."],
+["Do you watch TV with your family?","Yes, at the weekend."],
+["Do you like reading?","Yes, but I don't have much time."],
+["Do you go for evening walks?","Sometimes, around the lake."],
+["What helps you switch off from work?","Music and a cup of tea."],
+["Do you binge-watch shows?","Too often!"],
+["What time do you stop using your phone?","I try to stop at ten."],
+["What's your perfect evening?","Good food, a movie, and an early night."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 and repeat with a relaxed, tired voice."],
+["Describe it live","Tonight, describe what you're doing to relax in English, using Script 1."],
+["Your evening","Talk for 1 minute about your perfect evening."]
+],
+"mistakes":[
+["I see TV.","I watch TV.","We watch TV, not see TV."],
+["I play phone.","I'm on my phone. / I'm using my phone.","\"Play\" is for games."],
+["Relax myself.","Relax.","\"Relax\" doesn't need \"myself\"."],
+["I'm very tiring.","I'm very tired.","Tired = how you feel. Tiring = what makes you tired."],
+["Open the TV.","Turn on the TV.","Use \"turn on\"."]
+],
+"natural":[
+["I am extremely tired.","I'm exhausted."],
+["Let us rest tonight.","Let's just chill tonight."],
+["Please do not tell me what happens.","No spoilers!"],
+["What would you like to do?","What do you feel like doing?"],
+["I need to stop thinking about work.","I need to switch off."]
+],
+"tips":["relax: ri-LAKS, stress on the second syllable.","series: SEER-eez, it's the same in singular and plural.","episode: EP-i-sohd, stress on the first syllable.","watch /wɑːtʃ/ ends with ch."]
+}
