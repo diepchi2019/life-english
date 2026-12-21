@@ -1,0 +1,114 @@
+{"n":14,
+"objects":[
+["breakfast","/ˈbrekfəst/","BREK-fust","bữa sáng","What's for breakfast?"],
+["bread","/bred/","BRED","bánh mì","Toast some bread."],
+["toast","/toʊst/","TOHST","bánh mì nướng","I'll have toast with butter."],
+["toaster","/ˈtoʊstər/","TOHS-ter","máy nướng bánh mì","Put the bread in the toaster."],
+["egg","/eɡ/","EG","trứng","Two eggs, please."],
+["frying pan","/ˈfraɪɪŋ pæn/","FRY-ing pan","chảo","Heat the frying pan."],
+["butter","/ˈbʌtər/","BUT-er","bơ","Spread some butter."],
+["jam","/dʒæm/","JAM","mứt","Strawberry jam, please."],
+["cereal","/ˈsɪriəl/","SEER-ee-ul","ngũ cốc","The kids want cereal."],
+["bowl","/boʊl/","BOHL","bát","Pour the cereal into a bowl."],
+["milk","/mɪlk/","MILK","sữa","Add some milk."],
+["noodle soup","/ˈnuːdl suːp/","NOO-dl SOOP","phở, bún nước","We have noodle soup on Sundays."],
+["sticky rice","/ˈstɪki raɪs/","STIK-ee RICE","xôi","I bought sticky rice for breakfast."],
+["banh mi sandwich","/bɑːn miː/","BAHN MEE","bánh mì kẹp","A banh mi on the way to work."],
+["fruit","/fruːt/","FROOT","trái cây","Some fruit with breakfast."],
+["yoghurt","/ˈjoʊɡərt/","YOH-gurt","sữa chua","A yoghurt for my son."],
+["juice","/dʒuːs/","JOOS","nước ép","Orange juice, please."],
+["plate","/pleɪt/","PLAYT","đĩa","Put the eggs on a plate."],
+["microwave","/ˈmaɪkrəweɪv/","MY-kroh-wayv","lò vi sóng","Heat the milk in the microwave."],
+["lunch box","/ˈlʌntʃ bɑːks/","LUNCH boks","hộp cơm","Put the snack in the lunch box."]
+],
+"actions":[
+["make breakfast","/meɪk/","MAYK BREK-fust","làm bữa sáng","I make breakfast at 6:30."],
+["fry","/fraɪ/","FRY","rán, chiên","Fry two eggs."],
+["boil","/bɔɪl/","BOYL","luộc, đun sôi","Boil the eggs for seven minutes."],
+["scramble","/ˈskræmbl/","SKRAM-bl","đánh trứng chiên tơi","I'll scramble some eggs."],
+["crack","/kræk/","KRAK","đập (trứng)","Crack the eggs into a bowl."],
+["toast","/toʊst/","TOHST","nướng (bánh mì)","Toast the bread."],
+["spread","/spred/","SPRED","phết","Spread butter on the toast."],
+["slice","/slaɪs/","SLICE","cắt lát","Slice the banana."],
+["pour","/pɔːr/","POR","rót","Pour the milk."],
+["heat up","/hiːt ʌp/","HEET UP","hâm nóng","Heat up yesterday's soup."],
+["set the table","/set ðə ˈteɪbl/","SET the TAY-bl","bày bàn ăn","Can you set the table?"],
+["hurry","/ˈhɜːri/","HUR-ee","nhanh lên","Hurry, the bus is coming!"],
+["skip (breakfast)","/skɪp/","SKIP","bỏ (bữa sáng)","Don't skip breakfast."],
+["eat on the go","/ɡoʊ/","EET on the GOH","ăn vội trên đường","I eat on the go."]
+],
+"expr":[
+["**What's** for **breakfast**?","Sáng nay ăn gì?"],
+["**Breakfast** is **ready**!","Bữa sáng xong rồi!"],
+["**Come** and **eat**!","Ra ăn đi!"],
+["How do you **want** your **eggs**?","Bạn muốn trứng thế nào?"],
+["**Fried**, please. **Runny** in the **middle**.","Ốp la, lòng đào nhé."],
+["We're **running late**!","Mình muộn rồi!"],
+["**Eat** it in the **car**.","Ăn trong xe nhé."],
+["**Don't** skip **breakfast**.","Đừng bỏ bữa sáng."],
+["Finish your **milk**, please.","Uống hết sữa đi con."],
+["I'm **not hungry** yet.","Tôi chưa đói."],
+["Can I have **more**?","Cho thêm được không?"],
+["The **toast** is **burnt**!","Bánh mì cháy rồi!"],
+["**Pass** the **butter**, please.","Đưa giúp hộp bơ."],
+["Just a **quick** breakfast **today**.","Hôm nay ăn sáng nhanh thôi."],
+["Let's **go out** for **phở**.","Mình ra ngoài ăn phở đi."],
+["**Mmm**, this is **delicious**.","Ừm, ngon quá."]
+],
+"patterns":[
+["What's for + meal?","What's for breakfast?","What's for lunch?"],
+["How do you want your + noun?","How do you want your eggs?","How do you want your toast?"],
+["I'll + verb + while you + verb","I'll make the eggs while you set the table.","I'll make toast while you get dressed."],
+["Do you want + noun + or + noun?","Do you want cereal or toast?","Do you want milk or juice?"],
+["Can I have + more / another + noun?","Can I have more rice?","Can I have another egg?"],
+["Finish your + noun","Finish your milk.","Finish your eggs."],
+["noun + is ready!","Breakfast is ready!","The toast is ready!"],
+["We're running late, so + clause","We're running late, so eat in the car.","We're running late, so just have a banana."],
+["Let's + verb","Let's go out for phở.","Let's have eggs today."],
+["I usually have + noun + for breakfast","I usually have banh mi for breakfast.","I usually have noodles for breakfast."]
+],
+"convs":[
+["A family breakfast",[["Parent","Breakfast is ready! Come and eat!"],["Child","What's for breakfast?"],["Parent","Fried eggs and toast. Do you want milk or juice?"],["Child","Juice, please. Can I have jam on my toast?"],["Parent","Sure. Pass me your plate."],["Child","Mmm, this is delicious!"]]],
+["Running late",[["A","We're running late! Hurry up!"],["B","But I haven't eaten breakfast."],["A","Take this banana and a yoghurt."],["B","Can I eat in the car?"],["A","Yes, but don't make a mess."],["B","OK. I'll buy a banh mi at school, too."]]],
+["Weekend breakfast out",[["A","It's Sunday. Let's go out for breakfast."],["B","Good idea. Phở or sticky rice?"],["A","Phở. I want something hot."],["B","The place on the corner is good."],["A","Let's go before it gets busy."]]]
+],
+"talks":[
+["Making breakfast for the family",[["Six thirty. Time to make breakfast.","Sáu giờ rưỡi. Đến giờ làm bữa sáng."],["What do we have? Eggs, bread and some fruit.","Có gì nhỉ? Trứng, bánh mì và ít trái cây."],["I'll put the bread in the toaster.","Cho bánh mì vào máy nướng."],["Now heat the frying pan with a little oil.","Giờ làm nóng chảo với chút dầu."],["Crack the eggs into the pan.","Đập trứng vào chảo."],["My daughter likes them runny. My son likes them well done.","Con gái thích lòng đào. Con trai thích chín kỹ."],["The toast is ready. Spread some butter.","Bánh mì nướng xong. Phết ít bơ."],["Slice a banana and pour the milk.","Cắt chuối và rót sữa."],["Set the table. Plates, forks, cups.","Bày bàn. Đĩa, nĩa, cốc."],["Breakfast is ready! Come and eat!","Bữa sáng xong rồi! Ra ăn đi!"]]],
+["A quick breakfast on a busy day",[["No time this morning.","Sáng nay không có thời gian."],["Just a bowl of cereal.","Chỉ một bát ngũ cốc thôi."],["Pour the milk. Eat quickly.","Rót sữa. Ăn nhanh."],["I'll buy a coffee on the way.","Mua cà phê trên đường."],["Tomorrow I'll get up earlier.","Mai sẽ dậy sớm hơn."]]],
+["When something goes wrong",[["Oh no, the toast is burnt!","Ôi, bánh mì cháy rồi!"],["I'll make another slice.","Làm lát khác thôi."],["And the egg broke in the pan.","Và quả trứng vỡ trong chảo."],["Never mind. Scrambled eggs today!","Không sao. Hôm nay trứng bác vậy!"],["We're out of milk too. Juice it is.","Lại hết sữa. Uống nước ép vậy."]]],
+["Thoughts at breakfast",[["Breakfast is the most important meal.","Bữa sáng là bữa quan trọng nhất."],["The kids need energy for school.","Bọn trẻ cần năng lượng để đi học."],["I always eat too fast.","Mình lúc nào cũng ăn quá nhanh."],["I'd like a slow breakfast at the weekend.","Cuối tuần muốn ăn sáng thong thả."],["Maybe phở on Sunday.","Chủ nhật ăn phở chăng."]]],
+["Questions you ask yourself",[["What should we have today?","Hôm nay ăn gì đây?"],["Are there any eggs left?","Còn trứng không?"],["Is the toast ready?","Bánh mì nướng xong chưa?"],["Did the kids eat enough?","Bọn trẻ ăn đủ chưa?"],["Do I have time to sit down?","Có kịp ngồi xuống ăn không?"]]]
+],
+"qa":[
+["What do you usually have for breakfast?","Usually banh mi or noodle soup."],
+["Who makes breakfast in your house?","I do, on weekdays."],
+["Do you ever skip breakfast?","Sometimes, when I'm late."],
+["How do you like your eggs?","Fried, with a runny yolk."],
+["Do you eat breakfast at home or outside?","At home on weekdays, outside at the weekend."],
+["What do your kids eat for breakfast?","Cereal with milk, or toast."],
+["What time do you have breakfast?","Around a quarter to seven."],
+["Do you drink coffee with breakfast?","Yes, always."],
+["What's your favourite Vietnamese breakfast?","Phở bò, definitely."],
+["Do you eat on the go?","Yes, too often!"]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 and repeat each line with energy. Practise breakfast /ˈbrekfəst/: BREK-fust, two syllables."],
+["Describe it live","Make breakfast tomorrow while saying Script 1."],
+["Your breakfast","Describe your usual breakfast in 5 sentences: what, when, where, who, and why."]
+],
+"mistakes":[
+["I eat breakfast with bread.","I have bread for breakfast.","Use \"have ... for breakfast\"."],
+["Fry egg","Fried egg","The adjective form: fried."],
+["The bread is burn.","The toast is burnt.","Use \"burnt\" (or \"burned\")."],
+["Eat breakfast quick.","Eat breakfast quickly.","Use the adverb \"quickly\"."],
+["I'm not hungry still.","I'm not hungry yet.","Use \"yet\" in negatives."]
+],
+"natural":[
+["What food will we eat this morning?","What's for breakfast?"],
+["The breakfast has been prepared.","Breakfast is ready!"],
+["We are going to be late.","We're running late!"],
+["Please give me the butter.","Pass the butter, please."],
+["I want to eat more.","Can I have more?"]
+],
+"tips":["breakfast: BREK-fust, not \"break-fast\".","bread /bred/ has a short /e/, like \"red\".","cereal: SEER-ee-ul, three syllables.","juice: JOOS, ends with /s/."]
+}

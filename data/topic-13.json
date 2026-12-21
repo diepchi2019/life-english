@@ -1,0 +1,114 @@
+{"n":13,
+"objects":[
+["coffee","/ˈkɔːfi/","KAW-fee","cà phê","I need a coffee."],
+["tea","/tiː/","TEE","trà","Would you like some tea?"],
+["kettle","/ˈketl/","KET-l","ấm đun nước","Turn on the kettle."],
+["mug","/mʌɡ/","MUG","cốc có quai","This is my favourite mug."],
+["cup","/kʌp/","KUP","tách, cốc","A cup of tea, please."],
+["teapot","/ˈtiːpɑːt/","TEE-pot","ấm trà","Put the leaves in the teapot."],
+["tea bag","/ˈtiː bæɡ/","TEE bag","túi trà","One tea bag is enough."],
+["tea leaves","/ˈtiː liːvz/","TEE leevz","lá trà","Use loose tea leaves."],
+["coffee beans","/ˈkɔːfi biːnz/","KAW-fee BEENZ","hạt cà phê","Grind the coffee beans."],
+["ground coffee","/ɡraʊnd ˈkɔːfi/","GROWND KAW-fee","cà phê bột","Two spoons of ground coffee."],
+["instant coffee","/ˈɪnstənt ˈkɔːfi/","IN-stant KAW-fee","cà phê hòa tan","Instant coffee is quick."],
+["phin filter","/fɪn ˈfɪltər/","FIN FIL-ter","phin cà phê","I make coffee with a phin filter."],
+["coffee maker","/ˈkɔːfi ˌmeɪkər/","KAW-fee may-ker","máy pha cà phê","The coffee maker is broken."],
+["milk","/mɪlk/","MILK","sữa","Do you take milk?"],
+["condensed milk","/kənˈdenst mɪlk/","kon-DENST MILK","sữa đặc","Vietnamese coffee uses condensed milk."],
+["sugar","/ˈʃʊɡər/","SHUG-er","đường","No sugar, thanks."],
+["ice","/aɪs/","ICE","đá","Lots of ice, please."],
+["teaspoon","/ˈtiːspuːn/","TEE-spoon","thìa cà phê","Stir it with a teaspoon."],
+["boiling water","/ˈbɔɪlɪŋ ˈwɔːtər/","BOY-ling WAW-ter","nước sôi","Pour the boiling water slowly."],
+["flask / thermos","/flæsk/ · /ˈθɜːrməs/","FLASK · THUR-mus","bình giữ nhiệt","I take coffee to work in a flask."]
+],
+"actions":[
+["boil (water)","/bɔɪl/","BOYL","đun sôi","Boil some water."],
+["make (coffee / tea)","/meɪk/","MAYK","pha","I'll make some coffee."],
+["pour","/pɔːr/","POR","rót","Pour the water slowly."],
+["stir","/stɜːr/","STUR","khuấy","Stir in the sugar."],
+["add","/æd/","AD","thêm","Add a little milk."],
+["grind","/ɡraɪnd/","GRIND","xay","Grind the beans fresh."],
+["brew","/bruː/","BROO","pha, ủ","Let the coffee brew."],
+["steep","/stiːp/","STEEP","ngâm (trà)","Let the tea steep for three minutes."],
+["drip","/drɪp/","DRIP","nhỏ giọt","The coffee drips through the phin."],
+["sip","/sɪp/","SIP","nhấp, uống từng ngụm","Sip it slowly, it's hot."],
+["cool down","/kuːl daʊn/","KOOL DOWN","để nguội","Let it cool down."],
+["take out (the tea bag)","/teɪk aʊt/","TAYK OWT","lấy ra","Take out the tea bag."],
+["spill","/spɪl/","SPILL","làm đổ","I spilled my coffee."],
+["reheat","/ˌriːˈhiːt/","ree-HEET","hâm nóng lại","I'll reheat my coffee in the microwave."]
+],
+"expr":[
+["I **can't** start the day **without** coffee.","Không có cà phê thì không bắt đầu ngày được."],
+["**Would** you like **tea** or **coffee**?","Bạn muốn uống trà hay cà phê?"],
+["**How** do you **take** it?","Bạn uống thế nào?"],
+["**Black**, no **sugar**.","Đen, không đường."],
+["With **milk** and **one sugar**, please.","Có sữa và một thìa đường."],
+["I'll **put** the **kettle on**.","Tôi đun nước nhé."],
+["The **water's boiling**.","Nước sôi rồi."],
+["**Careful**, it's **really hot**.","Cẩn thận, nóng lắm."],
+["This coffee is **too strong**.","Cà phê này đặc quá."],
+["My tea's gone **cold**.","Trà của tôi nguội rồi."],
+["**Let it** cool **down** a bit.","Để nguội một chút."],
+["**Fancy** a **cuppa**?","Uống chén trà không? (thân mật, Anh)"],
+["We're **out** of **milk**.","Hết sữa rồi."],
+["**Iced** coffee with **condensed** milk, please.","Cà phê sữa đá nhé."],
+["That **smells amazing**.","Thơm quá."],
+["I **need** my **caffeine**.","Tôi cần chút cafein."]
+],
+"patterns":[
+["Would you like + noun?","Would you like a coffee?","Would you like some tea?"],
+["How do you take your + noun?","How do you take your coffee?","How do you take your tea?"],
+["With / without + noun","With milk, please.","Without sugar, thanks."],
+["I'll + verb","I'll put the kettle on.","I'll make some tea."],
+["It's too + adjective","It's too strong.","It's too sweet."],
+["Let it + verb + for + time","Let it brew for four minutes.","Let it steep for three minutes."],
+["I can't + verb + without + noun","I can't wake up without coffee.","I can't work without tea."],
+["My + noun + has gone + adjective","My tea has gone cold.","My coffee has gone bitter."],
+["Can I have + noun, please?","Can I have a little more milk, please?","Can I have some ice, please?"],
+["How many + noun?","How many sugars?","How many spoons of coffee?"]
+],
+"convs":[
+["Making coffee for a guest",[["A","Would you like tea or coffee?"],["B","Coffee would be great, thanks."],["A","How do you take it?"],["B","With milk and one sugar, please."],["A","Here you go. Careful, it's really hot."],["B","Thanks. Mmm, that smells amazing."]]],
+["Vietnamese coffee",[["Friend","What's that metal thing on your cup?"],["You","It's a phin filter. It's how we make Vietnamese coffee."],["Friend","How does it work?"],["You","You put ground coffee in, pour a little hot water, and wait. It drips slowly."],["Friend","How long does it take?"],["You","About five minutes. Then add condensed milk and ice."],["Friend","Wow, it's strong but delicious!"]]],
+["Out of milk",[["A","Do you want a tea?"],["B","Yes, please. With milk."],["A","Oh no, we're out of milk."],["B","Never mind. I'll have it black."],["A","Sorry. I'll buy some later."]]]
+],
+"talks":[
+["Making morning coffee with a phin",[["I need my coffee. Let me boil some water.","Cần cà phê rồi. Đun ít nước đã."],["While the water boils, I'll get the phin filter.","Trong lúc đun, lấy cái phin."],["Two spoons of ground coffee. Maybe a bit more today.","Hai thìa cà phê bột. Hôm nay thêm chút nữa."],["Press it down gently.","Nén nhẹ xuống."],["Pour a little hot water first and wait thirty seconds.","Rót chút nước nóng trước và đợi ba mươi giây."],["Now fill it up and put the lid on.","Giờ đổ đầy và đậy nắp."],["It's dripping slowly. Good.","Đang nhỏ giọt từ từ. Tốt."],["A spoon of condensed milk in the cup.","Một thìa sữa đặc vào cốc."],["Stir it well and add ice.","Khuấy đều và thêm đá."],["Perfect. Now I'm ready for the day.","Hoàn hảo. Giờ sẵn sàng cho ngày mới."]]],
+["Making a cup of tea",[["I'll put the kettle on.","Đun nước thôi."],["One tea bag in my mug.","Một túi trà vào cốc."],["Pour the boiling water.","Rót nước sôi."],["Let it steep for three minutes.","Để ngấm ba phút."],["Take out the tea bag.","Lấy túi trà ra."],["A little honey. Nice.","Chút mật ong. Ngon."]]],
+["When something goes wrong",[["Oops, I spilled coffee on my shirt.","Ối, làm đổ cà phê lên áo."],["I have to change before work.","Phải thay áo trước khi đi làm."],["And this coffee is too strong.","Mà cà phê này đặc quá."],["I'll add more milk.","Thêm sữa vậy."],["Oh, my tea's gone cold. I'll reheat it.","Ôi, trà nguội rồi. Hâm lại thôi."]]],
+["Thoughts over coffee",[["This is my favourite part of the morning.","Đây là lúc mình thích nhất buổi sáng."],["Five quiet minutes before the kids wake up.","Năm phút yên tĩnh trước khi bọn trẻ dậy."],["Maybe I drink too much coffee.","Có lẽ mình uống nhiều cà phê quá."],["Only one cup after lunch, I promise.","Chỉ một cốc sau bữa trưa thôi, hứa đấy."],["Tea in the evening is better for sleep.","Buổi tối uống trà thì dễ ngủ hơn."]]],
+["Questions you ask yourself",[["Is the water boiling yet?","Nước sôi chưa?"],["How many spoons did I put in?","Mình cho mấy thìa rồi nhỉ?"],["Is there any milk left?","Còn sữa không?"],["Hot or iced today?","Hôm nay uống nóng hay đá?"],["Is this my second or third cup?","Đây là cốc thứ hai hay thứ ba rồi?"]]]
+],
+"qa":[
+["Do you prefer coffee or tea?","Coffee in the morning, tea in the afternoon."],
+["How do you take your coffee?","Iced, with condensed milk."],
+["How many cups do you drink a day?","Two cups. Sometimes three."],
+["How do you make your coffee?","With a phin filter. It takes about five minutes."],
+["Do you put sugar in your tea?","No, I drink it plain."],
+["Do you drink coffee in the evening?","No, I can't sleep if I do."],
+["What's your favourite coffee shop drink?","Coconut coffee."],
+["Do you use a coffee maker?","No, I prefer the traditional way."],
+["Who makes the coffee in your house?","I do. I'm the first one up."],
+["Have you ever tried egg coffee?","Yes, it's sweet and creamy."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Repeat each line, especially the polite forms: \"Would you like...?\" and \"How do you take it?\""],
+["Describe it live","Tomorrow morning, make your coffee or tea while saying Script 1 or Script 2."],
+["Explain to a foreigner","Explain how to make Vietnamese coffee in 6 sentences without looking."]
+],
+"mistakes":[
+["I drink coffee with milk and ice.","I'll have an iced coffee with milk.","More natural when ordering."],
+["Do you want to drink something?","Would you like something to drink?","More polite with guests."],
+["The coffee is very thick.","The coffee is very strong.","Use \"strong\" for coffee and tea."],
+["Cook the water.","Boil the water.","Water is boiled, not cooked."],
+["Put the kettle.","Put the kettle on.","\"Put the kettle on\" = start boiling water."]
+],
+"natural":[
+["Do you want to drink tea or coffee?","Tea or coffee?"],
+["What do you add to your coffee?","How do you take it?"],
+["I will boil the water now.","I'll put the kettle on."],
+["The tea is not hot anymore.","My tea's gone cold."],
+["There is no milk remaining.","We're out of milk."]
+],
+"tips":["coffee: KAW-fee, stress on the first syllable.","tea has a long /iː/: TEE.","kettle: the double t sounds soft in American English, like KED-l.","sugar starts with /ʃ/: SHUG-er, not \"su-gar\"."]
+}

@@ -1,0 +1,113 @@
+{"n":19,
+"objects":[
+["lunch box","/ˈlʌntʃ bɑːks/","LUNCH boks","hộp cơm","Where's your lunch box?"],
+["lunch bag","/ˈlʌntʃ bæɡ/","LUNCH bag","túi đựng cơm","Put it in your lunch bag."],
+["container","/kənˈteɪnər/","kon-TAY-ner","hộp đựng","Put the rice in a container."],
+["lid","/lɪd/","LID","nắp","Close the lid tightly."],
+["water bottle","/ˈwɔːtər ˌbɑːtl/","WAW-ter BOT-l","bình nước","Fill your water bottle."],
+["snack","/snæk/","SNAK","đồ ăn vặt","An apple for a snack."],
+["sandwich","/ˈsænwɪtʃ/","SAN-wich","bánh mì kẹp","A cheese sandwich."],
+["rice","/raɪs/","RICE","cơm","Rice with chicken."],
+["fruit","/fruːt/","FROOT","trái cây","Some cut fruit."],
+["chopsticks / spoon","/ˈtʃɑːpstɪks/","CHOP-stiks","đũa / thìa","Don't forget the spoon."],
+["napkin","/ˈnæpkɪn/","NAP-kin","khăn giấy","Put in a napkin."],
+["ice pack","/ˈaɪs pæk/","ICE pak","túi đá giữ lạnh","Add an ice pack."],
+["fridge","/frɪdʒ/","FRIJ","tủ lạnh","Keep it in the fridge."],
+["microwave","/ˈmaɪkrəweɪv/","MY-kroh-wayv","lò vi sóng","Heat it in the microwave at work."],
+["leftovers","/ˈleftoʊvərz/","LEFT-oh-verz","đồ ăn thừa","Pack last night's leftovers."],
+["allergy","/ˈælərdʒi/","AL-er-jee","dị ứng","He has a nut allergy."],
+["nuts","/nʌts/","NUTS","các loại hạt","No nuts at school."],
+["label","/ˈleɪbl/","LAY-bl","nhãn tên","Put a label with her name."],
+["cling film / plastic wrap","/ˈklɪŋ fɪlm/","KLING film","màng bọc thực phẩm","Wrap it in cling film."],
+["thermos","/ˈθɜːrməs/","THUR-mus","bình giữ nhiệt","Soup in a thermos."]
+],
+"actions":[
+["pack (a lunch)","/pæk/","PAK","chuẩn bị, xếp (cơm hộp)","I pack the kids' lunches."],
+["fill","/fɪl/","FILL","đổ đầy","Fill the container."],
+["put in","/pʊt ɪn/","put IN","cho vào","Put in some fruit."],
+["close / seal","/kloʊz/ · /siːl/","KLOHZ · SEEL","đóng chặt","Seal the lid well."],
+["wrap","/ræp/","RAP","gói, bọc","Wrap the sandwich."],
+["cut up","/kʌt ʌp/","KUT UP","cắt nhỏ","Cut up the fruit."],
+["keep cold","/kiːp koʊld/","KEEP KOHLD","giữ lạnh","Keep it cold with an ice pack."],
+["heat up","/hiːt ʌp/","HEET UP","hâm nóng","Heat it up at lunchtime."],
+["forget","/fərˈɡet/","fer-GET","quên","Don't forget your lunch!"],
+["spill / leak","/spɪl/ · /liːk/","SPILL · LEEK","đổ, rò rỉ","The soup leaked in my bag."],
+["swap","/swɑːp/","SWOP","đổi","Don't swap food with friends."],
+["finish","/ˈfɪnɪʃ/","FIN-ish","ăn hết","Finish your lunch."],
+["wash out","/wɑːʃ aʊt/","WASH OWT","rửa sạch (hộp)","Wash out your lunch box."]
+],
+"expr":[
+["Did you **pack** your **lunch**?","Con lấy cơm hộp chưa?"],
+["**Don't forget** your **lunch box**!","Đừng quên hộp cơm!"],
+["What do you **want** for **lunch** tomorrow?","Mai con muốn ăn gì trưa?"],
+["I'll **pack** the **leftovers**.","Tôi sẽ mang đồ ăn thừa."],
+["**Close** the **lid** tightly.","Đóng chặt nắp nhé."],
+["It **leaked** all over my **bag**!","Nó rò ra khắp túi!"],
+["**Remember**, no **nuts** at school.","Nhớ nhé, không mang hạt đến trường."],
+["**Eat** your **vegetables** too.","Ăn cả rau nữa nhé."],
+["You **didn't finish** your **lunch**.","Con chưa ăn hết cơm."],
+["I **wasn't hungry**.","Con không đói."],
+["**Bring** the **box home**, please.","Mang hộp về nhà nhé."],
+["**Bringing** lunch **saves** money.","Mang cơm đi tiết kiệm tiền."],
+["Can I have **something different**?","Cho con món khác được không?"],
+["I'll **heat** it **up** at **work**.","Tôi sẽ hâm ở chỗ làm."],
+["**Pack** a **snack** for **later**.","Mang thêm đồ ăn vặt để ăn sau."],
+["**Wash out** your **lunch box** when you get home.","Về nhà nhớ rửa hộp cơm."]
+],
+"patterns":[
+["Did you + verb + ...?","Did you pack your lunch?","Did you bring your water bottle?"],
+["Don't forget + noun / to + verb","Don't forget your lunch box.","Don't forget to bring it home."],
+["What do you want for + meal + time?","What do you want for lunch tomorrow?","What do you want for dinner tonight?"],
+["I'll + verb + at + place","I'll heat it up at work.","I'll eat it at school."],
+["Remember, + rule","Remember, no nuts at school.","Remember, eat the sandwich first."],
+["You didn't + verb","You didn't finish your lunch.","You didn't eat your apple."],
+["Can I have + noun?","Can I have pasta tomorrow?","Can I have something different?"],
+["verb-ing + saves + noun","Bringing lunch saves money.","Packing the night before saves time."],
+["Put + noun + in + noun","Put the fruit in the small box.","Put an ice pack in the bag."],
+["It's / They're + for + noun","This is for lunch.","These are for your snack."]
+],
+"convs":[
+["Planning tomorrow's lunch",[["Parent","What do you want for lunch tomorrow?"],["Child","Can I have a sandwich?"],["Parent","Sure. Cheese or chicken?"],["Child","Chicken, please. And some grapes."],["Parent","OK. And you need some vegetables too."],["Child","Carrot sticks?"],["Parent","Perfect."]]],
+["After school",[["Parent","How was lunch?"],["Child","Good, but I didn't finish it."],["Parent","Why not?"],["Child","I wasn't hungry. I had a big snack."],["Parent","Hmm. Snack after lunch next time, OK?"],["Child","OK. Can I have pasta tomorrow?"]]],
+["At work",[["Colleague","You always bring your lunch!"],["You","Yes, it saves money and it's healthier."],["Colleague","What did you bring today?"],["You","Rice, fish and vegetables. Leftovers from dinner."],["Colleague","Smells good. I should start doing that."],["You","Just cook a little extra the night before."]]]
+],
+"talks":[
+["Packing the kids' lunches",[["Let me pack the kids' lunches.","Chuẩn bị cơm hộp cho bọn trẻ."],["Rice and chicken in the big container.","Cơm và gà vào hộp to."],["Some vegetables. My son won't eat them, but I'll try.","Ít rau. Thằng bé không ăn đâu, nhưng cứ thử."],["Cut up an apple for a snack.","Cắt táo làm đồ ăn vặt."],["Close the lids tightly.","Đóng chặt nắp."],["Fill their water bottles.","Đổ đầy bình nước."],["Add an ice pack. It's hot today.","Thêm túi đá. Hôm nay nóng."],["Put a spoon and a napkin in each bag.","Mỗi túi một thìa và khăn giấy."],["Done. Now, don't forget them at the door!","Xong. Giờ đừng để quên ở cửa!"]]],
+["Packing my own lunch",[["I'll take last night's leftovers.","Mang đồ ăn thừa tối qua."],["Rice, fish and some soup in the thermos.","Cơm, cá và canh trong bình giữ nhiệt."],["Some fruit for the afternoon.","Ít trái cây cho buổi chiều."],["I'll heat it up at work.","Hâm ở chỗ làm."],["This saves me so much money.","Tiết kiệm được khối tiền."]]],
+["When something goes wrong",[["Oh no, the soup leaked.","Ôi, canh bị rò rồi."],["My bag is all wet!","Túi ướt hết!"],["I need a better container.","Cần hộp tốt hơn."],["And my son forgot his lunch box at home.","Và con trai quên hộp cơm ở nhà."],["I'll drop it at school on my way.","Tiện đường mang qua trường."]]],
+["Thoughts about lunch",[["Packing lunch every day is hard work.","Chuẩn bị cơm hộp mỗi ngày vất vả thật."],["But it's healthier than fast food.","Nhưng tốt hơn đồ ăn nhanh."],["I need new ideas. The kids are bored.","Cần ý tưởng mới. Bọn trẻ chán rồi."],["Maybe I'll pack the night before.","Có lẽ chuẩn bị từ tối hôm trước."],["Then mornings will be calmer.","Thế thì buổi sáng đỡ vội."]]],
+["Questions you ask yourself",[["Is there anything for lunch tomorrow?","Có gì cho bữa trưa mai không?"],["Did I put in the spoon?","Bỏ thìa vào chưa?"],["Is the lid tight?","Nắp chặt chưa?"],["Will it stay cold?","Có giữ lạnh được không?"],["Did they take their lunch boxes?","Bọn trẻ mang hộp cơm chưa?"]]]
+],
+"qa":[
+["Do you bring lunch to work?","Yes, most days."],
+["What do you usually pack?","Rice, meat and vegetables."],
+["Who packs the kids' lunches?","I do, every morning."],
+["Do you pack it the night before?","Sometimes, when I'm organized."],
+["What's your child's favourite lunch?","Fried rice with egg."],
+["Does your child finish their lunch?","Usually, but not the vegetables."],
+["Have you ever forgotten your lunch?","Yes, I left it on the kitchen table."],
+["Why do you bring lunch from home?","It's cheaper and healthier."],
+["Do you have a microwave at work?","Yes, there's one in the kitchen."],
+["What snacks do you pack?","Fruit, yoghurt or crackers."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Repeat each line. Practise lunch /lʌntʃ/: end with a clear \"ch\"."],
+["Describe it live","Pack a lunch while saying Script 1 or Script 2."],
+["Plan a week","Say what you'll pack each day next week: \"On Monday, I'll pack...\""]
+],
+"mistakes":[
+["I bring rice box.","I bring a lunch box. / I bring my lunch.","Use \"lunch box\" or \"bring my lunch\"."],
+["Prepare the lunch for kids.","Pack the kids' lunches.","\"Pack\" is the natural verb."],
+["Close the lid tight.","Close the lid tightly.","Use the adverb \"tightly\"."],
+["The soup is spilled out the box.","The soup leaked out of the box.","Use \"leak\" for containers."],
+["I eat lunch at the office myself.","I eat lunch at my desk.","More natural."]
+],
+"natural":[
+["Have you prepared your lunch?","Did you pack your lunch?"],
+["Please do not forget to take your lunch.","Don't forget your lunch!"],
+["I will bring the food that was left from dinner.","I'll pack the leftovers."],
+["The soup came out into my bag.","It leaked all over my bag!"],
+["Bringing food from home is cheaper.","Bringing lunch saves money."]
+],
+"tips":["lunch: LUNCH, the u sounds like \"uh\".","sandwich: SAN-wich, the d is usually silent.","snack ends with /k/: SNAK.","container: kon-TAY-ner, stress in the middle."]
+}

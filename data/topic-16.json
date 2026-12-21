@@ -1,0 +1,114 @@
+{"n":16,
+"objects":[
+["vegetables","/ˈvedʒtəblz/","VEJ-ta-blz","rau củ","Wash the vegetables."],
+["knife","/naɪf/","NIFE","dao","This knife is very sharp."],
+["cutting board","/ˈkʌtɪŋ bɔːrd/","KUT-ing BORD","thớt","Use the cutting board."],
+["colander","/ˈkɑːləndər/","KOL-an-der","rổ (để ráo)","Drain the vegetables in the colander."],
+["peeler","/ˈpiːlər/","PEE-ler","dao bào vỏ","Use the peeler for carrots."],
+["carrot","/ˈkærət/","KAR-ut","cà rốt","Slice the carrots."],
+["onion","/ˈʌnjən/","UN-yun","hành tây","Onions make me cry."],
+["garlic","/ˈɡɑːrlɪk/","GAR-lik","tỏi","Chop two cloves of garlic."],
+["tomato","/təˈmeɪtoʊ/","ta-MAY-toh","cà chua","Cut the tomatoes in half."],
+["potato","/pəˈteɪtoʊ/","pa-TAY-toh","khoai tây","Peel the potatoes."],
+["cabbage","/ˈkæbɪdʒ/","KAB-ij","bắp cải","Shred the cabbage."],
+["morning glory","/ˈmɔːrnɪŋ ˈɡlɔːri/","MOR-ning GLOR-ee","rau muống","Pick the morning glory."],
+["herbs","/ɜːrbz/","URBZ","rau thơm","Wash the herbs gently."],
+["spring onion","/sprɪŋ ˈʌnjən/","SPRING UN-yun","hành lá","Chop the spring onions."],
+["chilli","/ˈtʃɪli/","CHIL-ee","ớt","Be careful with the chilli."],
+["cucumber","/ˈkjuːkʌmbər/","KYOO-kum-ber","dưa chuột","Slice the cucumber thinly."],
+["peel / skin","/piːl/ · /skɪn/","PEEL · SKIN","vỏ","Throw the peel in the food bin."],
+["leaf (leaves)","/liːf/ · /liːvz/","LEEF · LEEVZ","lá","Remove the yellow leaves."],
+["stem","/stem/","STEM","cuống","Cut off the stems."],
+["bowl","/boʊl/","BOHL","tô, bát","Put the cut vegetables in a bowl."]
+],
+"actions":[
+["wash","/wɑːʃ/","WASH","rửa","Wash the vegetables well."],
+["soak","/soʊk/","SOHK","ngâm","Soak them in salt water."],
+["rinse","/rɪns/","RINSS","rửa lại, tráng","Rinse them again."],
+["drain","/dreɪn/","DRAYN","để ráo","Drain them in the colander."],
+["peel","/piːl/","PEEL","gọt vỏ","Peel the carrots."],
+["cut","/kʌt/","KUT","cắt","Cut the potatoes."],
+["chop","/tʃɑːp/","CHOP","băm, thái nhỏ","Chop the onion."],
+["slice","/slaɪs/","SLICE","thái lát","Slice the cucumber."],
+["dice","/daɪs/","DICE","thái hạt lựu","Dice the carrots."],
+["mince","/mɪns/","MINS","băm nhuyễn","Mince the garlic."],
+["pick (off)","/pɪk/","PIK","nhặt","Pick off the leaves."],
+["trim","/trɪm/","TRIM","tỉa, cắt bỏ","Trim the ends of the beans."],
+["shred","/ʃred/","SHRED","thái sợi","Shred the cabbage."],
+["cut yourself","/kʌt jɔːrˈself/","KUT yor-SELF","bị đứt tay","Careful, don't cut yourself."]
+],
+"expr":[
+["Can you **help** me with the **vegetables**?","Giúp tôi sơ chế rau nhé?"],
+["**Wash** them **really** well.","Rửa thật kỹ nhé."],
+["**Soak** them in **salt water** first.","Ngâm nước muối trước."],
+["**Careful**, the knife is **sharp**.","Cẩn thận, dao sắc đấy."],
+["**Mind** your **fingers**.","Coi chừng ngón tay."],
+["How **thin** should I **slice** it?","Thái mỏng cỡ nào?"],
+["**Bite-sized** pieces, please.","Miếng vừa ăn nhé."],
+["These **onions** are making me **cry**.","Hành tây làm tôi chảy nước mắt."],
+["**Throw away** the **yellow leaves**.","Bỏ lá vàng đi."],
+["I **cut** my **finger**!","Tôi bị đứt tay rồi!"],
+["**Pass** me the **peeler**, please.","Đưa giúp cái bào vỏ."],
+["Are these **fresh**?","Cái này có tươi không?"],
+["This **carrot** is a bit **soft**.","Củ cà rốt này hơi mềm."],
+["I'll **chop**, you **wash**.","Tôi thái, bạn rửa."],
+["**That's enough** for **tonight**.","Đủ cho tối nay rồi."],
+["Put them in the **colander** to **drain**.","Cho vào rổ để ráo."]
+],
+"patterns":[
+["Can you help me + verb?","Can you help me peel the potatoes?","Can you help me wash the herbs?"],
+["verb + them + in + noun","Soak them in salt water.","Drain them in the colander."],
+["How + adjective + should I + verb + it?","How thin should I slice it?","How small should I cut it?"],
+["Cut it into + noun","Cut it into bite-sized pieces.","Cut it into thin strips."],
+["noun + is / are making me + verb","These onions are making me cry.","The chilli is making my hands burn."],
+["Careful, + warning","Careful, the knife is sharp.","Careful, don't touch your eyes."],
+["Throw away the + noun","Throw away the yellow leaves.","Throw away the stems."],
+["I'll + verb, you + verb","I'll chop, you wash.","I'll peel, you slice."],
+["Are these + adjective?","Are these fresh?","Are these clean?"],
+["That's enough for + time","That's enough for tonight.","That's enough for two meals."]
+],
+"convs":[
+["Cooking together",[["A","Can you help me with the vegetables?"],["B","Sure. What should I do?"],["A","Wash the morning glory and pick off the yellow leaves."],["B","OK. Should I soak them?"],["A","Yes, in salt water for ten minutes."],["B","Then I'll chop the garlic."]]],
+["Teaching a child",[["Child","Can I help cut the cucumber?"],["Parent","Yes, but be very careful. Hold it like this."],["Child","How thin?"],["Parent","Thin slices, like a coin. Mind your fingers."],["Child","Look! I did it!"],["Parent","Great job! Put them on the plate."]]],
+["A small accident",[["A","Ouch! I cut my finger."],["B","Let me see. Is it deep?"],["A","No, just a small cut."],["B","Wash it and I'll get a plaster."],["A","Thanks. I'll be more careful."],["B","I'll finish the onions."]]]
+],
+"talks":[
+["Preparing vegetables for dinner",[["OK, let's get the vegetables ready.","Nào, sơ chế rau thôi."],["Tonight: soup with carrots and potatoes, and stir-fried morning glory.","Tối nay: canh cà rốt khoai tây và rau muống xào."],["First, pick off the yellow leaves from the morning glory.","Trước tiên, nhặt lá vàng của rau muống."],["Soak it in salt water for ten minutes.","Ngâm nước muối mười phút."],["Meanwhile, I'll peel the carrots and potatoes.","Trong lúc đó, gọt cà rốt và khoai tây."],["Cut them into bite-sized pieces.","Cắt miếng vừa ăn."],["Now rinse the morning glory and drain it.","Giờ rửa lại rau muống và để ráo."],["Mince some garlic. My hands will smell all day!","Băm ít tỏi. Tay sẽ thơm mùi tỏi cả ngày!"],["Everything is ready. Time to cook.","Mọi thứ sẵn sàng. Nấu thôi."]]],
+["Making a quick salad",[["A simple salad for lunch.","Món salad đơn giản cho bữa trưa."],["Slice the cucumber and tomatoes.","Thái lát dưa chuột và cà chua."],["Tear the lettuce into small pieces.","Xé xà lách thành miếng nhỏ."],["Add some herbs.","Thêm chút rau thơm."],["A little lemon and salt. Done!","Chút chanh và muối. Xong!"]]],
+["When something goes wrong",[["These onions are making me cry.","Hành tây làm mình chảy nước mắt."],["I'll put them in the fridge first next time.","Lần sau để tủ lạnh trước đã."],["Ouch! The chilli is burning my hands.","Ối! Ớt làm cay tay."],["Don't touch your eyes!","Đừng chạm vào mắt!"],["And this cabbage has a worm. Eww.","Bắp cải này có sâu. Eo."]]],
+["Thoughts in the kitchen",[["Fresh vegetables from the market are the best.","Rau tươi ngoài chợ là nhất."],["The kids should eat more vegetables.","Bọn trẻ nên ăn nhiều rau hơn."],["Maybe I'll cut them into fun shapes.","Có lẽ cắt thành hình ngộ nghĩnh."],["I need a sharper knife.","Mình cần con dao sắc hơn."],["Cooking is relaxing when I'm not in a hurry.","Nấu ăn thư giãn khi không vội."]]],
+["Questions you ask yourself",[["Are these washed yet?","Rửa chưa nhỉ?"],["How many carrots do I need?","Cần mấy củ cà rốt?"],["Is this still fresh?","Cái này còn tươi không?"],["Big or small pieces?","Miếng to hay nhỏ?"],["Where's the peeler?","Cái bào vỏ đâu?"]]]
+],
+"qa":[
+["Do you soak your vegetables?","Yes, in salt water for ten minutes."],
+["Which vegetable do you eat most?","Morning glory. We eat it almost every day."],
+["Do you like chopping onions?","No! They make me cry."],
+["Have you ever cut yourself?","Yes, a few times. Never badly."],
+["Do your kids eat vegetables?","My daughter does. My son only likes carrots."],
+["Where do you buy vegetables?","At the market near my house."],
+["Do you use a peeler or a knife?","A peeler for carrots, a knife for everything else."],
+["What's the difference between chop and slice?","Chop is small pieces, slice is thin flat pieces."],
+["Do you grow any vegetables?","Just some herbs on the balcony."],
+["How long does it take to prepare vegetables?","About fifteen minutes."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 and repeat. Practise vegetables: VEJ-ta-blz, three syllables, not four."],
+["Describe it live","Prepare vegetables tonight while saying Script 1."],
+["Verb challenge","Pick 5 vegetables. For each one, say how you prepare it: \"I peel and dice the carrots.\""]
+],
+"mistakes":[
+["Cut the vegetables small small.","Cut the vegetables into small pieces.","Don't repeat the adjective."],
+["Peel the skin of the carrot.","Peel the carrot.","\"Peel\" already means remove the skin."],
+["Clean the vegetables by water.","Wash the vegetables.","Simple and natural."],
+["My hand is cut.","I cut my hand. / I've cut my hand.","Use the active form."],
+["The vegetable is fresh?","Are the vegetables fresh?","Questions need an inverted verb."]
+],
+"natural":[
+["Please assist me to prepare the vegetables.","Can you help me with the vegetables?"],
+["Please be careful because the knife is sharp.","Careful, it's sharp!"],
+["Cut them into pieces suitable for eating.","Cut them into bite-sized pieces."],
+["Please remove the leaves that are yellow.","Throw away the yellow leaves."],
+["Please give me the peeler.","Pass me the peeler."]
+],
+"tips":["vegetables: VEJ-ta-blz, three syllables.","onion: UN-yun, starts with an \"uh\" sound.","garlic: GAR-lik, stress on GAR.","chop vs shop: chop starts with /tʃ/ (ch), shop with /ʃ/ (sh)."]
+}

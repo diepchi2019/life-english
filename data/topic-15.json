@@ -1,0 +1,114 @@
+{"n":15,
+"objects":[
+["rice","/raɪs/","RICE","gạo, cơm","Cook the rice."],
+["uncooked rice","/ʌnˈkʊkt raɪs/","un-KOOKT RICE","gạo (chưa nấu)","Two cups of uncooked rice."],
+["rice cooker","/ˈraɪs ˌkʊkər/","RICE kook-er","nồi cơm điện","Turn on the rice cooker."],
+["inner pot","/ˈɪnər pɑːt/","IN-er POT","lòng nồi","Wash the inner pot."],
+["measuring cup","/ˈmeʒərɪŋ kʌp/","MEZH-er-ing KUP","cốc đong","Use the measuring cup."],
+["water line","/ˈwɔːtər laɪn/","WAW-ter LINE","vạch mức nước","Fill to the water line."],
+["rice bag","/raɪs bæɡ/","RICE BAG","bao gạo","The rice bag is almost empty."],
+["rice container","/raɪs kənˈteɪnər/","RICE kon-TAY-ner","thùng gạo","Fill the rice container."],
+["jasmine rice","/ˈdʒæzmɪn raɪs/","JAZ-min RICE","gạo thơm (lài)","We buy jasmine rice."],
+["brown rice","/braʊn raɪs/","BROWN RICE","gạo lứt","Brown rice takes longer."],
+["sticky rice","/ˈstɪki raɪs/","STIK-ee RICE","gạo nếp, xôi","Soak sticky rice overnight."],
+["grain","/ɡreɪn/","GRAYN","hạt","Each grain is soft."],
+["lid","/lɪd/","LID","nắp","Don't open the lid."],
+["steam","/stiːm/","STEEM","hơi nước","Careful of the steam."],
+["rice paddle","/raɪs ˈpædl/","RICE PAD-l","muôi xới cơm","Use the rice paddle."],
+["button","/ˈbʌtn/","BUT-n","nút","Press the cook button."],
+["keep warm","/kiːp wɔːrm/","KEEP WORM","chế độ giữ ấm","It switches to keep warm."],
+["leftover rice","/ˈleftoʊvər raɪs/","LEFT-oh-ver RICE","cơm nguội","Use leftover rice for fried rice."],
+["burnt rice / crust","/bɜːrnt raɪs/","BURNT RICE","cơm cháy","There's a crust at the bottom."],
+["sink","/sɪŋk/","SINK","bồn rửa","Wash the rice at the sink."]
+],
+"actions":[
+["cook rice","/kʊk/","KOOK RICE","nấu cơm","Can you cook the rice?"],
+["measure","/ˈmeʒər/","MEZH-er","đong","Measure two cups."],
+["wash / rinse","/wɑːʃ/ · /rɪns/","WASH · RINSS","vo gạo","Rinse the rice twice."],
+["drain","/dreɪn/","DRAYN","chắt nước","Drain the water."],
+["add water","/æd ˈwɔːtər/","AD WAW-ter","cho nước","Add water to the line."],
+["press","/pres/","PRES","nhấn","Press the button."],
+["wait","/weɪt/","WAYT","chờ","Wait twenty minutes."],
+["fluff (the rice)","/flʌf/","FLUF","xới cơm","Fluff the rice with the paddle."],
+["scoop","/skuːp/","SKOOP","xúc, múc","Scoop some rice into the bowls."],
+["serve","/sɜːrv/","SURV","dọn ra, xới ra","Serve the rice hot."],
+["soak","/soʊk/","SOHK","ngâm","Soak the sticky rice."],
+["unplug","/ʌnˈplʌɡ/","un-PLUG","rút điện","Unplug the rice cooker."],
+["reheat","/ˌriːˈhiːt/","ree-HEET","hâm lại","Reheat the leftover rice."],
+["store","/stɔːr/","STOR","cất, bảo quản","Store leftover rice in the fridge."]
+],
+"expr":[
+["Can you **put** the **rice on**?","Bạn bắc nồi cơm giúp nhé?"],
+["**How many cups** should I **cook**?","Nấu mấy cốc gạo?"],
+["**Rinse** it **until** the water is **clear**.","Vo đến khi nước trong."],
+["**Don't** forget to **press** the **button**!","Đừng quên bấm nút!"],
+["The **rice** is **ready**.","Cơm chín rồi."],
+["The rice is **too soft**.","Cơm nhão quá."],
+["The rice is **too hard**.","Cơm khô quá, sống quá."],
+["I **added** too much **water**.","Tôi cho nhiều nước quá."],
+["I **forgot** to **turn it on**!","Tôi quên bật nồi cơm!"],
+["**Careful** of the **steam**.","Cẩn thận hơi nóng."],
+["**Who** wants more **rice**?","Ai ăn thêm cơm không?"],
+["Just a **little**, please.","Một chút thôi."],
+["We're **running low** on **rice**.","Sắp hết gạo rồi."],
+["**Smells** like **good rice**.","Thơm mùi cơm ngon."],
+["Let's make **fried rice** with the **leftovers**.","Làm cơm rang từ cơm nguội đi."],
+["**Fluff** it **before** you **serve**.","Xới cơm trước khi xới ra bát."]
+],
+"patterns":[
+["Can you + verb + the rice?","Can you put the rice on?","Can you check the rice?"],
+["How many + noun + should I + verb?","How many cups should I cook?","How many bowls should I bring?"],
+["verb + until + clause","Rinse it until the water is clear.","Wait until the light turns off."],
+["The rice is too + adjective","The rice is too soft.","The rice is too dry."],
+["I added too much / too little + noun","I added too much water.","I added too little water."],
+["I forgot to + verb","I forgot to turn it on.","I forgot to buy rice."],
+["Who wants + more + noun?","Who wants more rice?","Who wants more soup?"],
+["We're running low on + noun","We're running low on rice.","We're running low on fish sauce."],
+["Let's make + noun + with + noun","Let's make fried rice with the leftovers.","Let's make rice balls with the sticky rice."],
+["It takes about + time","It takes about twenty minutes.","It takes about an hour for brown rice."]
+],
+"convs":[
+["Before dinner",[["A","Can you put the rice on?"],["B","Sure. How many cups should I cook?"],["A","Three cups. Your parents are coming."],["B","OK. I'll rinse it now."],["A","Rinse it until the water is clear."],["B","I know! And don't forget to press the button, right?"]]],
+["The rice isn't cooked",[["A","Is the rice ready?"],["B","Let me check. Oh no!"],["A","What's wrong?"],["B","I forgot to turn it on!"],["A","Seriously? Everyone's hungry!"],["B","Sorry! It'll be ready in twenty minutes."]]],
+["At the dinner table",[["Grandma","Who wants more rice?"],["Child","Me, please! Just a little."],["Grandma","The rice is very good today. Soft but not too soft."],["Parent","We bought new jasmine rice."],["Grandma","You can smell it. Lovely."]]]
+],
+"talks":[
+["Cooking rice for dinner",[["Time to cook the rice.","Đến giờ nấu cơm."],["How many people tonight? Four. So, two cups.","Tối nay mấy người? Bốn. Vậy hai cốc."],["I'll measure the rice into the inner pot.","Đong gạo vào lòng nồi."],["Now rinse it. The water is very cloudy.","Giờ vo gạo. Nước đục quá."],["Drain it and rinse again. Two or three times.","Chắt nước rồi vo lại. Hai ba lần."],["The water is almost clear now.","Nước gần trong rồi."],["Add water up to the line for two cups.","Cho nước đến vạch hai cốc."],["Dry the outside of the pot and put it in the cooker.","Lau khô bên ngoài nồi và đặt vào nồi cơm."],["Close the lid and press cook.","Đóng nắp và bấm nấu."],["It'll be ready in about twenty-five minutes.","Khoảng hai mươi lăm phút là chín."],["It clicked. Wait ten more minutes, then fluff it.","Nó nhảy rồi. Đợi thêm mười phút rồi xới."]]],
+["Making fried rice with leftovers",[["There's leftover rice from yesterday.","Còn cơm nguội từ hôm qua."],["Perfect for fried rice.","Hoàn hảo để làm cơm rang."],["Heat the pan with some oil.","Làm nóng chảo với chút dầu."],["Add garlic, eggs, then the rice.","Cho tỏi, trứng, rồi đến cơm."],["Stir and break up the lumps.","Đảo và đánh tơi các cục cơm."],["A little fish sauce. Done!","Chút nước mắm. Xong!"]]],
+["When something goes wrong",[["Hmm, the rice is too soft.","Hừm, cơm nhão quá."],["I added too much water.","Mình cho nhiều nước quá."],["Next time, a little less.","Lần sau bớt chút nước."],["And there's a crust at the bottom.","Và có cơm cháy ở đáy."],["Actually, the kids love the crust!","Thật ra bọn trẻ lại thích cơm cháy!"]]],
+["Thoughts about rice",[["We eat rice almost every day.","Nhà mình ăn cơm gần như mỗi ngày."],["A meal doesn't feel complete without rice.","Bữa ăn thiếu cơm thấy không trọn vẹn."],["Maybe I should try brown rice. It's healthier.","Có lẽ nên thử gạo lứt. Tốt cho sức khỏe hơn."],["My mother never measured. She just knew.","Mẹ mình chẳng bao giờ đong. Mẹ biết thôi."],["I'm still learning.","Mình vẫn đang học."]]],
+["Questions you ask yourself",[["How many cups do I need?","Cần mấy cốc gạo?"],["Is the water clear yet?","Nước trong chưa?"],["Did I press the button?","Bấm nút chưa nhỉ?"],["Is it too much water?","Có nhiều nước quá không?"],["Do we have enough rice left?","Còn đủ gạo không?"]]]
+],
+"qa":[
+["How often do you eat rice?","Almost every day, at lunch and dinner."],
+["Do you use a rice cooker?","Yes, it's easy and quick."],
+["How many cups do you cook for your family?","Usually three cups."],
+["How many times do you rinse the rice?","Two or three times."],
+["What kind of rice do you buy?","Jasmine rice. It smells great."],
+["Have you ever forgotten to turn on the rice cooker?","Yes! Dinner was very late."],
+["What do you do with leftover rice?","I make fried rice."],
+["Do you like the crust at the bottom?","Yes, it's crunchy and delicious."],
+["Have you tried brown rice?","Yes, but my kids don't like it."],
+["Who taught you to cook rice?","My mother."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Repeat each line. Practise rice /raɪs/ (ends with /s/) vs rise /raɪz/ (ends with /z/)."],
+["Describe it live","Next time you cook rice, say Script 1 out loud step by step."],
+["Explain a recipe","Explain how to make fried rice in 6 steps using First, Then, Next, After that, Finally."]
+],
+"mistakes":[
+["Cook the rice by rice cooker.","Cook the rice in the rice cooker.","Use \"in\" for the cooker."],
+["Wash rice (vo gạo) = clean rice.","Rinse the rice.","\"Rinse\" is the usual word."],
+["The rice is cooked well done.","The rice is ready. / The rice is done.","\"Well done\" is for meat."],
+["Give me one more rice.","Can I have some more rice?","Rice is uncountable."],
+["The rice is mushy too much.","The rice is too mushy.","\"Too\" goes before the adjective."]
+],
+"natural":[
+["Please start cooking the rice.","Can you put the rice on?"],
+["The rice has finished cooking.","The rice is ready."],
+["I put a large amount of water in.","I added too much water."],
+["We have only a little rice remaining.","We're running low on rice."],
+["Does anyone want an additional bowl?","Who wants more rice?"]
+],
+"tips":["rice ends with /s/: RICE. Rise (/z/) is a different word.","cooker: KOOK-er, short /ʊ/ like \"book\".","measure: MEZH-er, the \"s\" sounds like /ʒ/.","steam: long /iː/, STEEM."]
+}
