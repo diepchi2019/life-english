@@ -1,0 +1,114 @@
+{"n":58,
+"objects":[
+["motorbike / scooter","/ˈmoʊtərbaɪk/ · /ˈskuːtər/","MOH-ter-bike · SKOO-ter","xe máy / xe tay ga","I ride a motorbike to work."],
+["helmet","/ˈhelmɪt/","HEL-mit","mũ bảo hiểm","Always wear a helmet."],
+["key","/kiː/","KEE","chìa khóa","Where's the motorbike key?"],
+["seat","/siːt/","SEET","yên xe","My raincoat is under the seat."],
+["petrol / gas","/ˈpetrəl/ · /ɡæs/","PET-rul · GAS","xăng","I need petrol."],
+["petrol station / gas station","/ˈpetrəl ˌsteɪʃn/","PET-rul STAY-shun","cây xăng","Stop at the petrol station."],
+["tyre / tire","/ˈtaɪər/","TIRE","lốp xe","The tyre is flat."],
+["brakes","/breɪks/","BRAYKS","phanh","Check the brakes."],
+["horn","/hɔːrn/","HORN","còi","Don't use the horn too much."],
+["mirror","/ˈmɪrər/","MIR-er","gương chiếu hậu","Check your mirror."],
+["indicator","/ˈɪndɪkeɪtər/","IN-di-kay-ter","đèn xi nhan","Use your indicator."],
+["headlight","/ˈhedlaɪt/","HED-lite","đèn pha","Turn on your headlight."],
+["raincoat","/ˈreɪnkoʊt/","RAYN-koht","áo mưa","Put on your raincoat."],
+["mask","/mæsk/","MASK","khẩu trang","Wear a mask for the dust."],
+["traffic","/ˈtræfɪk/","TRAF-ik","giao thông, xe cộ","The traffic is terrible."],
+["traffic light","/ˈtræfɪk laɪt/","TRAF-ik lite","đèn giao thông","Stop at the red traffic light."],
+["parking lot","/ˈpɑːrkɪŋ lɑːt/","PAR-king lot","bãi gửi xe","Park in the parking lot."],
+["parking ticket","/ˈpɑːrkɪŋ ˌtɪkɪt/","PAR-king TIK-it","vé gửi xe","Don't lose your parking ticket."],
+["driving licence","/ˈdraɪvɪŋ ˌlaɪsns/","DRY-ving LY-sens","bằng lái","Bring your driving licence."],
+["mechanic","/məˈkænɪk/","ma-KAN-ik","thợ sửa xe","Take it to the mechanic."]
+],
+"actions":[
+["ride","/raɪd/","RIDE","đi, lái (xe máy)","I ride to work."],
+["start (the engine)","/stɑːrt/","START","nổ máy","It won't start."],
+["put on (a helmet)","/pʊt ɑːn/","put ON","đội","Put on your helmet."],
+["fasten","/ˈfæsn/","FAS-n","cài (quai)","Fasten the strap."],
+["get on / get off","/ɡet ɑːn/","get ON · get OFF","lên / xuống xe","Get on behind me."],
+["fill up","/fɪl ʌp/","FILL UP","đổ đầy (xăng)","Fill it up, please."],
+["slow down","/sloʊ daʊn/","SLOH DOWN","giảm tốc","Slow down!"],
+["speed up","/spiːd ʌp/","SPEED UP","tăng tốc","Don't speed up at the light."],
+["brake","/breɪk/","BRAYK","phanh","Brake gently in the rain."],
+["turn left / right","/tɜːrn/","TURN LEFT · TURN RITE","rẽ trái / phải","Turn left at the corner."],
+["park","/pɑːrk/","PARK","đỗ xe","Park over there."],
+["honk","/hɑːŋk/","HONK","bấm còi","Don't honk so much!"],
+["give (someone) a ride / lift","/raɪd/","give a RIDE","chở ai","Can you give me a ride?"],
+["get a flat tyre","/flæt/","get a FLAT TIRE","bị thủng lốp","I got a flat tyre."]
+],
+"expr":[
+["**Hop on**!","Lên xe đi!"],
+["**Hold on tight**.","Bám chắc vào."],
+["**Put** your **helmet** on.","Đội mũ bảo hiểm vào."],
+["**Fasten** the **strap**.","Cài quai mũ vào."],
+["**Slow down**!","Chậm lại!"],
+["**Watch out**!","Cẩn thận!"],
+["The **traffic** is **terrible** today.","Hôm nay đường tắc kinh khủng."],
+["I'm **stuck** in **traffic**.","Tôi bị kẹt xe."],
+["I'm **running low** on **petrol**.","Tôi sắp hết xăng."],
+["**Fill** it **up**, please.","Đổ đầy giúp tôi."],
+["My **bike won't start**.","Xe tôi không nổ máy."],
+["I **got** a **flat tyre**.","Tôi bị thủng lốp."],
+["It's **starting** to **rain**. **Raincoats** on!","Bắt đầu mưa. Mặc áo mưa vào!"],
+["Can you **give** me a **ride**?","Bạn chở tôi được không?"],
+["**Where** can I **park**?","Gửi xe ở đâu?"],
+["I'll **drop** you **off** at the **gate**.","Tôi thả bạn ở cổng."]
+],
+"patterns":[
+["Put your + noun + on","Put your helmet on.","Put your raincoat on."],
+["I'm running low on + noun","I'm running low on petrol.","I'm running low on battery."],
+["My + noun + won't + verb","My bike won't start.","The horn won't work."],
+["Can you give me a ride to + place?","Can you give me a ride to work?","Can you give me a ride to the station?"],
+["I'll drop you off at + place","I'll drop you off at school.","I'll drop you off at the corner."],
+["Turn + left / right + at + place","Turn left at the traffic light.","Turn right at the petrol station."],
+["I'm stuck in + noun","I'm stuck in traffic.","I'm stuck in the rain."],
+["It takes + time + to get to + place","It takes twenty minutes to get to work.","It takes ten minutes to get to school."],
+["Where can I + verb?","Where can I park?","Where can I fill up?"],
+["Watch out for + noun","Watch out for that car!","Watch out for potholes."]
+],
+"convs":[
+["Giving a friend a ride",[["Friend","Can you give me a ride to the station?"],["You","Sure. Hop on. Put this helmet on."],["Friend","Thanks. Is it far?"],["You","About fifteen minutes. Hold on tight."],["Friend","The traffic is terrible today."],["You","I'll take the back roads. I'll drop you off at the entrance."]]],
+["At the petrol station",[["Attendant","How much?"],["You","Fill it up, please."],["Attendant","That's 80,000."],["You","Can I pay by bank transfer?"],["Attendant","Yes, scan the QR code."],["You","Done. Thanks!"]]],
+["Breakdown",[["You","Hi, my bike won't start."],["Mechanic","Let me look. When did you last change the battery?"],["You","I don't remember. Maybe two years ago?"],["Mechanic","That's the problem. You need a new battery."],["You","How much is it, and how long will it take?"],["Mechanic","300,000. Ten minutes."]]]
+],
+"talks":[
+["Riding to work",[["Time to go to work.","Đến giờ đi làm."],["Helmet on, fasten the strap.","Đội mũ, cài quai."],["Mask on. The dust is bad today.","Đeo khẩu trang. Hôm nay bụi."],["Key in, start the engine.","Cắm chìa, nổ máy."],["Check the mirror and pull out slowly.","Nhìn gương và từ từ ra đường."],["The traffic is heavy at this junction.","Ngã tư này đông xe."],["Red light. Stop and wait.","Đèn đỏ. Dừng lại chờ."],["I'm running low on petrol. I'll stop at the station.","Sắp hết xăng. Ghé cây xăng."],["Turn right, then park in the basement.","Rẽ phải, rồi gửi xe dưới hầm."],["Don't lose the parking ticket. Made it!","Đừng làm mất vé xe. Đến nơi rồi!"]]],
+["Riding in the rain",[["Oh no, it's starting to rain.","Ôi, bắt đầu mưa rồi."],["Pull over and put on my raincoat.","Tấp vào lề mặc áo mưa."],["Ride slowly. The road is slippery.","Đi chậm. Đường trơn."],["Brake gently.","Phanh nhẹ."],["Watch out for deep water.","Cẩn thận chỗ nước sâu."]]],
+["When something goes wrong",[["Something's wrong. The bike feels strange.","Có gì đó sai sai. Xe đi lạ quá."],["Oh, I have a flat tyre.","Ôi, thủng lốp rồi."],["Is there a repair shop nearby?","Gần đây có tiệm sửa xe không?"],["I'll push it there.","Dắt xe đến đó."],["I'll be late. I'll message my boss.","Sẽ muộn. Nhắn sếp."]]],
+["Thoughts on the road",[["Everyone is in such a hurry.","Ai cũng vội vàng."],["Too many horns!","Còi nhiều quá!"],["Safety first. I'll take my time.","An toàn là trên hết. Cứ từ từ."],["Maybe I should take the bus sometimes.","Có lẽ thỉnh thoảng nên đi xe buýt."],["But the motorbike is so convenient.","Nhưng xe máy tiện quá."]]],
+["Questions you ask yourself",[["Do I have enough petrol?","Còn đủ xăng không?"],["Is my raincoat under the seat?","Áo mưa có dưới yên không?"],["Which way is faster?","Đường nào nhanh hơn?"],["Where can I park?","Gửi xe ở đâu?"],["Did I lock the bike?","Khóa xe chưa?"]]]
+],
+"qa":[
+["How do you get to work?","By motorbike."],
+["How long does it take?","About twenty-five minutes."],
+["How often do you fill up?","About once a week."],
+["Do you always wear a helmet?","Yes, always. It's the law."],
+["What do you do when it rains?","I put on my raincoat and ride slowly."],
+["Have you ever had a flat tyre?","Yes, many times!"],
+["Do you take your kids to school by motorbike?","Yes, every morning."],
+["Where do you park at work?","In the basement parking."],
+["What's the worst thing about riding?","The traffic jams and the dust."],
+["Would you like to drive a car instead?","Maybe one day, for the rainy season."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Practise helmet /ˈhelmɪt/ and petrol /ˈpetrəl/."],
+["Describe it live","Say Script 1 in your head on your next ride."],
+["Give directions","Explain the way from your home to work in 6 sentences: turn left, go straight, turn right..."]
+],
+"mistakes":[
+["I drive motorbike to work.","I ride my motorbike to work.","Motorbikes are ridden. Cars are driven."],
+["Wear the hat.","Wear your helmet.","\"Hat\" is not for safety."],
+["Pump the gas.","Fill up (with petrol). / Get some gas.","Use \"fill up\"."],
+["My motorbike is broken the tyre.","I have a flat tyre.","Simple and natural."],
+["Bring me to school.","Take me to school. / Give me a ride to school.","Use \"take\" or \"give a ride\"."]
+],
+"natural":[
+["Please get on the motorbike.","Hop on!"],
+["Hold me tightly.","Hold on tight."],
+["There are very many vehicles on the road.","The traffic is terrible."],
+["Please put petrol until it is full.","Fill it up, please."],
+["My motorbike cannot start.","My bike won't start."]
+],
+"tips":["ride /raɪd/ vs right /raɪt/: say the final d softly.","helmet: HEL-mit, two syllables.","traffic: TRAF-ik, stress on the first syllable.","brake sounds the same as \"break\"."]
+}

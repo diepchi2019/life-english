@@ -1,0 +1,112 @@
+{"n":25,
+"objects":[
+["alarm clock","/əˈlɑːrm klɑːk/","a-LARM klok","đồng hồ báo thức","My alarm clock goes off at six."],
+["alarm","/əˈlɑːrm/","a-LARM","chuông báo thức","Set the alarm for 5:45."],
+["phone","/foʊn/","FOHN","điện thoại","My phone is my alarm."],
+["snooze button","/snuːz ˈbʌtn/","SNOOZ BUT-n","nút báo lại","Don't press the snooze button."],
+["bed","/bed/","BED","giường","I don't want to get out of bed."],
+["blanket","/ˈblæŋkɪt/","BLANG-kit","chăn","It's so warm under the blanket."],
+["pillow","/ˈpɪloʊ/","PIL-oh","gối","My face is on the pillow."],
+["curtains","/ˈkɜːrtnz/","KUR-tnz","rèm cửa","Open the curtains."],
+["sunlight","/ˈsʌnlaɪt/","SUN-lite","ánh nắng","The sunlight wakes me up."],
+["glass of water","/ɡlæs əv ˈwɔːtər/","GLASS of WAW-ter","cốc nước","I drink a glass of water first."],
+["slippers","/ˈslɪpərz/","SLIP-erz","dép đi trong nhà","Where are my slippers?"],
+["window","/ˈwɪndoʊ/","WIN-doh","cửa sổ","Open the window for fresh air."],
+["morning","/ˈmɔːrnɪŋ/","MOR-ning","buổi sáng","Good morning!"],
+["dream","/driːm/","DREEM","giấc mơ","I had a strange dream."],
+["routine","/ruːˈtiːn/","roo-TEEN","thói quen hằng ngày","My morning routine is simple."],
+["the kids' room","/kɪdz ruːm/","KIDZ room","phòng bọn trẻ","I go to the kids' room."],
+["school bus","/ˈskuːl bʌs/","SKOOL bus","xe buýt trường","The school bus comes at 6:45."],
+["yawn","/jɔːn/","YAWN","cái ngáp","He gave a big yawn."]
+],
+"actions":[
+["wake up","/weɪk ʌp/","WAYK UP","thức dậy","I wake up at six."],
+["get up","/ɡet ʌp/","get UP","ra khỏi giường","I get up at 6:10."],
+["go off","/ɡoʊ ɔːf/","goh OFF","(chuông) reo","The alarm went off."],
+["set (the alarm)","/set/","SET","đặt (báo thức)","Set the alarm for six."],
+["turn off","/tɜːrn ɔːf/","turn OFF","tắt","Turn off the alarm."],
+["snooze","/snuːz/","SNOOZ","báo lại, ngủ thêm","I snoozed three times."],
+["oversleep","/ˌoʊvərˈsliːp/","oh-ver-SLEEP","ngủ quên","I overslept!"],
+["stretch","/stretʃ/","STRECH","vươn vai","Stretch your arms."],
+["yawn","/jɔːn/","YAWN","ngáp","Stop yawning!"],
+["rub (your eyes)","/rʌb/","RUB","dụi (mắt)","She rubbed her eyes."],
+["open the curtains","/ˈkɜːrtnz/","OH-pen the KUR-tnz","mở rèm","Let me open the curtains."],
+["wake (someone) up","/weɪk ʌp/","WAYK UP","đánh thức","I wake up the kids at 6:15."],
+["roll over","/roʊl ˈoʊvər/","ROHL OH-ver","trở mình","He rolled over and slept again."],
+["jump out of bed","/dʒʌmp/","JUMP OWT of BED","bật dậy khỏi giường","I jumped out of bed."]
+],
+"expr":[
+["**Good morning**!","Chào buổi sáng!"],
+["**Time** to **get up**!","Dậy thôi!"],
+["**Rise** and **shine**!","Dậy đi nào! (vui vẻ)"],
+["**Five** more **minutes**...","Năm phút nữa thôi..."],
+["Did you **sleep well**?","Ngủ ngon không?"],
+["I **didn't sleep** very **well**.","Tôi ngủ không ngon lắm."],
+["I'm **not** a **morning person**.","Tôi không phải người dậy sớm."],
+["I **overslept**!","Tôi ngủ quên!"],
+["My **alarm didn't go off**.","Báo thức không reo."],
+["I'm **still sleepy**.","Tôi vẫn còn buồn ngủ."],
+["**Wakey wakey**!","Dậy đi dậy đi! (nói với trẻ)"],
+["You'll be **late** for **school**.","Con sẽ muộn học đấy."],
+["**Up** you **get**!","Dậy nào!"],
+["What **time** is it?","Mấy giờ rồi?"],
+["I had a **weird dream**.","Tôi có giấc mơ kỳ lạ."],
+["It's **so hard** to get **out** of **bed**.","Khó ra khỏi giường quá."]
+],
+"patterns":[
+["Time to + verb","Time to get up!","Time to wake the kids."],
+["I wake up at + time","I wake up at six.","I wake up at half past five."],
+["Set the alarm for + time","Set the alarm for 5:45.","Set the alarm for seven on Saturday."],
+["Did you + verb + well?","Did you sleep well?","Did you rest well?"],
+["I'm not a + noun + person","I'm not a morning person.","I'm not a night person."],
+["You'll be late for + noun","You'll be late for school.","You'll be late for work."],
+["number + more minutes","Five more minutes!","Two more minutes, please."],
+["It's hard to + verb","It's hard to get out of bed.","It's hard to wake up in winter."],
+["The first thing I do is + verb","The first thing I do is check my phone.","The first thing I do is drink water."],
+["I usually + verb + before + verb-ing","I usually stretch before getting up.","I usually drink water before having coffee."]
+],
+"convs":[
+["Waking up the kids",[["Parent","Good morning! Time to get up!"],["Child","Five more minutes..."],["Parent","No, you'll be late for school. Up you get!"],["Child","I'm so sleepy."],["Parent","Did you sleep well?"],["Child","Yes, but I had a weird dream about a dragon."],["Parent","Tell me at breakfast. Come on!"]]],
+["Overslept",[["A","Oh no! It's 7:15!"],["B","What? Didn't your alarm go off?"],["A","I turned it off and went back to sleep."],["B","Hurry! The meeting is at eight."],["A","No time for breakfast. I'll grab a banh mi."]]],
+["Morning person?",[["Colleague","You always look so fresh in the morning."],["You","I go to bed early. I wake up at five thirty."],["Colleague","Wow. I'm not a morning person at all."],["You","What time do you get up?"],["Colleague","Seven, after snoozing three times!"]]]
+],
+"talks":[
+["A normal weekday morning",[["The alarm is going off. It's six o'clock.","Chuông báo thức reo. Sáu giờ rồi."],["I'll turn it off. No snoozing today.","Tắt đi. Hôm nay không báo lại."],["Stretch... yawn... OK, I'm awake.","Vươn vai... ngáp... Được rồi, tỉnh rồi."],["Let me open the curtains. It's sunny.","Mở rèm ra. Trời nắng."],["First, a glass of water.","Đầu tiên, một cốc nước."],["Where are my slippers?","Dép đâu nhỉ?"],["Now I'll go and wake up the kids.","Giờ đi đánh thức bọn trẻ."],["Good morning, sweetie! Time to get up!","Chào buổi sáng con yêu! Dậy thôi!"],["They're still sleepy. Five more minutes for them.","Bọn trẻ vẫn ngái ngủ. Cho thêm năm phút."],["OK, the day has started.","Được rồi, ngày mới bắt đầu."]]],
+["A slow weekend morning",[["It's Saturday. No alarm today.","Thứ Bảy. Hôm nay không báo thức."],["I woke up naturally at seven thirty.","Tự dậy lúc bảy rưỡi."],["I'll stay in bed for a few minutes.","Nằm thêm vài phút."],["I can hear the birds outside.","Nghe tiếng chim bên ngoài."],["I feel so rested.","Thấy khỏe khoắn quá."]]],
+["When something goes wrong",[["What time is it? Seven fifteen?!","Mấy giờ rồi? Bảy giờ mười lăm?!"],["I overslept! My phone died in the night.","Ngủ quên rồi! Điện thoại hết pin trong đêm."],["I need to hurry.","Phải nhanh lên."],["Kids, get up quickly! We're late!","Các con, dậy nhanh lên! Muộn rồi!"],["Tonight I'll charge my phone.","Tối nay nhớ sạc điện thoại."]]],
+["Thoughts in the morning",[["I'm not a morning person.","Mình không phải người hợp buổi sáng."],["But I love the quiet before everyone wakes up.","Nhưng thích sự yên tĩnh trước khi mọi người dậy."],["I should go to bed earlier.","Nên đi ngủ sớm hơn."],["Then waking up won't be so hard.","Thế thì dậy sẽ đỡ khó."],["Today is going to be a good day.","Hôm nay sẽ là một ngày tốt."]]],
+["Questions you ask yourself",[["What time is it?","Mấy giờ rồi?"],["Did I set the alarm?","Mình đặt báo thức chưa?"],["Can I sleep five more minutes?","Ngủ thêm năm phút được không?"],["What do I have today?","Hôm nay có việc gì?"],["Are the kids awake?","Bọn trẻ dậy chưa?"]]]
+],
+"qa":[
+["What time do you wake up?","Usually at six."],
+["Do you use an alarm?","Yes, my phone alarm."],
+["Do you press snooze?","Sometimes, once or twice."],
+["Are you a morning person?","Not really. I need coffee first."],
+["What's the first thing you do when you wake up?","I drink a glass of water."],
+["Who wakes up first in your family?","I do."],
+["How do you wake up your kids?","I open the curtains and sing a song."],
+["Have you ever overslept?","Yes, I missed a flight once."],
+["Do you wake up earlier at the weekend?","No, I sleep in until eight."],
+["Do you remember your dreams?","Sometimes, but I forget them quickly."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 and repeat. Practise wake up /weɪk ʌp/: link the words, \"way-kup\"."],
+["Describe it live","Tomorrow morning, say Script 1 quietly as you wake up."],
+["My morning","Describe your morning from 6:00 to 7:00 in English, using times: \"At six, I...\""]
+],
+"mistakes":[
+["I wake up at 6 and wake up from bed at 6:15.","I wake up at 6 and get up at 6:15.","Wake up = open your eyes. Get up = leave the bed."],
+["The alarm rings at 6.","The alarm goes off at 6.","\"Goes off\" is more natural."],
+["I slept over.","I overslept.","\"Sleep over\" means staying at someone's house."],
+["Open the alarm.","Set the alarm. / Turn on the alarm.","Use \"set\" for alarms."],
+["I'm still sleep.","I'm still sleepy.","Use the adjective \"sleepy\"."]
+],
+"natural":[
+["It is time for you to get out of bed.","Time to get up!"],
+["Please let me sleep five more minutes.","Five more minutes..."],
+["I do not like waking up early.","I'm not a morning person."],
+["I slept longer than I planned.","I overslept!"],
+["My alarm did not ring.","My alarm didn't go off."]
+],
+"tips":["wake up links together: \"way-kup\".","alarm: a-LARM, stress on the second syllable.","snooze has a long /uː/ and ends with /z/.","yawn rhymes with \"lawn\"."]
+}

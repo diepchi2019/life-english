@@ -1,0 +1,114 @@
+{"n":30,
+"objects":[
+["keys","/kiːz/","KEEZ","chìa khóa","Have you got your keys?"],
+["wallet","/ˈwɑːlɪt/","WOL-it","ví","Don't forget your wallet."],
+["phone","/foʊn/","FOHN","điện thoại","Where's my phone?"],
+["charger","/ˈtʃɑːrdʒər/","CHAR-jer","sạc","Take your charger."],
+["bag / backpack","/bæɡ/ · /ˈbækpæk/","BAG · BAK-pak","túi / ba lô","Grab your backpack."],
+["helmet","/ˈhelmɪt/","HEL-mit","mũ bảo hiểm","Put on your helmet."],
+["raincoat","/ˈreɪnkoʊt/","RAYN-koht","áo mưa","Take a raincoat, it might rain."],
+["umbrella","/ʌmˈbrelə/","um-BREL-a","ô","Bring an umbrella."],
+["sunglasses","/ˈsʌnɡlæsɪz/","SUN-glas-iz","kính râm","Where are my sunglasses?"],
+["mask","/mæsk/","MASK","khẩu trang","Wear a mask on the motorbike."],
+["water bottle","/ˈwɔːtər ˌbɑːtl/","WAW-ter BOT-l","bình nước","Fill your water bottle."],
+["door","/dɔːr/","DOR","cửa","Lock the door."],
+["lock","/lɑːk/","LOK","ổ khóa","Is the lock OK?"],
+["lights","/laɪts/","LITES","đèn","Turn off the lights."],
+["air conditioner","/ˈer kənˌdɪʃənər/","AIR kon-dish-un-er","điều hòa","Turn off the air conditioner."],
+["stove","/stoʊv/","STOHV","bếp","Did you turn off the stove?"],
+["shoes","/ʃuːz/","SHOOZ","giày","Put on your shoes."],
+["school bag","/ˈskuːl bæɡ/","SKOOL bag","cặp sách","Is your school bag ready?"],
+["homework","/ˈhoʊmwɜːrk/","HOHM-wurk","bài tập về nhà","Did you pack your homework?"],
+["shopping list","/ˈʃɑːpɪŋ lɪst/","SHOP-ing LIST","danh sách mua sắm","Take the shopping list."]
+],
+"actions":[
+["get ready","/ˈredi/","get RED-ee","chuẩn bị","Get ready, we're leaving!"],
+["grab","/ɡræb/","GRAB","cầm vội, lấy","Grab your bag."],
+["pack","/pæk/","PAK","xếp đồ","Pack your bag the night before."],
+["check","/tʃek/","CHEK","kiểm tra","Check you have everything."],
+["turn off","/tɜːrn ɔːf/","turn OFF","tắt","Turn off the fan."],
+["unplug","/ʌnˈplʌɡ/","un-PLUG","rút điện","Unplug the iron."],
+["close (the windows)","/kloʊz/","KLOHZ","đóng","Close the windows."],
+["lock (the door)","/lɑːk/","LOK","khóa","Lock the door behind you."],
+["put on (shoes)","/pʊt ɑːn/","put ON","đi, mang (giày)","Put on your shoes."],
+["hurry (up)","/ˈhɜːri/","HUR-ee","nhanh lên","Hurry up!"],
+["wait for","/weɪt fɔːr/","WAYT for","chờ","Wait for me!"],
+["leave","/liːv/","LEEV","rời đi","We leave at 7:00."],
+["forget","/fərˈɡet/","fer-GET","quên","I always forget something."],
+["go back","/ɡoʊ bæk/","goh BAK","quay lại","I have to go back for my phone."]
+],
+"expr":[
+["**Are** you **ready**?","Xong chưa?"],
+["We're **leaving** in **five minutes**!","Năm phút nữa đi đấy!"],
+["**Have** you **got** your **keys**?","Có chìa khóa chưa?"],
+["**Phone**, **wallet**, **keys**.","Điện thoại, ví, chìa khóa."],
+["**Don't forget** your **helmet**.","Đừng quên mũ bảo hiểm."],
+["**Wait**, I **forgot** something!","Khoan, tôi quên đồ!"],
+["Did you **turn off** the **stove**?","Bạn tắt bếp chưa?"],
+["**Lock** the **door** behind you.","Khóa cửa khi ra nhé."],
+["**Hurry up**, we're **late**!","Nhanh lên, muộn rồi!"],
+["**Shoes on**, everyone!","Mọi người đi giày vào!"],
+["Take an **umbrella**, just in **case**.","Mang ô theo phòng khi mưa."],
+["**Where** did I put my **phone**?","Mình để điện thoại đâu rồi?"],
+["**Do** you have **everything**?","Có đủ đồ chưa?"],
+["**OK**, **let's go**!","Được rồi, đi thôi!"],
+["I'll **wait** in the **car**.","Tôi chờ trong xe."],
+["**Say bye** to **Grandma**!","Chào bà đi con!"]
+],
+"patterns":[
+["We're leaving in + time","We're leaving in five minutes.","We're leaving in two minutes!"],
+["Have you got + noun?","Have you got your keys?","Have you got your homework?"],
+["Did you + verb + the + noun?","Did you turn off the stove?","Did you lock the door?"],
+["Don't forget + noun","Don't forget your helmet.","Don't forget your water bottle."],
+["Take + noun, just in case","Take an umbrella, just in case.","Take a jacket, just in case."],
+["Where did I put + noun?","Where did I put my phone?","Where did I put the keys?"],
+["I have to go back for + noun","I have to go back for my wallet.","I have to go back for my charger."],
+["I'll + verb + in the + noun","I'll wait in the car.","I'll wait at the gate."],
+["Hurry up, + reason","Hurry up, we're late!","Hurry up, the bus is coming!"],
+["Make sure + clause","Make sure the windows are closed.","Make sure you have your keys."]
+],
+"convs":[
+["The morning rush",[["Parent","We're leaving in five minutes! Shoes on, everyone!"],["Child","I can't find my school bag."],["Parent","It's by the door. Have you got your homework?"],["Child","Yes. And my water bottle."],["Parent","Good. Helmet on. Let's go!"],["Child","Wait! I forgot my lunch box!"]]],
+["Did you lock it?",[["A","Did you lock the door?"],["B","I think so."],["A","Did you turn off the stove?"],["B","Hmm... I'm not sure."],["A","Let's go back and check."],["B","OK. Better safe than sorry."]]],
+["Weather check",[["A","Look at those clouds. Take a raincoat."],["B","It's sunny now!"],["A","Just in case. It always rains in the afternoon."],["B","Fine. Where are my sunglasses then?"],["A","On your head!"]]]
+],
+"talks":[
+["Getting out of the house",[["OK, it's 6:50. Time to go.","Sáu giờ năm mươi. Đến giờ đi rồi."],["Phone, wallet, keys. Check.","Điện thoại, ví, chìa khóa. Đủ."],["My laptop and charger are in my bag.","Laptop và sạc trong túi."],["Kids, shoes on! We're leaving!","Các con, đi giày vào! Đi thôi!"],["Is the stove off? Yes.","Bếp tắt chưa? Rồi."],["Turn off the lights and the air conditioner.","Tắt đèn và điều hòa."],["Close the windows. It might rain.","Đóng cửa sổ. Có thể mưa."],["Helmets on. Raincoats under the seat.","Đội mũ bảo hiểm. Áo mưa để dưới yên."],["Lock the door.","Khóa cửa."],["OK, let's go!","Được rồi, đi thôi!"]]],
+["A calm morning",[["I packed my bag last night.","Đã xếp túi từ tối qua."],["Everything is by the door.","Mọi thứ để sẵn ở cửa."],["I have ten minutes to spare.","Còn dư mười phút."],["I'll have another cup of coffee.","Uống thêm cốc cà phê."],["This is how mornings should be.","Buổi sáng nên như thế này."]]],
+["When something goes wrong",[["Where are my keys?","Chìa khóa đâu rồi?"],["Not in my bag. Not on the table.","Không trong túi. Không trên bàn."],["Oh, they're in yesterday's jeans.","À, trong quần jean hôm qua."],["And I left my phone charging in the bedroom.","Và để quên điện thoại đang sạc trong phòng ngủ."],["Now we're really late.","Giờ thì muộn thật rồi."]]],
+["Thoughts at the door",[["I always forget something.","Mình lúc nào cũng quên thứ gì đó."],["I need a key hook by the door.","Cần cái móc treo chìa khóa ở cửa."],["Mornings would be easier.","Buổi sáng sẽ dễ hơn."],["Did I lock the door? Yes, I did.","Mình khóa cửa chưa? Rồi."],["Stop worrying!","Đừng lo nữa!"]]],
+["Questions you ask yourself",[["Do I have everything?","Mình có đủ đồ chưa?"],["Did I turn off the stove?","Mình tắt bếp chưa?"],["Will it rain today?","Hôm nay có mưa không?"],["Where are my keys?","Chìa khóa đâu?"],["Are the kids ready?","Bọn trẻ xong chưa?"]]]
+],
+"qa":[
+["What time do you leave the house?","At about seven."],
+["What do you always take with you?","My phone, wallet and keys."],
+["Do you pack your bag the night before?","Usually, yes."],
+["What do you often forget?","My charger!"],
+["Who is the last one ready in your family?","My son, always."],
+["Do you check the stove before you leave?","Yes, every time."],
+["Do you take a raincoat every day?","Yes, it's always under my motorbike seat."],
+["Have you ever locked yourself out?","Yes, once. I called a locksmith."],
+["How long does it take to get everyone out?","About fifteen minutes."],
+["How could your mornings be easier?","Get everything ready the night before."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 fast, like a real morning rush. Copy the speed and energy."],
+["Describe it live","Say Script 1 tomorrow as you leave the house."],
+["Checklist","Say your own 'leaving the house' checklist out loud: 8 things you check every day."]
+],
+"mistakes":[
+["Close the light.","Turn off the light.","Use \"turn off\" for lights and machines."],
+["Wear your helmet now.","Put on your helmet.","\"Put on\" is the action."],
+["I forgot my keys at home.","I left my keys at home.","Use \"leave\" with a place."],
+["Are you ready to go yet?","Are you ready?","Shorter is more natural in a rush."],
+["Bring the umbrella for in case.","Take an umbrella, just in case.","\"Just in case\" has no \"for\"."]
+],
+"natural":[
+["Have you prepared everything?","Do you have everything?"],
+["We will depart in five minutes.","We're leaving in five!"],
+["Please lock the door when you go out.","Lock the door behind you."],
+["I did not remember something.","Wait, I forgot something!"],
+["Come on, we're going now.","OK, let's go!"]
+],
+"tips":["keys: KEEZ, ends with a /z/ sound.","wallet: WOL-it, stress on WOL.","umbrella: um-BREL-a, stress in the middle.","helmet: HEL-mit, say the final t."]
+}

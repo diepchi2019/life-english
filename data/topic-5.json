@@ -1,0 +1,115 @@
+{"n":5,
+"objects":[
+["bathroom","/ˈbæθruːm/","BATH-room","phòng tắm, nhà vệ sinh","I'll clean the bathroom today."],
+["toilet","/ˈtɔɪlət/","TOY-lit","bồn cầu","The toilet needs cleaning."],
+["toilet brush","/ˈtɔɪlət brʌʃ/","TOY-lit BRUSH","chổi cọ bồn cầu","Use the toilet brush."],
+["toilet seat","/ˈtɔɪlət siːt/","TOY-lit SEET","nắp/bệ ngồi bồn cầu","Put the toilet seat down."],
+["sink / washbasin","/sɪŋk/ · /ˈwɑːʃbeɪsn/","SINK · WASH-bay-sn","bồn rửa mặt","Wipe the sink."],
+["mirror","/ˈmɪrər/","MIR-er","gương","The mirror has water spots."],
+["shower","/ˈʃaʊər/","SHOW-er","vòi sen, chỗ tắm","Clean the shower walls."],
+["bathtub","/ˈbæθtʌb/","BATH-tub","bồn tắm","The bathtub has a ring."],
+["drain","/dreɪn/","DRAYN","lỗ thoát nước","Hair is blocking the drain."],
+["tiles","/taɪlz/","TILES","gạch ốp","Scrub the tiles."],
+["mould (UK) / mold (US)","/moʊld/","MOHLD","nấm mốc","There's black mould in the corner."],
+["limescale","/ˈlaɪmskeɪl/","LIME-skayl","cặn vôi","The tap has limescale."],
+["toilet cleaner","/ˈtɔɪlət ˌkliːnər/","TOY-lit klee-ner","nước tẩy bồn cầu","Pour toilet cleaner under the rim."],
+["spray","/spreɪ/","SPRAY","bình xịt","Use the bathroom spray."],
+["cloth","/klɔːθ/","KLAWTH","giẻ lau","Wipe it with a cloth."],
+["sponge","/spʌndʒ/","SPUNJ","miếng bọt biển","Use the rough side of the sponge."],
+["rubber gloves","/ˈrʌbər ɡlʌvz/","RUB-er GLUVZ","găng tay cao su","Wear rubber gloves."],
+["toilet paper","/ˈtɔɪlət ˌpeɪpər/","TOY-lit pay-per","giấy vệ sinh","We're out of toilet paper."],
+["bath mat","/ˈbæθ mæt/","BATH mat","thảm chùi chân phòng tắm","Wash the bath mat."],
+["plunger","/ˈplʌndʒər/","PLUN-jer","cái thông bồn cầu","Where's the plunger?"],
+["smell","/smel/","SMEL","mùi","There's a bad smell."]
+],
+"actions":[
+["clean","/kliːn/","KLEEN","dọn, làm sạch","I clean the bathroom every Saturday."],
+["spray","/spreɪ/","SPRAY","xịt","Spray the sink."],
+["scrub","/skrʌb/","SKRUB","chà mạnh","Scrub the tiles."],
+["wipe (down)","/waɪp/","WIPE","lau","Wipe down the mirror."],
+["rinse","/rɪns/","RINSS","xả nước","Rinse the shower walls."],
+["flush","/flʌʃ/","FLUSH","giật nước","Don't forget to flush."],
+["pour","/pɔːr/","POR","đổ","Pour the cleaner around the rim."],
+["leave it for","/liːv/","LEEV it for","để yên trong","Leave it for ten minutes."],
+["unblock / unclog","/ʌnˈblɑːk/","un-BLOK","thông tắc","I need to unblock the drain."],
+["refill","/ˌriːˈfɪl/","ree-FILL","bổ sung, đổ đầy lại","Refill the soap."],
+["replace","/rɪˈpleɪs/","ri-PLAYS","thay","Replace the toilet roll."],
+["open the window","/ˈwɪndoʊ/","OH-pen the WIN-doh","mở cửa sổ","Open the window, the spray is strong."],
+["dry","/draɪ/","DRY","lau khô","Dry the mirror to stop spots."],
+["empty the bin","/bɪn/","EMP-tee the BIN","đổ thùng rác","Empty the bathroom bin."]
+],
+"expr":[
+["It's my **turn** to clean the **bathroom**.","Đến lượt tôi dọn nhà vệ sinh."],
+["**Wear** gloves, it's **strong** stuff.","Đeo găng vào, thuốc mạnh lắm."],
+["**Open** the **window**, it **smells**.","Mở cửa sổ ra, có mùi."],
+["Leave it to **soak** for ten **minutes**.","Để ngâm mười phút."],
+["The **drain** is **blocked** again.","Lỗ thoát nước lại tắc rồi."],
+["The toilet **won't flush**.","Bồn cầu không giật nước được."],
+["We're **out** of toilet **paper**.","Hết giấy vệ sinh rồi."],
+["Can you **put** a new **roll** on?","Lắp cuộn giấy mới giúp nhé?"],
+["**Who** left the **seat up**?","Ai để nắp bồn cầu dựng lên vậy?"],
+["There's **mould** in the **corner**.","Có nấm mốc ở góc."],
+["This **limescale** is so **hard** to remove.","Cặn vôi này khó tẩy quá."],
+["**Don't mix** these two **cleaners**.","Đừng trộn hai loại thuốc tẩy này."],
+["It's **sparkling clean**!","Sạch bóng rồi!"],
+["The **floor** is still **wet**.","Sàn vẫn còn ướt."],
+["**Hang** your **towel** up, please.","Treo khăn lên nhé."],
+["I **hate** cleaning the **toilet**.","Tôi ghét cọ bồn cầu."]
+],
+"patterns":[
+["It's my / your turn to + verb","It's my turn to clean the bathroom.","It's your turn to clean the toilet."],
+["Leave it for + time","Leave it for ten minutes.","Leave it for an hour."],
+["The + noun + won't + verb","The toilet won't flush.","The water won't go down."],
+["We're out of + noun","We're out of toilet paper.","We're out of shampoo."],
+["Don't + verb + or + result","Don't mix them or you'll get toxic gas.","Don't run or you'll slip."],
+["Who + past verb + ...?","Who left the seat up?","Who used my towel?"],
+["Can you + verb + ...?","Can you put a new roll on?","Can you open the window?"],
+["Use + noun + to + verb","Use the brush to scrub the toilet.","Use a cloth to wipe the mirror."],
+["It still + verb","It still smells.","It still looks dirty."],
+["Make sure you + verb","Make sure you flush.","Make sure you wear gloves."]
+],
+"convs":[
+["Taking turns",[["A","Whose turn is it to clean the bathroom?"],["B","I think it's mine. I'll do it after lunch."],["A","Thanks. Can you check the shower drain? It's slow."],["B","Sure. It's probably hair again."],["A","Also, we're out of toilet paper."],["B","There's a new pack under the sink."]]],
+["A blocked toilet",[["A","Help! The toilet won't flush."],["B","Is it blocked?"],["A","I think so. The water is rising!"],["B","Don't flush again! Get the plunger."],["A","Where is it?"],["B","Behind the door. Push and pull a few times."],["A","It's working. Phew!"]]],
+["Teaching a child",[["Parent","After you brush your teeth, wipe the sink, please."],["Child","Why?"],["Parent","So it stays clean. And hang your towel up."],["Child","OK. And flush the toilet!"],["Parent","Yes, always. And put the seat down."],["Child","Done. Is it clean now?"],["Parent","Very clean. Thank you!"]]]
+],
+"talks":[
+["Cleaning the whole bathroom",[["OK, time to clean the bathroom.","Đến lúc dọn nhà vệ sinh rồi."],["First, I'll open the window and put on gloves.","Trước tiên, mở cửa sổ và đeo găng."],["I'll pour toilet cleaner under the rim and leave it.","Đổ nước tẩy dưới vành bồn cầu và để đó."],["Now I'll spray the sink and the shower.","Giờ xịt bồn rửa mặt và chỗ tắm."],["Scrub the tiles. This corner has some mould.","Chà gạch. Góc này có ít nấm mốc."],["Rinse the shower walls with warm water.","Xả tường chỗ tắm bằng nước ấm."],["Now back to the toilet. Scrub with the brush and flush.","Quay lại bồn cầu. Cọ bằng chổi rồi giật nước."],["Wipe the toilet seat and the handle.","Lau bệ ngồi và tay giật."],["Clean the mirror and dry it so there are no spots.","Lau gương và lau khô cho khỏi vết nước."],["Last, mop the floor and empty the bin.","Cuối cùng, lau sàn và đổ thùng rác."],["Done! It smells fresh now.","Xong! Giờ thơm tho rồi."]]],
+["Unblocking the drain",[["The water isn't going down in the shower.","Nước ở chỗ tắm không thoát."],["I'll take off the drain cover.","Tháo nắp lỗ thoát nước ra."],["Ugh, it's full of hair.","Eo, toàn tóc."],["I'll pull it out with this hook.","Kéo ra bằng cái móc này."],["Now pour some hot water down.","Giờ đổ chút nước nóng xuống."],["Good, it's draining now.","Tốt, thoát nước rồi."]]],
+["Quick daily clean",[["Just a quick wipe today.","Hôm nay lau nhanh thôi."],["Wipe the sink and the tap.","Lau bồn rửa và vòi nước."],["Quick scrub of the toilet.","Cọ nhanh bồn cầu."],["Hang up the towels to dry.","Treo khăn lên cho khô."],["Check the toilet paper. Still enough.","Kiểm tra giấy vệ sinh. Vẫn đủ."]]],
+["Thoughts while cleaning",[["Nobody likes cleaning the toilet.","Chẳng ai thích cọ bồn cầu."],["But a clean bathroom feels so good.","Nhưng nhà vệ sinh sạch thì dễ chịu lắm."],["We need a better fan. It's always so humid.","Cần quạt hút tốt hơn. Lúc nào cũng ẩm."],["Maybe the kids can help clean the sink.","Có lẽ bọn trẻ có thể giúp lau bồn rửa."],["Next time I'll do it before it gets this dirty.","Lần sau dọn trước khi bẩn thế này."]]],
+["Questions you ask yourself",[["Did I flush?","Mình giật nước chưa?"],["Is this cleaner safe for the tiles?","Thuốc này có an toàn cho gạch không?"],["Can I mix these two?","Trộn hai cái này được không?"],["Where's the plunger?","Cái thông bồn cầu đâu?"],["Do we need more toilet paper?","Có cần mua thêm giấy vệ sinh không?"]]]
+],
+"qa":[
+["How often do you clean the bathroom?","Once a week, on Saturdays."],
+["What's the worst part?","Cleaning the toilet, of course."],
+["Do you wear gloves?","Always. The cleaner is very strong."],
+["Has your toilet ever been blocked?","Yes, once. I used a plunger."],
+["How do you remove mould?","I spray it with mould remover and scrub."],
+["Do your kids help in the bathroom?","They wipe the sink after brushing their teeth."],
+["What do you do about limescale?","I use vinegar. It works well."],
+["Do you open the window when you clean?","Yes, the smell is too strong."],
+["Who changes the toilet roll in your house?","Whoever uses the last piece!"],
+["How long does it take?","About thirty minutes."]
+],
+"exercises":[
+["Shadowing","Play Conversation 2. Repeat each line. Practise flush /flʌʃ/ and brush /brʌʃ/: end with a clear \"sh\"."],
+["Describe it live","Clean the bathroom while saying Script 1 out loud."],
+["Problem solving","Explain these problems out loud in English: the toilet won't flush, the drain is blocked, there's no toilet paper."]
+],
+"mistakes":[
+["Clean the WC.","Clean the bathroom / the toilet.","\"WC\" is rarely used in speech."],
+["The toilet is stuck.","The toilet is blocked. / The toilet is clogged.","Use \"blocked\" or \"clogged\" for toilets and drains."],
+["Pull the toilet.","Flush the toilet.","The verb is \"flush\"."],
+["There is no more toilet paper.","We're out of toilet paper.","More natural in conversation."],
+["The bathroom smells bad very much.","The bathroom smells really bad.","Use \"really\" before the adjective."]
+],
+"natural":[
+["Please replace the toilet paper.","Can you put a new roll on?"],
+["The water does not go down.","The drain's blocked."],
+["The toilet cannot flush.","The toilet won't flush."],
+["Please open the window because of the smell.","Open the window, it stinks!"],
+["The bathroom is very clean now.","It's sparkling clean!"]
+],
+"tips":["bathroom: the \"th\" is /θ/. Put your tongue between your teeth: BATH-room.","toilet: TOY-lit, two syllables.","shower: SHOW-er, rhymes with \"flower\".","mould/mold: say the final /d/ clearly."]
+}

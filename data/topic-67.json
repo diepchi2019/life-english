@@ -1,0 +1,114 @@
+{"n":67,
+"objects":[
+["office","/ˈɔːfɪs/","AW-fis","văn phòng","I get to the office at 8."],
+["desk","/desk/","DESK","bàn làm việc","My desk is by the window."],
+["laptop","/ˈlæptɑːp/","LAP-top","máy tính xách tay","Turn on your laptop."],
+["monitor / screen","/ˈmɑːnɪtər/","MON-i-ter","màn hình","I use two monitors."],
+["keyboard","/ˈkiːbɔːrd/","KEE-bord","bàn phím","My keyboard is noisy."],
+["password","/ˈpæswɜːrd/","PAS-wurd","mật khẩu","I forgot my password."],
+["email","/ˈiːmeɪl/","EE-mayl","thư điện tử","I have 30 new emails."],
+["inbox","/ˈɪnbɑːks/","IN-boks","hộp thư đến","My inbox is full."],
+["calendar","/ˈkælɪndər/","KAL-in-der","lịch","Check your calendar."],
+["meeting","/ˈmiːtɪŋ/","MEE-ting","cuộc họp","I have a meeting at nine."],
+["to-do list","/təˈduː lɪst/","to-DOO list","danh sách việc cần làm","Here's my to-do list."],
+["task","/tæsk/","TASK","nhiệm vụ","I have three tasks today."],
+["deadline","/ˈdedlaɪn/","DED-line","hạn chót","The deadline is Friday."],
+["colleague","/ˈkɑːliːɡ/","KOL-eeg","đồng nghiệp","My colleague sits next to me."],
+["manager / boss","/ˈmænɪdʒər/ · /bɔːs/","MAN-i-jer · BOSS","quản lý / sếp","My manager is on leave."],
+["team","/tiːm/","TEEM","nhóm","Our team has eight people."],
+["chat app","/tʃæt æp/","CHAT ap","ứng dụng nhắn tin","Message me on the chat app."],
+["coffee machine","/ˈkɔːfi məˌʃiːn/","KAW-fee ma-SHEEN","máy pha cà phê","Meet me at the coffee machine."],
+["badge / ID card","/bædʒ/","BAJ","thẻ nhân viên","Tap your badge at the door."],
+["headset","/ˈhedset/","HED-set","tai nghe có mic","Put on your headset for the call."]
+],
+"actions":[
+["arrive","/əˈraɪv/","a-RIVE","đến nơi","I arrive at 8:15."],
+["clock in","/klɑːk ɪn/","KLOK IN","chấm công vào","Clock in with your badge."],
+["log in","/lɔːɡ ɪn/","LOG IN","đăng nhập","Log in to the system."],
+["check (emails)","/tʃek/","CHEK","kiểm tra","I check my emails first."],
+["reply (to)","/rɪˈplaɪ/","ri-PLY","trả lời","Reply to the client."],
+["prioritize","/praɪˈɔːrətaɪz/","pry-OR-i-tize","ưu tiên","Prioritize the urgent tasks."],
+["plan (the day)","/plæn/","PLAN","lên kế hoạch","Let me plan my day."],
+["join (a meeting)","/dʒɔɪn/","JOYN","tham gia","Join the meeting at nine."],
+["update","/ʌpˈdeɪt/","up-DAYT","cập nhật","Update the team."],
+["focus","/ˈfoʊkəs/","FOH-kus","tập trung","I need to focus."],
+["take a break","/breɪk/","TAYK a BRAYK","nghỉ giải lao","Let's take a break."],
+["catch up (with)","/kætʃ ʌp/","KACH UP","trao đổi, bắt kịp","Let's catch up later."],
+["follow up","/ˈfɑːloʊ ʌp/","FOL-oh UP","theo dõi tiếp","I'll follow up tomorrow."],
+["finish","/ˈfɪnɪʃ/","FIN-ish","hoàn thành","I'll finish this by noon."]
+],
+"expr":[
+["**Morning**, everyone!","Chào buổi sáng mọi người!"],
+["**How** was your **weekend**?","Cuối tuần thế nào?"],
+["**Let** me **grab** a **coffee** first.","Để tôi lấy cốc cà phê đã."],
+["I have **a lot** on my **plate** today.","Hôm nay tôi nhiều việc lắm."],
+["My **inbox** is **exploding**.","Hộp thư của tôi ngập rồi."],
+["What's on the **agenda** today?","Hôm nay có việc gì?"],
+["I'm **in meetings** all **morning**.","Cả sáng tôi họp."],
+["**Do** you have **a minute**?","Bạn có rảnh một chút không?"],
+["**Let's catch up** after **lunch**.","Sau trưa trao đổi nhé."],
+["I'll **get back** to you.","Tôi sẽ phản hồi lại bạn."],
+["**Sorry** I'm **late**. **Traffic**!","Xin lỗi tôi đến muộn. Tắc đường!"],
+["I **can't log in**.","Tôi không đăng nhập được."],
+["I **forgot** my **password** again.","Tôi lại quên mật khẩu."],
+["**First things first**.","Việc quan trọng làm trước."],
+["**Let's get started**.","Bắt đầu thôi."],
+["**Busy day** ahead!","Một ngày bận rộn phía trước!"]
+],
+"patterns":[
+["How was your + noun?","How was your weekend?","How was your trip?"],
+["Let me + verb + first","Let me grab a coffee first.","Let me check my emails first."],
+["I'm in + noun + all + time","I'm in meetings all morning.","I'm in the office all day."],
+["Do you have + time?","Do you have a minute?","Do you have five minutes?"],
+["Let's + verb + after + noun","Let's catch up after lunch.","Let's talk after the meeting."],
+["I'll + verb + by + time","I'll finish this by noon.","I'll send it by five."],
+["I need to + verb + before + noun","I need to reply before the meeting.","I need to finish this before lunch."],
+["What's on + noun + today?","What's on the agenda today?","What's on your list today?"],
+["I can't + verb","I can't log in.","I can't open the file."],
+["The deadline is + time","The deadline is Friday.","The deadline is end of day."]
+],
+"convs":[
+["Monday morning",[["Colleague","Morning! How was your weekend?"],["You","Good, thanks. We took the kids to the park. You?"],["Colleague","Quiet. I just rested. Busy day ahead?"],["You","Yes, I'm in meetings all morning."],["Colleague","Me too. Let's catch up after lunch."],["You","Sounds good. Let me grab a coffee first."]]],
+["Quick question",[["Colleague","Hi, do you have a minute?"],["You","Sure, what's up?"],["Colleague","Can you check this report before eleven?"],["You","I'm a bit busy now, but I'll look at it by ten thirty."],["Colleague","Perfect, thanks."],["You","No problem."]]],
+["Login problem",[["You","Hi, IT? I can't log in to my laptop."],["IT","Did you change your password recently?"],["You","Yes, last week. I think I forgot it."],["IT","No problem. I'll reset it. Check your phone for a code."],["You","Got it. I'm in. Thanks!"]]]
+],
+"talks":[
+["Starting my workday",[["I'm at the office. Tap my badge.","Đến văn phòng rồi. Quẹt thẻ."],["Morning, everyone!","Chào buổi sáng mọi người!"],["Let me grab a coffee first.","Lấy cốc cà phê đã."],["Turn on the laptop and log in.","Bật laptop và đăng nhập."],["Thirty new emails. Let's see.","Ba mươi email mới. Xem nào."],["This one is urgent. I'll reply now.","Cái này gấp. Trả lời ngay."],["These can wait until later.","Mấy cái này để sau."],["Now let me check my calendar.","Giờ xem lịch."],["Stand-up at nine, client call at eleven.","Họp giao ban lúc chín giờ, gọi khách hàng lúc mười một giờ."],["I'll write my to-do list. Three main tasks today.","Viết danh sách việc. Hôm nay ba việc chính."],["OK, let's get started.","Nào, bắt đầu thôi."]]],
+["Working from home",[["I'm working from home today.","Hôm nay làm việc ở nhà."],["Laptop on the kitchen table.","Laptop trên bàn bếp."],["Headset on for the morning call.","Đeo tai nghe cho cuộc gọi sáng."],["Status: available.","Trạng thái: đang rảnh."],["No commute. I have more time.","Không phải đi lại. Có thêm thời gian."]]],
+["When something goes wrong",[["My laptop won't start.","Laptop không khởi động."],["And I have a meeting in ten minutes!","Mà mười phút nữa có họp!"],["I'll call IT.","Gọi bộ phận IT."],["I'll join the meeting from my phone.","Vào họp bằng điện thoại."],["I'll tell the team I'm having problems.","Báo với nhóm mình đang gặp sự cố."]]],
+["Thoughts at my desk",[["So many emails. Where do I start?","Nhiều email quá. Bắt đầu từ đâu?"],["The most important task first.","Việc quan trọng nhất trước."],["I'll turn off notifications for an hour.","Tắt thông báo một tiếng."],["I want to use more English at work.","Muốn dùng tiếng Anh nhiều hơn ở chỗ làm."],["Small steps every day.","Từng bước nhỏ mỗi ngày."]]],
+["Questions you ask yourself",[["What's the most important thing today?","Hôm nay việc gì quan trọng nhất?"],["What time is my first meeting?","Cuộc họp đầu tiên lúc mấy giờ?"],["Did I reply to the client?","Trả lời khách hàng chưa?"],["When is the deadline?","Hạn chót khi nào?"],["Do I have time for lunch?","Có kịp ăn trưa không?"]]]
+],
+"qa":[
+["What time do you start work?","At eight thirty."],
+["What's the first thing you do at work?","I check my emails."],
+["How many emails do you get a day?","About fifty."],
+["Do you make a to-do list?","Yes, every morning."],
+["Do you work from home?","Two days a week."],
+["How do you get to work?","By motorbike."],
+["Do you drink coffee at work?","Yes, at least two cups."],
+["How many meetings do you have a day?","Usually two or three."],
+["Do you use English at work?","Yes, for emails and some meetings."],
+["What's the best part of your morning at work?","The quiet time before meetings start."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Practise colleague /ˈkɑːliːɡ/ and meeting /ˈmiːtɪŋ/."],
+["Describe it live","Tomorrow, say Script 1 in your head when you start work."],
+["Small talk","Answer \"How was your weekend?\" in 3 sentences, out loud, without stopping."]
+],
+"mistakes":[
+["I go to company at 8.","I get to work at 8. / I get to the office at 8.","Use \"get to work\"."],
+["I have many works today.","I have a lot of work today.","\"Work\" is uncountable."],
+["Discuss about the plan.","Discuss the plan.","No \"about\" after \"discuss\"."],
+["I will feedback you.","I'll get back to you. / I'll give you feedback.","\"Feedback\" is a noun."],
+["Open the computer.","Turn on the computer.","Use \"turn on\"."]
+],
+"natural":[
+["I have very many tasks to do today.","I've got a lot on my plate."],
+["Can you give me some of your time?","Do you have a minute?"],
+["I will reply to you later.","I'll get back to you."],
+["Let us begin the work.","Let's get started."],
+["I cannot enter the system.","I can't log in."]
+],
+"tips":["colleague: KOL-eeg, two syllables.","email: EE-mayl, stress on EE.","calendar: KAL-in-der, stress on KAL.","schedule: SKED-jool (US) or SHED-yool (UK)."]
+}

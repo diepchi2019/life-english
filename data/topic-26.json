@@ -1,0 +1,113 @@
+{"n":26,
+"objects":[
+["toothbrush","/ˈtuːθbrʌʃ/","TOOTH-brush","bàn chải đánh răng","Where's my toothbrush?"],
+["toothpaste","/ˈtuːθpeɪst/","TOOTH-payst","kem đánh răng","We need more toothpaste."],
+["electric toothbrush","/ɪˈlektrɪk ˈtuːθbrʌʃ/","i-LEK-trik TOOTH-brush","bàn chải điện","My electric toothbrush needs charging."],
+["teeth (tooth)","/tiːθ/ · /tuːθ/","TEETH · TOOTH","răng","Brush your teeth."],
+["gums","/ɡʌmz/","GUMZ","lợi","My gums are bleeding."],
+["tongue","/tʌŋ/","TUNG","lưỡi","Brush your tongue too."],
+["dental floss","/ˈdentl flɑːs/","DEN-tl FLOSS","chỉ nha khoa","Use dental floss every night."],
+["mouthwash","/ˈmaʊθwɑːʃ/","MOWTH-wash","nước súc miệng","Rinse with mouthwash."],
+["cup","/kʌp/","KUP","cốc","Rinse with a cup of water."],
+["sink","/sɪŋk/","SINK","bồn rửa mặt","Spit in the sink."],
+["tap","/tæp/","TAP","vòi nước","Turn off the tap while you brush."],
+["mirror","/ˈmɪrər/","MIR-er","gương","Look in the mirror."],
+["face wash","/ˈfeɪs wɑːʃ/","FAYS wash","sữa rửa mặt","A little face wash."],
+["soap","/soʊp/","SOHP","xà phòng","Wash with soap."],
+["towel","/ˈtaʊəl/","TOW-el","khăn","Dry your face with a towel."],
+["face cloth","/ˈfeɪs klɔːθ/","FAYS klawth","khăn mặt","Use a face cloth."],
+["moisturizer","/ˈmɔɪstʃəraɪzər/","MOYS-cher-eye-zer","kem dưỡng ẩm","Put on some moisturizer."],
+["sunscreen","/ˈsʌnskriːn/","SUN-skreen","kem chống nắng","Don't forget sunscreen."],
+["bad breath","/bæd breθ/","BAD BRETH","hơi thở có mùi","Mouthwash helps with bad breath."]
+],
+"actions":[
+["brush (your teeth)","/brʌʃ/","BRUSH","đánh (răng)","Brush your teeth for two minutes."],
+["squeeze","/skwiːz/","SKWEEZ","nặn, bóp","Squeeze a little toothpaste."],
+["rinse (your mouth)","/rɪns/","RINSS","súc (miệng)","Rinse your mouth."],
+["spit (out)","/spɪt/","SPIT","nhổ ra","Spit it out."],
+["gargle","/ˈɡɑːrɡl/","GAR-gl","súc họng","Gargle with mouthwash."],
+["floss","/flɑːs/","FLOSS","dùng chỉ nha khoa","I floss every night."],
+["wash (your face)","/wɑːʃ/","WASH","rửa (mặt)","Wash your face with cold water."],
+["splash","/splæʃ/","SPLASH","vã (nước)","Splash water on your face."],
+["dry","/draɪ/","DRY","lau khô","Dry your face gently."],
+["put on (cream)","/pʊt ɑːn/","put ON","bôi","Put on some cream."],
+["turn off the tap","/tɜːrn ɔːf/","turn OFF the TAP","tắt vòi","Turn off the tap!"],
+["replace","/rɪˈpleɪs/","ri-PLAYS","thay","Replace your toothbrush every three months."],
+["swallow","/ˈswɑːloʊ/","SWOL-oh","nuốt","Don't swallow the toothpaste."],
+["check","/tʃek/","CHEK","kiểm tra","Let me check your teeth."]
+],
+"expr":[
+["Did you **brush** your **teeth**?","Con đánh răng chưa?"],
+["**Brush** for **two minutes**.","Đánh răng hai phút nhé."],
+["**Don't swallow** the toothpaste!","Đừng nuốt kem đánh răng!"],
+["**Spit** it **out**.","Nhổ ra."],
+["**Turn off** the **tap** while you **brush**.","Tắt vòi khi đánh răng."],
+["**Open** wide. Let me **check**.","Há to ra. Để mẹ kiểm tra."],
+["You **missed** the **back teeth**.","Con bỏ sót răng trong."],
+["We're **out** of **toothpaste**.","Hết kem đánh răng rồi."],
+["**Squeeze** from the **bottom**!","Bóp từ dưới đáy lên!"],
+["Your **toothbrush** is **really old**.","Bàn chải của bạn cũ lắm rồi."],
+["**Wash** your **face**, sleepyhead.","Rửa mặt đi, đồ ngái ngủ."],
+["**Cold water** wakes me **up**.","Nước lạnh làm tôi tỉnh."],
+["My **gums** are **bleeding** a bit.","Lợi tôi hơi chảy máu."],
+["**Minty fresh**!","Thơm mát bạc hà!"],
+["**Who** used **my towel**?","Ai dùng khăn của tôi vậy?"],
+["I'm **done** in the **bathroom**.","Tôi xong phòng tắm rồi."]
+],
+"patterns":[
+["Did you + verb + ...?","Did you brush your teeth?","Did you wash your face?"],
+["verb + for + time","Brush for two minutes.","Floss for one minute."],
+["Don't + verb + the + noun","Don't swallow the toothpaste.","Don't leave the tap running."],
+["verb + while you + verb","Turn off the tap while you brush.","Sing a song while you brush."],
+["You missed + noun","You missed the back teeth.","You missed a spot."],
+["We're out of + noun","We're out of toothpaste.","We're out of face wash."],
+["noun + wakes me up","Cold water wakes me up.","Coffee wakes me up."],
+["My + noun + is / are + verb-ing","My gums are bleeding.","My eyes are watering."],
+["I + verb + every + time","I floss every night.","I replace my toothbrush every three months."],
+["First + verb, then + verb","First brush, then rinse.","First wash your face, then put on cream."]
+],
+"convs":[
+["Kids at the sink",[["Parent","Did you brush your teeth?"],["Child","Yes!"],["Parent","Let me check. Open wide."],["Child","Ahhh."],["Parent","You missed the back teeth. Brush for two minutes, please."],["Child","Can I use the strawberry toothpaste?"],["Parent","OK, but don't swallow it!"]]],
+["Sharing the bathroom",[["A","Are you done in the bathroom?"],["B","Almost. Just washing my face."],["A","Hurry, I'm late!"],["B","OK, it's all yours."],["A","Hey, who used my towel?"],["B","Oops, sorry. I'll get you a clean one."]]],
+["At the pharmacy",[["You","Do you have a soft toothbrush?"],["Pharmacist","Yes. Is it for an adult or a child?"],["You","For an adult. My gums are a bit sensitive."],["Pharmacist","This one is extra soft. And try this toothpaste for sensitive teeth."],["You","Great. I'll take both."]]]
+],
+"talks":[
+["My morning teeth and face routine",[["OK, bathroom time.","Vào phòng tắm thôi."],["I'll squeeze some toothpaste onto my toothbrush.","Nặn kem đánh răng lên bàn chải."],["Turn off the tap. Don't waste water.","Tắt vòi. Đừng lãng phí nước."],["Brush the top teeth, then the bottom teeth.","Đánh hàm trên, rồi hàm dưới."],["Don't forget the back teeth and my tongue.","Đừng quên răng trong và lưỡi."],["Two minutes. Spit and rinse.","Hai phút. Nhổ và súc miệng."],["Now I'll splash cold water on my face. Brrr!","Giờ vã nước lạnh lên mặt. Brrr!"],["A little face wash, rub gently, rinse.","Chút sữa rửa mặt, xoa nhẹ, rửa sạch."],["Dry my face with the towel.","Lau mặt bằng khăn."],["Some moisturizer and sunscreen. Ready!","Chút kem dưỡng và kem chống nắng. Xong!"]]],
+["Before bed",[["Time to brush before bed.","Đánh răng trước khi ngủ."],["Floss first. There's food between my teeth.","Dùng chỉ trước. Có thức ăn giắt răng."],["Brush for two minutes.","Đánh hai phút."],["Gargle with mouthwash.","Súc họng bằng nước súc miệng."],["No more food after this!","Sau đó không ăn gì nữa!"]]],
+["When something goes wrong",[["Oh, we're out of toothpaste.","Ôi, hết kem đánh răng rồi."],["Let me squeeze the tube really hard.","Bóp thật mạnh cái tuýp."],["Just enough for today.","Vừa đủ cho hôm nay."],["My gums are bleeding a little.","Lợi chảy máu một chút."],["Maybe my toothbrush is too hard.","Có lẽ bàn chải cứng quá."]]],
+["Thoughts at the mirror",[["I look so tired this morning.","Sáng nay trông mệt quá."],["I need more sleep.","Mình cần ngủ nhiều hơn."],["I should go to the dentist soon.","Nên đi nha sĩ sớm."],["It's been almost a year.","Gần một năm rồi."],["OK, smile! Let's start the day.","Nào, cười lên! Bắt đầu ngày mới."]]],
+["Questions you ask yourself",[["Did I brush long enough?","Mình đánh đủ lâu chưa?"],["Which toothbrush is mine?","Bàn chải nào là của mình?"],["When did I buy this toothbrush?","Mua bàn chải này khi nào nhỉ?"],["Did the kids brush their teeth?","Bọn trẻ đánh răng chưa?"],["Did I put on sunscreen?","Bôi kem chống nắng chưa?"]]]
+],
+"qa":[
+["How many times a day do you brush your teeth?","Twice a day, morning and night."],
+["How long do you brush?","About two minutes."],
+["Do you floss?","Only at night."],
+["Do you use an electric toothbrush?","No, a normal one."],
+["How often do you change your toothbrush?","Every three months."],
+["Do you wash your face with cold or warm water?","Cold water in the morning. It wakes me up."],
+["Do you use face cream?","Yes, moisturizer and sunscreen."],
+["How do you get your kids to brush?","We play a song for two minutes."],
+["When did you last go to the dentist?","About six months ago."],
+["Do you use mouthwash?","Sometimes, after meals."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Practise teeth /tiːθ/ and tooth /tuːθ/: tongue between your teeth at the end."],
+["Describe it live","Say Script 1 in your head while brushing tomorrow morning."],
+["Instructions","Teach a child how to brush teeth in 6 steps, in English, without looking."]
+],
+"mistakes":[
+["I brush my tooth.","I brush my teeth.","Plural: teeth."],
+["Clean my teeth = đánh răng.","Brush my teeth.","\"Brush\" is the common verb."],
+["Wash my mouth.","Rinse my mouth.","Use \"rinse\" for the mouth."],
+["Throw out the toothpaste from my mouth.","Spit out the toothpaste.","Use \"spit\"."],
+["My teeth is clean.","My teeth are clean.","Teeth is plural."]
+],
+"natural":[
+["Have you cleaned your teeth?","Did you brush your teeth?"],
+["Please open your mouth so I can see.","Open wide. Let me check."],
+["The toothpaste has finished.","We're out of toothpaste."],
+["Please finish in the bathroom quickly.","Are you done in the bathroom?"],
+["My mouth smells fresh.","Minty fresh!"]
+],
+"tips":["teeth /tiːθ/: long ee, then tongue between your teeth for th.","toothbrush: TOOTH-brush, stress on TOOTH.","rinse: one syllable, RINSS.","mouth /maʊθ/ ends with th, not t."]
+}

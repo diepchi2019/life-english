@@ -1,0 +1,115 @@
+{"n":28,
+"objects":[
+["clothes","/kloʊðz/","KLOHZ","quần áo","What clothes should I wear?"],
+["outfit","/ˈaʊtfɪt/","OWT-fit","bộ đồ","I like your outfit."],
+["shirt","/ʃɜːrt/","SHURT","áo sơ mi","A white shirt for work."],
+["T-shirt","/ˈtiː ʃɜːrt/","TEE-shurt","áo phông","Just a T-shirt and jeans."],
+["blouse","/blaʊs/","BLOWS","áo kiểu nữ","A blue blouse."],
+["trousers / pants","/ˈtraʊzərz/ · /pænts/","TROW-zerz · PANTS","quần dài","Black trousers."],
+["skirt","/skɜːrt/","SKURT","chân váy","A long skirt."],
+["dress","/dres/","DRES","váy liền","A summer dress."],
+["jacket","/ˈdʒækɪt/","JAK-it","áo khoác","Take a jacket."],
+["sweater","/ˈswetər/","SWET-er","áo len","It's cold, wear a sweater."],
+["socks","/sɑːks/","SOKS","tất","Matching socks, please."],
+["shoes","/ʃuːz/","SHOOZ","giày","Put on your shoes."],
+["belt","/belt/","BELT","thắt lưng","Where's my belt?"],
+["tie","/taɪ/","TIE","cà vạt","I wear a tie for meetings."],
+["school uniform","/skuːl ˈjuːnɪfɔːrm/","SKOOL YOO-ni-form","đồng phục","Put on your school uniform."],
+["button","/ˈbʌtn/","BUT-n","cúc áo","A button is missing."],
+["zip / zipper","/zɪp/ · /ˈzɪpər/","ZIP · ZIP-er","khóa kéo","The zip is stuck."],
+["sleeve","/sliːv/","SLEEV","tay áo","Long sleeves or short sleeves?"],
+["size","/saɪz/","SIZE","cỡ","It's the wrong size."],
+["mirror","/ˈmɪrər/","MIR-er","gương","Look in the mirror."],
+["weather","/ˈweðər/","WETH-er","thời tiết","Check the weather first."]
+],
+"actions":[
+["get dressed","/ɡet drest/","get DREST","mặc quần áo","Get dressed, quickly!"],
+["put on","/pʊt ɑːn/","put ON","mặc vào","Put on your jacket."],
+["take off","/teɪk ɔːf/","TAYK OFF","cởi ra","Take off your shoes."],
+["wear","/wer/","WAIR","mặc (trạng thái)","I'm wearing a blue shirt."],
+["choose","/tʃuːz/","CHOOZ","chọn","Choose your clothes the night before."],
+["try on","/traɪ ɑːn/","TRY ON","mặc thử","Try on this dress."],
+["change","/tʃeɪndʒ/","CHAYNJ","thay đồ","I need to change."],
+["button up","/ˈbʌtn ʌp/","BUT-n UP","cài cúc","Button up your shirt."],
+["zip up","/zɪp ʌp/","ZIP UP","kéo khóa","Zip up your jacket."],
+["tuck in","/tʌk ɪn/","TUK IN","sơ vin","Tuck in your shirt."],
+["tie (shoelaces)","/taɪ/","TIE","buộc (dây giày)","Tie your shoelaces."],
+["match","/mætʃ/","MATCH","hợp, phối hợp","Do these colours match?"],
+["fit","/fɪt/","FIT","vừa","These trousers don't fit."],
+["suit","/suːt/","SOOT","hợp (với ai)","That colour suits you."]
+],
+"expr":[
+["What should I **wear** today?","Hôm nay mặc gì nhỉ?"],
+["I have **nothing** to **wear**!","Chẳng có gì để mặc!"],
+["**Get dressed**, we're **leaving** in ten **minutes**!","Mặc đồ đi, mười phút nữa đi rồi!"],
+["**Does** this look **OK**?","Cái này trông ổn không?"],
+["You look **great**!","Trông bạn đẹp lắm!"],
+["That **colour suits** you.","Màu đó hợp với bạn."],
+["Do these **match**?","Mấy cái này có hợp nhau không?"],
+["It's **cold** today. **Wear** a **jacket**.","Hôm nay lạnh. Mặc áo khoác vào."],
+["Your **shirt** is **inside out**.","Áo con mặc trái rồi."],
+["Your **shoes** are on the **wrong feet**.","Con đi giày ngược chân rồi."],
+["This **doesn't fit** anymore.","Cái này không vừa nữa."],
+["It's **too tight**.","Chật quá."],
+["It's **too big**.","Rộng quá."],
+["I need to **change**.","Tôi cần thay đồ."],
+["**Smart** or **casual**?","Lịch sự hay thoải mái?"],
+["**Can** you **zip** me **up**?","Kéo khóa giúp tôi?"]
+],
+"patterns":[
+["What should I + verb + today?","What should I wear today?","What should I put on today?"],
+["Does this + verb + adjective?","Does this look OK?","Does this look too formal?"],
+["That + noun + suits you","That colour suits you.","That style suits you."],
+["It's + weather. + Wear + noun","It's cold. Wear a jacket.","It's raining. Wear your boots."],
+["Your + noun + is + problem","Your shirt is inside out.","Your collar is up."],
+["It's too + adjective","It's too tight.","It's too long."],
+["I'm wearing + noun","I'm wearing a blue shirt.","I'm wearing my new shoes."],
+["Put on + noun / Take off + noun","Put on your socks.","Take off your jacket."],
+["Can you + verb + me + up?","Can you zip me up?","Can you button me up?"],
+["noun + or + noun?","Smart or casual?","Long sleeves or short sleeves?"]
+],
+"convs":[
+["Choosing an outfit",[["A","I have a meeting today. What should I wear?"],["B","Smart. Your white shirt and black trousers."],["A","Does this look OK?"],["B","Great. Maybe add a belt."],["A","Tie or no tie?"],["B","No tie. It's too hot."]]],
+["Dressing a child",[["Parent","Get dressed, we're leaving in ten minutes!"],["Child","I can't find my socks."],["Parent","They're in the top drawer."],["Child","Done!"],["Parent","Hmm, your shirt is inside out. And your shoes are on the wrong feet!"],["Child","Oops!"]]],
+["Nothing to wear",[["A","I have nothing to wear to the party!"],["B","What about the green dress?"],["A","It doesn't fit anymore. It's too tight."],["B","The blue one, then? That colour suits you."],["A","OK, I'll try it on."]]]
+],
+"talks":[
+["Getting dressed for work",[["OK, what should I wear today?","Nào, hôm nay mặc gì?"],["Let me check the weather. Hot and sunny.","Xem thời tiết đã. Nóng và nắng."],["I have a meeting, so something smart.","Có cuộc họp, nên mặc lịch sự."],["The light blue shirt and grey trousers.","Áo sơ mi xanh nhạt và quần xám."],["Button up the shirt. Tuck it in.","Cài cúc áo. Sơ vin vào."],["Belt, socks, shoes.","Thắt lưng, tất, giày."],["Let me check in the mirror.","Soi gương xem nào."],["Hmm, the collar is a bit messy. Better.","Hừm, cổ áo hơi lệch. Ổn hơn rồi."],["Watch, bag, phone. Ready to go!","Đồng hồ, túi, điện thoại. Sẵn sàng đi!"]]],
+["A lazy Sunday",[["No work today.","Hôm nay không đi làm."],["Just a T-shirt and shorts.","Chỉ áo phông và quần đùi."],["Comfortable is best.","Thoải mái là nhất."],["Maybe I'll stay in my pyjamas until lunch.","Có khi mặc đồ ngủ đến trưa."],["Perfect.","Hoàn hảo."]]],
+["When something goes wrong",[["Oh no, a button just fell off.","Ôi, vừa đứt cúc áo."],["No time to sew it.","Không có thời gian khâu."],["I'll wear a different shirt.","Mặc áo khác vậy."],["This one is wrinkled. Ugh.","Cái này nhăn. Eo."],["And the zip on my jacket is stuck!","Và khóa áo khoác bị kẹt!"]]],
+["Thoughts in front of the wardrobe",[["My wardrobe is full, but I wear the same five things.","Tủ đầy mà chỉ mặc năm bộ."],["I should give some clothes away.","Nên đem cho bớt quần áo."],["I'll choose my clothes the night before.","Sẽ chọn đồ từ tối hôm trước."],["It saves time in the morning.","Đỡ mất thời gian buổi sáng."],["Simple and comfortable. That's my style.","Đơn giản và thoải mái. Đó là phong cách của mình."]]],
+["Questions you ask yourself",[["Is it hot or cold today?","Hôm nay nóng hay lạnh?"],["Do these colours match?","Mấy màu này có hợp không?"],["Is this too formal?","Có trang trọng quá không?"],["Is this clean?","Cái này sạch không?"],["Where's my other sock?","Chiếc tất kia đâu?"]]]
+],
+"qa":[
+["What do you usually wear to work?","A shirt and trousers."],
+["Do you choose your clothes the night before?","Sometimes, when I'm organized."],
+["What's your favourite colour to wear?","Blue. It goes with everything."],
+["Do you prefer smart or casual clothes?","Casual, definitely."],
+["Do your kids dress themselves?","My daughter does. My son needs help."],
+["Do you check the weather before you get dressed?","Yes, every morning."],
+["How long does it take you to get dressed?","About five minutes."],
+["Do you wear a tie?","Only for important meetings."],
+["What do you wear at the weekend?","T-shirts and shorts."],
+["Have you ever worn something inside out?","Yes, all day at work!"]
+],
+"exercises":[
+["Shadowing","Play Conversation 2. Practise clothes /kloʊðz/ (one syllable) and shoes /ʃuːz/."],
+["Describe it live","Say what you're putting on while you get dressed: \"Now I'm putting on my...\""],
+["Describe your outfit","Describe what you are wearing now in 4 sentences, with colours."]
+],
+"mistakes":[
+["I wear my shoes now.","I'm putting on my shoes now.","\"Put on\" = the action. \"Wear\" = the state."],
+["Open your jacket.","Take off your jacket. / Unzip your jacket.","Use \"take off\"."],
+["Dress your shirt.","Put on your shirt.","\"Dress\" is not used this way."],
+["This shirt is not fit me.","This shirt doesn't fit me.","\"Fit\" is a verb."],
+["You look beautiful with this colour.","That colour suits you.","More natural compliment."]
+],
+"natural":[
+["What clothes will I wear today?","What should I wear today?"],
+["I do not have any suitable clothes.","I have nothing to wear!"],
+["Please put on your clothes quickly.","Get dressed, quickly!"],
+["Your shirt is worn on the wrong side.","Your shirt's inside out."],
+["This colour makes you look good.","That colour suits you."]
+],
+"tips":["clothes: one syllable, KLOHZ.","shirt /ʃɜːrt/ vs skirt /skɜːrt/: listen carefully, they're different.","wear /wer/ sounds like \"where\".","jacket: JAK-it, stress on the first syllable."]
+}

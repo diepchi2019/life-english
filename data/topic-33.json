@@ -1,0 +1,112 @@
+{"n":33,
+"objects":[
+["bedtime","/ˈbedtaɪm/","BED-time","giờ đi ngủ","It's bedtime."],
+["pyjamas / pajamas","/pəˈdʒɑːməz/","pa-JAH-maz","đồ ngủ","Put on your pyjamas."],
+["bed","/bed/","BED","giường","Get into bed."],
+["pillow","/ˈpɪloʊ/","PIL-oh","gối","Fluff your pillow."],
+["blanket","/ˈblæŋkɪt/","BLANG-kit","chăn","Pull up the blanket."],
+["lamp","/læmp/","LAMP","đèn ngủ","Turn off the lamp."],
+["night light","/ˈnaɪt laɪt/","NITE lite","đèn ngủ nhỏ","Leave the night light on."],
+["alarm","/əˈlɑːrm/","a-LARM","báo thức","Set your alarm."],
+["fan","/fæn/","FAN","quạt","Turn on the fan."],
+["air conditioner","/ˈer kənˌdɪʃənər/","AIR kon-dish-un-er","điều hòa","Set the air conditioner to 26."],
+["mosquito net","/məˈskiːtoʊ net/","ma-SKEE-toh NET","màn","Close the mosquito net."],
+["bedtime story","/ˈbedtaɪm ˈstɔːri/","BED-time STOR-ee","truyện trước giờ ngủ","Read me a bedtime story."],
+["teddy bear","/ˈtedi ber/","TED-ee BAIR","gấu bông","Where's my teddy bear?"],
+["glass of water","/ɡlæs əv ˈwɔːtər/","GLASS of WAW-ter","cốc nước","A glass of water by the bed."],
+["phone charger","/foʊn ˈtʃɑːrdʒər/","FOHN CHAR-jer","sạc điện thoại","Plug in your phone charger."],
+["sleep","/sliːp/","SLEEP","giấc ngủ","I need more sleep."],
+["nightmare","/ˈnaɪtmer/","NITE-mair","ác mộng","I had a nightmare."],
+["snoring","/ˈsnɔːrɪŋ/","SNOR-ing","tiếng ngáy","Your snoring kept me awake!"]
+],
+"actions":[
+["go to bed","/ɡoʊ tə bed/","GOH to BED","đi ngủ","I go to bed at eleven."],
+["get into bed","/ˈɪntə/","get IN-to BED","lên giường","Get into bed, please."],
+["fall asleep","/fɔːl əˈsliːp/","FAWL a-SLEEP","ngủ thiếp đi","I fell asleep quickly."],
+["sleep","/sliːp/","SLEEP","ngủ","Sleep well!"],
+["lie awake","/laɪ əˈweɪk/","LIE a-WAYK","nằm thao thức","I lay awake for hours."],
+["tuck in","/tʌk ɪn/","TUK IN","đắp chăn, ủ ấm","Let me tuck you in."],
+["turn off the light","/laɪt/","turn OFF the LITE","tắt đèn","Turn off the light."],
+["set the alarm","/əˈlɑːrm/","SET the a-LARM","đặt báo thức","Set the alarm for six."],
+["charge (your phone)","/tʃɑːrdʒ/","CHARJ","sạc","Charge your phone."],
+["kiss goodnight","/ɡʊdˈnaɪt/","KISS good-NITE","hôn chúc ngủ ngon","Kiss Daddy goodnight."],
+["snore","/snɔːr/","SNOR","ngáy","He snores loudly."],
+["toss and turn","/tɔːs ənd tɜːrn/","TOSS and TURN","trằn trọc","I tossed and turned all night."],
+["stay up (late)","/steɪ ʌp/","STAY UP","thức khuya","Don't stay up too late."],
+["doze off","/doʊz ɔːf/","DOHZ OFF","ngủ gật","I dozed off on the sofa."]
+],
+"expr":[
+["It's **bedtime**!","Đến giờ đi ngủ rồi!"],
+["**Time** for **bed**.","Đi ngủ thôi."],
+["**Goodnight**! **Sleep well**.","Chúc ngủ ngon!"],
+["**Sweet dreams**!","Mơ đẹp nhé!"],
+["**Sleep tight**!","Ngủ ngon nhé! (với trẻ)"],
+["**Brush** your **teeth** first.","Đánh răng trước đã."],
+["**One more** story, **please**!","Thêm một truyện nữa thôi!"],
+["**Lights out**!","Tắt đèn nào!"],
+["I **can't sleep**.","Tôi không ngủ được."],
+["I'm **so tired**. I'm **going** to **bed**.","Mệt quá. Tôi đi ngủ đây."],
+["**Don't stay up** too **late**.","Đừng thức khuya quá."],
+["Did you **set** your **alarm**?","Bạn đặt báo thức chưa?"],
+["I had a **bad dream**.","Con gặp ác mộng."],
+["**Can** I **sleep** with you?","Con ngủ với bố mẹ được không?"],
+["You **fell asleep** on the **sofa** again.","Bạn lại ngủ quên trên sofa."],
+["**See** you in the **morning**.","Mai gặp nhé."]
+],
+"patterns":[
+["Time for + noun","Time for bed.","Time for a story."],
+["I go to bed at + time","I go to bed at eleven.","I go to bed around ten thirty."],
+["I can't + verb","I can't sleep.","I can't fall asleep."],
+["Don't stay up too + adjective","Don't stay up too late.","Don't stay up too long."],
+["Did you + verb + your + noun?","Did you set your alarm?","Did you charge your phone?"],
+["I had a + adjective + dream","I had a bad dream.","I had a funny dream."],
+["Can I + verb + with you?","Can I sleep with you?","Can I read with you?"],
+["You fell asleep + place","You fell asleep on the sofa.","You fell asleep in the car."],
+["Let me + verb + you + in","Let me tuck you in.","Let me tuck the blanket in."],
+["I'm going to + verb","I'm going to bed.","I'm going to sleep now."]
+],
+"convs":[
+["Putting the kids to bed",[["Parent","It's bedtime! Pyjamas on, teeth brushed."],["Child","Can I have one more story, please?"],["Parent","OK, one short story. Then lights out."],["Child","Can you leave the night light on?"],["Parent","Of course. Let me tuck you in."],["Child","Goodnight, Mum."],["Parent","Goodnight, sweetie. Sweet dreams!"]]],
+["Can't sleep",[["Child","Mum, I can't sleep."],["Parent","What's wrong?"],["Child","I had a bad dream."],["Parent","It's OK. It was only a dream. Do you want some water?"],["Child","Can I sleep with you?"],["Parent","Just tonight, OK?"]]],
+["Couple at night",[["A","I'm so tired. I'm going to bed."],["B","Already? It's only ten."],["A","I have an early meeting. Don't stay up too late."],["B","I won't. Just one more episode."],["A","You always say that! Goodnight."],["B","Night! Sleep well."]]]
+],
+"talks":[
+["My bedtime routine",[["It's ten thirty. Time to get ready for bed.","Mười giờ rưỡi. Chuẩn bị đi ngủ thôi."],["I'll check the doors are locked.","Kiểm tra cửa đã khóa."],["Turn off the lights in the living room.","Tắt đèn phòng khách."],["Brush my teeth and wash my face.","Đánh răng và rửa mặt."],["Put on my pyjamas.","Mặc đồ ngủ."],["Set my alarm for six and charge my phone.","Đặt báo thức sáu giờ và sạc điện thoại."],["Put the phone on the other side of the room.","Để điện thoại phía bên kia phòng."],["Turn on the fan and close the mosquito net.","Bật quạt và buông màn."],["Read a few pages of my book.","Đọc vài trang sách."],["My eyes are heavy. Lights out. Goodnight.","Mắt díp lại rồi. Tắt đèn. Chúc ngủ ngon."]]],
+["Putting the kids to bed",[["Bedtime, kids!","Đi ngủ thôi các con!"],["Teeth, pyjamas, toilet.","Đánh răng, đồ ngủ, đi vệ sinh."],["One story each.","Mỗi đứa một truyện."],["Tuck them in. Kiss goodnight.","Đắp chăn. Hôn chúc ngủ ngon."],["Night light on. Door half open.","Bật đèn ngủ. Cửa khép hờ."],["Quiet at last.","Cuối cùng cũng yên tĩnh."]]],
+["When I can't sleep",[["It's one o'clock and I'm still awake.","Một giờ rồi mà vẫn thức."],["I keep thinking about work.","Cứ nghĩ về công việc."],["Don't look at the phone.","Đừng nhìn điện thoại."],["Breathe in slowly... breathe out.","Hít vào từ từ... thở ra."],["Maybe some warm milk will help.","Có lẽ chút sữa ấm sẽ giúp."]]],
+["Thoughts before sleep",[["Today was a good day.","Hôm nay là một ngày tốt."],["Three things I'm thankful for...","Ba điều mình biết ơn..."],["My family, my health, and a good dinner.","Gia đình, sức khỏe và bữa tối ngon."],["Tomorrow I'll go to bed earlier.","Mai sẽ đi ngủ sớm hơn."],["I need at least seven hours of sleep.","Cần ngủ ít nhất bảy tiếng."]]],
+["Questions you ask yourself",[["Did I lock the door?","Mình khóa cửa chưa?"],["Did I set the alarm?","Đặt báo thức chưa?"],["Is the stove off?","Bếp tắt chưa?"],["What time is it?","Mấy giờ rồi?"],["Why can't I sleep?","Sao mình không ngủ được?"]]]
+],
+"qa":[
+["What time do you go to bed?","Around eleven."],
+["How many hours do you sleep?","About seven hours."],
+["Do you fall asleep quickly?","Usually, yes. I'm always tired!"],
+["What do you do before bed?","I read for a few minutes."],
+["Do you use your phone in bed?","I try not to."],
+["What time do your kids go to bed?","At nine."],
+["Do you read bedtime stories?","Yes, every night."],
+["What do you do when you can't sleep?","I breathe slowly or drink warm milk."],
+["Do you use a fan or air conditioning?","A fan, and air conditioning in summer."],
+["Do you snore?","My partner says I do!"]
+],
+"exercises":[
+["Shadowing","Play Conversation 1 slowly and calmly. Practise goodnight /ɡʊdˈnaɪt/: stress on NIGHT."],
+["Describe it live","Tonight, say Script 1 in your head as you get ready for bed."],
+["Story time","Tell a child (or yourself) a 1-minute bedtime story in simple English."]
+],
+"mistakes":[
+["I sleep at 11.","I go to bed at 11.","\"Go to bed\" = the time you get into bed."],
+["I can't sleep well last night.","I couldn't sleep well last night.","Past: couldn't."],
+["Close the light.","Turn off the light.","Use \"turn off\"."],
+["I slept on the sofa without knowing.","I fell asleep on the sofa.","Use \"fall asleep\"."],
+["Good night! (to say hello at night)","Good evening!","\"Goodnight\" is only for goodbye or bedtime."]
+],
+"natural":[
+["It is time for you to sleep.","It's bedtime!"],
+["I hope you have good dreams.","Sweet dreams!"],
+["I am not able to sleep.","I can't sleep."],
+["I am very tired, so I will sleep now.","I'm beat. I'm going to bed."],
+["Do not sleep too late.","Don't stay up too late."]
+],
+"tips":["goodnight: good-NITE, stress on NIGHT.","asleep: a-SLEEP, stress on SLEEP.","pyjamas: pa-JAH-maz, stress in the middle.","sleep has a long /iː/: SLEEP, not \"slip\"."]
+}

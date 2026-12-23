@@ -1,0 +1,112 @@
+{"n":7,
+"objects":[
+["bed","/bed/","BED","giường","Make your bed, please."],
+["mattress","/ˈmætrəs/","MAT-ress","nệm","Flip the mattress every few months."],
+["sheet","/ʃiːt/","SHEET","ga trải giường","Change the sheets once a week."],
+["fitted sheet","/ˈfɪtɪd ʃiːt/","FIT-id SHEET","ga bọc nệm (có chun)","The fitted sheet is hard to fold."],
+["pillow","/ˈpɪloʊ/","PIL-oh","gối","I need a softer pillow."],
+["pillowcase","/ˈpɪloʊkeɪs/","PIL-oh-kays","vỏ gối","Put on a clean pillowcase."],
+["blanket","/ˈblæŋkɪt/","BLANG-kit","chăn mỏng","Fold the blanket."],
+["duvet / comforter","/ˈduːveɪ/ · /ˈkʌmfərtər/","DOO-vay · KUM-fer-ter","chăn bông","The duvet is too warm."],
+["duvet cover","/ˈduːveɪ ˌkʌvər/","DOO-vay KUV-er","vỏ chăn","Putting on the duvet cover is hard."],
+["bedspread","/ˈbedspred/","BED-spred","khăn phủ giường","Put the bedspread on top."],
+["headboard","/ˈhedbɔːrd/","HED-bord","đầu giường","Put the pillows against the headboard."],
+["mosquito net","/məˈskiːtoʊ net/","ma-SKEE-toh NET","màn chống muỗi","Tuck in the mosquito net."],
+["bedding","/ˈbedɪŋ/","BED-ing","bộ chăn ga gối","I bought new bedding."],
+["corner","/ˈkɔːrnər/","KOR-ner","góc","Pull the corner over the mattress."],
+["wrinkle","/ˈrɪŋkl/","RING-kl","nếp nhăn","Smooth out the wrinkles."],
+["laundry basket","/ˈlɔːndri ˌbæskɪt/","LAWN-dree BAS-kit","giỏ đồ giặt","Put the dirty sheets in the basket."],
+["cupboard / linen closet","/ˈkʌbərd/","KUB-erd","tủ (đựng chăn ga)","Clean sheets are in the cupboard."],
+["teddy bear","/ˈtedi ber/","TED-ee BAIR","gấu bông","Put your teddy bear on the pillow."]
+],
+"actions":[
+["make the bed","/meɪk ðə bed/","MAYK the BED","dọn giường","I make my bed every morning."],
+["change the sheets","/ʃiːts/","CHAYNJ the SHEETS","thay ga","Let's change the sheets today."],
+["strip the bed","/strɪp/","STRIP the BED","lột hết chăn ga","Strip the bed first."],
+["pull off","/pʊl ɔːf/","PULL OFF","kéo ra","Pull off the old sheet."],
+["put on","/pʊt ɑːn/","put ON","lắp vào, bọc vào","Put on the fitted sheet."],
+["tuck in","/tʌk ɪn/","TUK IN","nhét mép vào","Tuck in the sheet at the bottom."],
+["smooth out","/smuːð aʊt/","SMOOTH OWT","vuốt phẳng","Smooth out the wrinkles."],
+["fluff (up)","/flʌf/","FLUF","vỗ cho phồng","Fluff up the pillows."],
+["fold back","/foʊld bæk/","FOHLD BAK","gấp lật lại","Fold back the top of the duvet."],
+["shake out","/ʃeɪk aʊt/","SHAYK OWT","giũ","Shake out the duvet."],
+["air out","/er aʊt/","AIR OWT","phơi cho thoáng","Air out the pillows in the sun."],
+["flip","/flɪp/","FLIP","lật","Flip the mattress."],
+["spread","/spred/","SPRED","trải","Spread the blanket over the bed."],
+["lie down","/laɪ daʊn/","LIE DOWN","nằm xuống","Don't lie down on the bed yet!"]
+],
+"expr":[
+["**Make** your **bed**, please.","Dọn giường đi con."],
+["It's **time** to **change** the **sheets**.","Đến lúc thay ga rồi."],
+["Can you **help** me with the **duvet cover**?","Giúp tôi lồng vỏ chăn nhé?"],
+["**Grab** the **other end**.","Cầm đầu bên kia đi."],
+["**Pull** it **tight**.","Kéo căng ra."],
+["This **corner** keeps **coming off**.","Góc này cứ bị tuột ra."],
+["The sheets **smell** so **fresh**.","Ga thơm quá."],
+["**Don't jump** on the **bed**!","Đừng nhảy trên giường!"],
+["My **pillow** is too **flat**.","Gối của tôi xẹp quá."],
+["It's **too hot** for a **duvet**.","Nóng quá, không đắp chăn bông được."],
+["Where are the **clean sheets**?","Ga sạch để đâu?"],
+["The bed looks **so neat**.","Giường trông gọn ghê."],
+["**Fluff up** the **pillows**.","Vỗ cho gối phồng lên."],
+["I **love** clean **sheets** day.","Tôi thích ngày thay ga mới."],
+["The **mosquito net** has a **hole**.","Màn có lỗ thủng."],
+["**Tuck** it **in** at the **bottom**.","Nhét mép ở cuối giường."]
+],
+"patterns":[
+["It's time to + verb","It's time to change the sheets.","It's time to make the bed."],
+["Can you help me + verb?","Can you help me put on the duvet cover?","Can you help me flip the mattress?"],
+["This + noun + keeps + verb-ing","This corner keeps coming off.","This pillow keeps falling down."],
+["Don't + verb + on the bed","Don't jump on the bed.","Don't eat on the bed."],
+["It's too + adjective + for + noun","It's too hot for a duvet.","It's too cold for just a sheet."],
+["Where are the + noun?","Where are the clean sheets?","Where are the pillowcases?"],
+["First + verb, then + verb","First strip the bed, then put on the fitted sheet.","First shake it out, then spread it."],
+["How often do you + verb?","How often do you change the sheets?","How often do you flip the mattress?"],
+["Grab the + noun","Grab the other end.","Grab that corner."],
+["noun + smells + adjective","The sheets smell fresh.","The pillow smells musty."]
+],
+"convs":[
+["Changing the sheets together",[["A","It's time to change the sheets. Can you help me?"],["B","Sure. I'll strip the bed."],["A","Thanks. Here's the fitted sheet. Grab that corner."],["B","Got it. This corner keeps coming off!"],["A","Pull it tight over the mattress. There."],["B","Now the duvet cover. That's the hard part."],["A","Hold the top corners and shake it. Done!"]]],
+["Morning with a child",[["Parent","Good morning! Did you make your bed?"],["Child","Not yet. It's boring."],["Parent","It takes one minute. Pull up the blanket and fluff your pillow."],["Child","Like this?"],["Parent","Perfect. Put your teddy on the pillow."],["Child","Done! It looks neat."]]],
+["Hot night",[["A","It's too hot for the duvet."],["B","Let's use just a sheet tonight."],["A","Good idea. Where's the thin blanket?"],["B","In the top of the cupboard."],["A","And let's put up the mosquito net."],["B","Yes, I got bitten last night."]]]
+],
+"talks":[
+["Changing the sheets",[["The sheets have been on for a week. Time to change them.","Ga đã dùng một tuần. Đến lúc thay."],["First, I'll strip the bed.","Trước tiên, lột hết chăn ga ra."],["Pull off the pillowcases and the duvet cover.","Tháo vỏ gối và vỏ chăn ra."],["Put everything in the laundry basket.","Cho hết vào giỏ đồ giặt."],["I'll open the window to air out the room.","Mở cửa sổ cho thoáng phòng."],["Now the clean fitted sheet. One corner, two, three, four.","Giờ ga bọc nệm sạch. Một góc, hai, ba, bốn."],["Smooth out the wrinkles.","Vuốt phẳng nếp nhăn."],["Put the clean pillowcases on.","Lồng vỏ gối sạch vào."],["Now the duvet cover. Turn it inside out first.","Giờ đến vỏ chăn. Lộn trái ra trước."],["Hold the corners and shake it down.","Cầm góc và giũ xuống."],["Fluff up the pillows. Done! It smells so fresh.","Vỗ gối cho phồng. Xong! Thơm quá."]]],
+["Making the bed in the morning",[["OK, I'm up. Let me make the bed.","Dậy rồi. Dọn giường thôi."],["Pull up the sheet and the blanket.","Kéo ga và chăn lên."],["Smooth it out.","Vuốt cho phẳng."],["Fluff the pillows and put them at the top.","Vỗ gối và đặt lên đầu giường."],["One minute, and the room looks so much better.","Một phút thôi mà phòng gọn hẳn."]]],
+["When something goes wrong",[["The fitted sheet is too small for this mattress.","Ga bọc nhỏ quá so với nệm này."],["It keeps popping off at the corner.","Cứ bị bung ở góc."],["And there's a hole in the mosquito net.","Và màn có lỗ thủng."],["I'll tape it for now.","Tạm dán băng dính lại."],["I need to buy new bedding.","Phải mua bộ chăn ga mới."]]],
+["Thoughts in the bedroom",[["I love fresh sheets.","Mình thích ga mới thay."],["This pillow is too flat. I can't sleep well.","Gối xẹp quá. Ngủ không ngon."],["Maybe I'll buy a new one this weekend.","Có lẽ cuối tuần mua cái mới."],["A made bed makes the room look tidy.","Giường gọn thì cả phòng trông ngăn nắp."],["I want to teach the kids to make their beds.","Muốn dạy bọn trẻ tự dọn giường."]]],
+["Questions you ask yourself",[["When did I last change the sheets?","Lần cuối thay ga là khi nào?"],["Where are the clean pillowcases?","Vỏ gối sạch đâu rồi?"],["Is the duvet too warm tonight?","Tối nay chăn bông có nóng quá không?"],["Which way does this cover go?","Vỏ này lồng chiều nào?"],["Should I flip the mattress?","Có nên lật nệm không?"]]]
+],
+"qa":[
+["Do you make your bed every morning?","Yes, it only takes a minute."],
+["How often do you change the sheets?","Once a week, usually on Sunday."],
+["Do you use a duvet or a blanket?","A blanket. It's too hot for a duvet."],
+["Do you use a mosquito net?","Yes, in the rainy season."],
+["What's the hardest part of changing the sheets?","Putting on the duvet cover!"],
+["Do your children make their beds?","My daughter does. My son forgets."],
+["How many pillows do you use?","Two. One soft and one firm."],
+["Do you like soft or firm mattresses?","Firm. It's better for my back."],
+["Do you air out your pillows?","Yes, in the sun once a month."],
+["What colour are your sheets?","White. They look clean and fresh."]
+],
+"exercises":[
+["Shadowing","Play Conversation 1. Repeat each line. Practise sheet /ʃiːt/ (long ee) vs sit /sɪt/."],
+["Describe it live","Tomorrow morning, make your bed while saying Script 2. On sheet-changing day, use Script 1."],
+["Teach someone","Explain to a child (or an imaginary child) how to make a bed in 5 steps, in English."]
+],
+"mistakes":[
+["Clean the bed.","Make the bed.","\"Make the bed\" = tidy it after sleeping."],
+["Change the bed sheet.","Change the sheets.","Usually plural: the sheets."],
+["Put the pillow into the pillowcase.","Put the pillowcase on (the pillow).","More natural to say \"put the pillowcase on\"."],
+["The blanket is very hot.","The blanket is too warm.","\"Warm\" for blankets; \"too\" when it's a problem."],
+["I'm lying on bed.","I'm lying in bed.","\"In bed\" when you're under the covers."]
+],
+"natural":[
+["Please arrange your bed.","Make your bed, please."],
+["Please hold the other side.","Grab the other end."],
+["The sheet is not staying on the corner.","This corner keeps coming off."],
+["The sheets have a fresh smell.","The sheets smell so fresh."],
+["It is very hot, so we do not need the thick blanket.","It's too hot for the duvet."]
+],
+"tips":["sheet has a long /iː/: SHEET. A short vowel makes a very different (rude) word!","pillow: PIL-oh, stress on the first syllable.","duvet: DOO-vay, the t is silent.","blanket: BLANG-kit, the n sounds like \"ng\"."]
+}
