@@ -540,9 +540,18 @@ async function c1Test(){
   (s.lt?`<p class="note">Last result: ${esc(s.lt.r)} on ${esc(s.lt.d)} (${s.lt.s.join(' / ')}).</p>`:'')}
 /* vocab quiz */
 let vq=null;
-function newQuiz(set,words){const qs=shuffle(words).slice(0,10).map(w=>{const wrong=shuffle(words.filter(x=>x!==w)).slice(0,3);const opts=shuffle([w,...wrong]);return{w,opts,a:opts.indexOf(w),pick:null}});vq={set,qs,i:0,ok:0}}
-function quizHTML(){const q=vq.qs[vq.i];if(!q)return `<div class="flash"><div class="word">${vq.ok} / ${vq.qs.length}</div><span>${vq.ok>=9?'Excellent! Move on to the next topic.':vq.ok>=7?'Good. Review the words you missed and try again.':'Keep practising: go back to Learn mode first.'}</span><button class="big" data-vnew>Try another quiz</button></div>`;
- return `<div class="flash"><span class="num">Question ${vq.i+1} of ${vq.qs.length} · Score ${vq.ok}</span><span class="note">Choose the English for:</span><div class="word" style="font-size:26px">${esc(q.w[3])}</div><div class="opts col" style="width:100%">${q.opts.map((o,i)=>`<button class="opt${q.pick!=null?(i===q.a?' sel okk':i===q.pick?' sel nok':''):''}" data-vq="${i}"${q.pick!=null?' disabled':''}>${esc(o[0])}</button>`).join('')}</div>${q.pick!=null?`<div class="ipa">${esc(q.w[1])} · <span class="say">${esc(q.w[2])}</span></div><div>${esc(q.w[4])}</div>${play2(q.w[0])}<button class="big" data-vnext>Next →</button>`:''}</div>`}
+const IRR={run:'ran',bring:'brought',keep:'kept',bite:'bit',take:'took|taken',fall:'fell|fallen',go:'went|gone|goes',withdraw:'withdrew|withdrawn',make:'made',draw:'drew|drawn',hold:'held',come:'came',stand:'stood',shed:'shed',buy:'bought',get:'got|gotten',think:'thought',feel:'felt',leave:'left',pay:'paid',spend:'spent',set:'set',put:'put',cut:'cut',give:'gave|given',break:'broke|broken',grow:'grew|grown',lend:'lent',send:'sent',find:'found',sell:'sold',tell:'told',say:'said',wear:'wore|worn',eat:'ate|eaten',write:'wrote|written',drive:'drove|driven',choose:'chose|chosen',lose:'lost',win:'won',catch:'caught',teach:'taught',build:'built',sleep:'slept',meet:'met',fly:'flew|flown',see:'saw|seen',do:'did|done',be:'was|were|been'};
+const SKIP=new Set(['someone','something','sb','sth','your','one\'s','oneself','a','an','the']);
+function gap(w){const head=w[0].replace(/\(.*?\)/g,'').split(' / ')[0].trim().toLowerCase(),ex=w[4];
+ const toks=head.split(/\s+/).filter(t=>t&&!SKIP.has(t));if(!toks.length)return null;
+ const tp=t=>{const b=t.replace(/[^a-z'-]/g,'');if(!b)return null;const st=b.length>=5?b.slice(0,b.length-2):b.length>=4?b.slice(0,b.length-1):b;const alt=IRR[b]?'|'+IRR[b]:'';return `(?:${st.replace(/[-']/g,'\\$&')}[a-z]*${alt})`};
+ const parts=toks.map(tp);if(parts.some(x=>!x))return null;
+ const re=new RegExp('\\b'+parts.join("(?:\\s+[a-z']+){0,3}?\\s+")+'\\b','i');const m=ex.match(re);if(!m)return null;
+ return[ex.slice(0,m.index),m[0],ex.slice(m.index+m[0].length)]}
+function newQuiz(set,words){const qs=shuffle(words).slice(0,10).map(w=>{const wrong=shuffle(words.filter(x=>x!==w)).slice(0,3);const opts=shuffle([w,...wrong]);return{w,opts,a:opts.indexOf(w),pick:null,g:gap(w)}});vq={set,qs,i:0,ok:0}}
+function quizHTML(){const q=vq.qs[vq.i];if(!q)return `<div class="flash"><div class="word">${vq.ok} / ${vq.qs.length}</div><span>${vq.ok>=9?'Excellent! Move on to the next lesson.':vq.ok>=7?'Good. Review the words you missed and try again.':'Keep practising: go back to Learn mode first.'}</span><button class="big" data-vnew>Try another quiz</button></div>`;
+ const done=q.pick!=null,ask=q.g?`<span class="note">Choose the word or phrase that completes the sentence. (Its form may change, for example -s, -ed or -ing.)</span><div class="say" style="font-size:20px;line-height:1.5">${esc(q.g[0])}<b style="white-space:nowrap">${done?`<u>${esc(q.g[1])}</u>`:'_______'}</b>${esc(q.g[2])}</div>`:`<span class="note">Listen and choose the word or phrase you hear.</span><div class="btns">${btn(q.w[0])}${btn(q.w[0],1)}</div>`;
+ return `<div class="flash"><span class="num">Question ${vq.i+1} of ${vq.qs.length} · Score ${vq.ok}</span>${ask}<div class="opts col" style="width:100%">${q.opts.map((o,i)=>`<button class="opt${done?(i===q.a?' sel okk':i===q.pick?' sel nok':''):''}" data-vq="${i}"${done?' disabled':''}>${esc(o[0])}</button>`).join('')}</div>${done?`<div class="word" style="font-size:22px">${esc(q.w[0])}</div><div class="ipa">${esc(q.w[1])} · <span class="say">${esc(q.w[2])}</span></div><div>${esc(q.w[4])}</div>${play2(q.w[4])}<button class="big" data-vnext>Next →</button>`:''}</div>`}
 /* router */
 function route(){qid++;syn?.cancel();const h=location.hash.slice(1);let m;
  if(m=h.match(/^topic-(\d+)$/))topic(+m[1]).catch(()=>{$('out').innerHTML='<p class="empty">Could not load this topic. Check your connection and try again.</p>'});
@@ -584,7 +593,7 @@ document.addEventListener('click',e=>{
  if(g('[data-drcheck]')){const v=$('drin').value;if(!v.trim())return;const ok=drillCheck(v);const ds=st.it.drill||{ok:0,n:0};if(!drill.done){ds.n++;if(ok)ds.ok++;st.it.drill=ds;save();drill.done=1}const f=$('drfb');f.className='fb '+(ok?'okk':'nok');f.textContent=(ok?'✓ Correct: ':'✗ Answer: ')+drill.ans;return}
  if(g('[data-drnext]')){drill=drillItem();rerender().then(()=>{$('drin')?.focus();say(drill.say,0.9)});return}
  if(b=g('[data-vq]')){const q=vq.qs[vq.i];if(q.pick!=null)return;q.pick=+b.dataset.vq;if(q.pick===q.a)vq.ok++;rerender();say(q.w[0],0.9);return}
- if(g('[data-vnext]')){vq.i++;rerender();return}
+ if(g('[data-vnext]')){vq.i++;rerender();const q=vq.qs[vq.i];if(q&&!q.g)say(q.w[0],0.9);return}
  if(g('[data-vnew]')){vq=null;rerender();return}
  if(b=g('[data-cue]')){const c=IE.speaking.cards[+b.dataset.cue];timer(60,'Part 2 · Make notes',()=>{if(syn){syn.cancel();syn.speak(utter('Please start speaking now.',0.9))}timer(120,'Part 2 · Speak: '+c.card)});return}
  if(b=g('[data-rec]')){recToggle(b);return}
