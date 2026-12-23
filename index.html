@@ -99,6 +99,8 @@ h3{font-size:18px;margin:22px 0 10px}
 .who{font-weight:800;color:var(--pri);margin-right:4px}
 .big{background:var(--pri-bg);color:#fff;padding:0 18px;font-weight:700}
 .ghost{background:var(--card);box-shadow:var(--sh);padding:0 16px;font-weight:600}
+a.big,a.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;text-decoration:none;text-align:center}
+.dots{display:inline-flex;gap:4px;margin-left:4px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ok)}
 .head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .head h2{margin-bottom:12px}
 .back{color:var(--pri);font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
@@ -178,6 +180,10 @@ textarea{width:100%;min-height:320px;border:1px solid var(--line);background:var
  <div class="grp">Daily English</div>
  <a class="nv" href="#library" data-nav="library"><span class="ic">📚</span>Topics</a>
  <a class="nv" href="#my-words" data-nav="my-words"><span class="ic">⭐</span>My words</a>
+ <div class="grp">Path to C1</div>
+ <a class="nv" href="#c1" data-nav="c1"><span class="ic">🎯</span>My path</a>
+ <a class="nv" href="#c1/next" data-nav="c1/next"><span class="ic">▶️</span>Today's lesson</a>
+ <a class="nv" href="#c1/test" data-nav="c1/test"><span class="ic">📊</span>Level check</a>
  <div class="grp">IELTS 7.0 · General</div>
  <a class="nv" href="#ielts/plan" data-nav="ielts/plan"><span class="ic">🗺️</span>Study plan</a>
  <a class="nv" href="#ielts/vocab" data-nav="ielts/vocab"><span class="ic">🔤</span>Vocabulary</a>
@@ -200,6 +206,7 @@ textarea{width:100%;min-height:320px;border:1px solid var(--line);background:var
 <nav class="bnav" aria-label="Main menu">
  <a href="#library" data-nav="library"><span class="ic">📚</span>Topics</a>
  <a href="#my-words" data-nav="my-words"><span class="ic">⭐</span>My words</a>
+ <a href="#c1" data-nav="c1x"><span class="ic">🎯</span>C1 path</a>
  <a href="#ielts/plan" data-nav="ielts"><span class="ic">🎓</span>IELTS</a>
  <button data-settings><span class="ic">⚙️</span>Settings</button>
 </nav>
@@ -245,7 +252,7 @@ async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u);ret
 async function pack(n){if(!pk[n])pk[n]=await getJSON(`data/topic-${n}.json`);return pk[n]}
 /* shell */
 function setHero(t,p){$('ht').textContent=t;$('hp').textContent=p||''}
-function nav(k){document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===k||(a.dataset.nav==='ielts'&&k.startsWith('ielts'))))}
+function nav(k){document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===k||(a.dataset.nav==='ielts'&&k.startsWith('ielts'))||(a.dataset.nav==='c1x'&&k.startsWith('c1'))))}
 function chips(list,attr,cur){$('sub').hidden=false;const si=$('subin');si.innerHTML=list.map(([k,l])=>`<button class="chip" ${attr}="${esc(k)}" aria-pressed="${cur===k}">${esc(l)}</button>`).join('');const c=si.querySelector('[aria-pressed=true]');si.scrollLeft=c?c.offsetLeft-si.clientWidth/2+c.offsetWidth/2:0}
 const cards=(l,kp)=>`<div class="grid">${l.map((r,i)=>{const k=kp+'|'+r[0];return `<div class="card"><div class="row"><div><div class="num">${i+1}</div><div class="word">${esc(r[0])}</div></div><div class="btns"><button class="star" data-star="${esc(k)}" aria-pressed="${!!st.saved[k]}" aria-label="Save word ${esc(r[0])}">${st.saved[k]?'★':'☆'}</button>${btn(r[0])}${btn(r[0],1)}</div></div><div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div class="vi" tabindex="0">${esc(r[3])}</div><div class="ex"><span style="flex:1">${esc(r[4])}</span><div class="btns">${btn(r[4],0,1)}</div></div></div>`}).join('')}</div>`;
 const line=(txt,vi,extra='',lead='')=>`<div class="line" data-text="${esc(spoken(txt))}" ${extra}><div class="t">${lead}${bold(txt)}${vi?`<div class="vi" tabindex="0">${esc(vi)}</div>`:''}</div>${play2(txt)}</div>`;
@@ -291,7 +298,7 @@ function myWords(){
  if(!ws.length){$('out').innerHTML='<div class="empty">No saved words yet. Open a topic or the IELTS vocabulary and tap ☆ next to a word.</div>';return}
  const due=dueKeys(),strong=ws.filter(([k])=>(st.srs[k]?.b||0)>=3).length;
  let card;
- if(due.length){const k=due[0],r=st.saved[k],tn=k.split('|')[0],t=tn==='ielts'?{title:'IELTS vocabulary'}:topics.find(x=>x.n==tn);
+ if(due.length){const k=due[0],r=st.saved[k],tn=k.split('|')[0],t=tn==='ielts'?{title:'IELTS vocabulary'}:tn==='c1'?{title:'Path to C1'}:topics.find(x=>x.n==tn);
   card=`<div class="flash"><span class="num">${esc(t?t.title:'')} · ${due.length} left today</span><div class="word">${esc(r[0])}</div>${play2(r[0])}${flip?`<div class="ipa">${esc(r[1])}</div><div class="say">${esc(r[2])}</div><div>${esc(r[3])}</div><div>${esc(r[4])}</div><div class="btns" style="margin-top:8px"><button class="ghost" data-srs="again" data-k="${esc(k)}">Again</button><button class="big" data-srs="good" data-k="${esc(k)}">Good · ${INT[Math.min(st.srs[k]?.b||0,6)]}d</button><button class="ghost" data-srs="easy" data-k="${esc(k)}">Easy · ${INT[Math.min((st.srs[k]?.b||0)+1,6)]}d</button></div>`:'<span class="note">Say the meaning in your head, then check.</span><button class="big" data-flip>Show meaning</button>'}</div>`}
  else card=`<div class="flash"><div class="word">All done for today ✓</div><span class="note">Come back tomorrow. Words you know well come back less often.</span></div>`;
  $('out').innerHTML=`<div class="stats"><div class="stat"><b>${due.length}</b>due today</div><div class="stat"><b>${strong}</b>well learned</div><div class="stat"><b>${ws.length}</b>saved words</div></div><h2>Review</h2>${card}
@@ -454,6 +461,83 @@ async function ieltsView(sec){
  }
  $('out').innerHTML=h;
 }
+/* PATH TO C1 */
+const C1={};
+async function c1d(p){if(!C1[p])C1[p]=await getJSON(`data/c1/${p}.json`);return C1[p]}
+const LES=[['Words','🔤'],['Grammar','🧩'],['Read & listen','📖'],['Speak','🎤'],['Write & check','✍️']];
+const c1s=()=>{st.c1=st.c1||{d:{},w:{},vm:'learn',lt:null};return st.c1};
+const c1n=u=>LES.filter((_,i)=>c1s().d[u.id+'.'+(i+1)]).length;
+function c1next(U){const f=c1s().lt?.u||1;for(const u of [...U.filter(x=>x.id>=f),...U.filter(x=>x.id<f)]){const k=LES.findIndex((_,i)=>!c1s().d[u.id+'.'+(i+1)]);if(k>=0)return[u,k+1]}return null}
+const dots=u=>`<span class="dots">${LES.map((_,i)=>`<i class="${c1s().d[u.id+'.'+(i+1)]?'on':''}"></i>`).join('')}</span>`;
+async function c1Home(){
+ nav('c1');$('sub').hidden=true;const D=await c1d('units'),s=c1s(),U=D.units;
+ setHero('Path to C1','Step-by-step lessons from B1 to C1 (Advanced). One lesson a day, about an hour.');
+ const all=U.length*5,done=U.reduce((a,u)=>a+c1n(u),0),pct=Math.round(done/all*100),nx=c1next(U);
+ const cur=nx?D.levels.find(l=>l.id===nx[0].lv):null;
+ let h=`<div class="hero"><div><p>Target · CEFR</p><b class="n">C1 Advanced</b><p style="margin-top:8px">${cur?`You are working on <b>${esc(cur.name)}</b>`:'You have finished every unit. Time to aim for C2!'}${s.lt?` · Level check: <b>${esc(s.lt.r)}</b> (${esc(s.lt.d)})`:''}</p>
+ <div style="margin-top:12px"><div class="bar"><i style="width:${pct}%"></i></div><p style="margin-top:6px;font-size:14px">${done} of ${all} lessons done (${pct}%)</p></div></div>
+ <div style="display:grid;gap:10px;min-width:220px">${nx?`<a class="big" href="#c1/u${nx[0].id}/${nx[1]}">▶ Continue: Unit ${nx[0].id}, lesson ${nx[1]}</a><span style="font-size:14px">${esc(nx[0].t)} · ${LES[nx[1]-1][0]}</span>`:''}<a class="ghost" href="#c1/test" style="background:#fff;color:#0e5a74">${s.lt?'Retake the level check':'Take the level check (15 min)'}</a></div></div>`;
+ if(!s.lt)h+=`<div class="card" style="margin-top:14px"><b>Not sure where to start?</b><span>Take the 15-minute level check. It tells you whether to start at B1, B2 or C1, so you don't waste time on things you already know.</span><a class="back" href="#c1/test">Start the level check →</a></div>`;
+ h+=`<h2>How the path works</h2><div class="grid">
+ <div class="card"><span class="num">1</span><b>28 units, 3 levels</b><span class="note">B1 (6 units) → B2 (10 units) → C1 (12 units). Each unit has a topic, 15 words, a grammar point, a text with audio, a speaking task and a writing task.</span></div>
+ <div class="card"><span class="num">2</span><b>5 lessons, then a practice week</b><span class="note">Do one lesson a day (about an hour, including 15 minutes of word review). Then spend about a week on the practice tasks before moving on.</span></div>
+ <div class="card"><span class="num">3</span><b>About 2 weeks per unit</b><span class="note">That is about 13 months from B1 to C1 at 1 hour a day. Each unit ends with a "done when" check, so you know when you're ready.</span></div></div>
+ <h2>Your daily hour</h2>`+tbl(['Time','What','How'],D.daily)+`<h2>Every week</h2>`+tbl(['Task','How'],D.weekly);
+ for(const L of D.levels){const lu=U.filter(u=>u.lv===L.id),ld=lu.reduce((a,u)=>a+c1n(u),0);
+  h+=`<h2 style="margin-top:34px">${esc(L.name)} <span class="num">${ld} / ${lu.length*5} lessons · ${esc(L.time)}</span></h2><p class="note">${esc(L.summary)} <b>Level done when:</b> ${esc(L.done)}</p>
+  <details class="card" style="margin-bottom:12px"><summary><b>What you can do at ${L.id} (can-do goals)</b></summary>${tbl(['Skill','I can…'],L.cando)}<p class="note" style="margin-top:8px">Matching exam: <b>${esc(L.exam[0])}</b> · ${esc(L.exam[1])} · ${esc(L.exam[2])}</p></details>
+  <div class="grid">${lu.map(u=>{const n=c1n(u);return `<a class="card tc" href="#c1/u${u.id}"><span class="meta"><span class="pill${n===5?' g':''}">Unit ${u.id}${n===5?' ✓':''}</span>${dots(u)}</span><b style="font-size:17px">${esc(u.t)}</b><span class="note">${esc(u.goal)}</span></a>`}).join('')}</div>`}
+ const c2=D.c2;h+=`<h2 style="margin-top:34px">After C1: ${esc(c2.name)}</h2><div class="card"><span>${esc(c2.summary)}</span><span class="note">${esc(c2.time)}. ${esc(c2.done)}</span><ul style="margin:0;padding-left:20px">${c2.focus.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`;
+ $('out').innerHTML=h}
+function gramHTML(L,gi){return `<h2>${esc(L.t)} <span class="num">${esc(L.lv||'')}</span></h2><div class="card"><b>Why it matters</b><span>${esc(L.why)}</span></div>
+ <h3>Rules</h3>${L.rules.map(r=>`<div class="line"><div class="t">${esc(r)}</div></div>`).join('')}
+ <h3>Examples</h3>${L.ex.map(x=>line(x,'')).join('')}
+ <h3>Common mistakes</h3>`+tbl(['Wrong','Right'],L.mis.map(m=>[`<span class="wrong">${esc(m[0])}</span>`,`<b>${esc(m[1])}</b>`]),1)+
+ `<h3>Quiz</h3>`+L.quiz.map((q,qi)=>qHTML(`cg${gi}-0-${qi}`,{t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]},qi+1)).join('')+`<div class="tools"><button class="big" data-c1g="${gi}">Check answers</button><span id="cgs${gi}" class="say"></span></div>`}
+const tq=u=>u.text.qs.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}));
+async function c1Unit(n,l){
+ const[D,V,G]=await Promise.all([c1d('units'),c1d('vocab'),c1d('grammar')]);const u=D.units.find(x=>x.id===n);if(!u){location.hash='c1';return}
+ const s=c1s();if(!l){const k=LES.findIndex((_,i)=>!s.d[n+'.'+(i+1)]);l=k<0?6:k+1}
+ nav('c1');const Lv=D.levels.find(x=>x.id===u.lv);
+ setHero(`Unit ${u.id} · ${u.t}`,`${Lv.name} · ${u.goal}`);
+ chips([...LES.map(([t,ic],i)=>[String(i+1),`${s.d[n+'.'+(i+1)]?'✓':i+1+'.'} ${t}`]),['6','Practice week']],'data-c1l',String(l));
+ const words=V[u.vset],top=u.topics.map(t=>topics.find(x=>x.n===t)).filter(Boolean);
+ let h=l<6?`<p class="note" style="margin-top:0">Lesson ${l} of 5 · about 45–60 minutes. Start with 15 minutes of review in <a href="#my-words">My words</a>.</p>`:'';
+ if(l===1){const m=s.vm||'learn',key='c1-'+n;
+  h+=`<div class="head"><h2>${esc(u.vset)} <span class="num">15 words</span></h2><div class="btns"><button class="chip" data-c1vm="learn" aria-pressed="${m==='learn'}">Learn</button><button class="chip" data-c1vm="quiz" aria-pressed="${m==='quiz'}">Quiz</button>${m==='learn'?'<button class="big" data-all>▶ Play all</button>':''}</div></div>`;
+  if(m==='learn')h+=`<p class="note">For each word: play it, say it twice, read the example aloud, then say your own sentence about your life. Tap ☆ to add the word to My words for spaced review. Then take the quiz: aim for 8 out of 10.</p>`+cards(words,'c1');
+  else{if(!vq||vq.set!==key)newQuiz(key,words);h+=quizHTML()}}
+ if(l===2)h+=`<p class="note">Read the rules, play the examples and repeat them, then do the quiz. Aim for 4 out of 5. Afterwards, write 3 sentences about your own life using this grammar.</p>`+u.g.map(gi=>gramHTML(G[gi],gi)).join('<hr style="margin:30px 0;border:0;border-top:1px solid var(--line)">');
+ if(l===3)h+=`<ol class="note" style="padding-left:20px;margin-top:0"><li>Listen once without reading. What is the main idea?</li><li>Read the questions, then listen again and answer.</li><li>Open the text, check your answers and look up new words.</li><li>Shadow the text: repeat each paragraph after the speaker.</li></ol>
+  <div class="head"><h2>${esc(u.text.h)} <span class="num">${u.words} words</span></h2><div class="btns"><button class="big" data-grp="tx">▶ Listen</button><button class="ghost" data-c1slow>0.75×</button><button class="ghost" data-lstop>■ Stop</button></div></div>
+  <details class="card passage" id="c1txt"><summary><b>Show the text</b></summary>${u.text.paras.map(p=>line(p,'','data-g="tx"')).join('')}<div class="tools"><button class="ghost" data-shadow="#out .line[data-g='tx']">🗣 Shadow the text</button></div></details>
+  <h3>Questions</h3>`+tq(u).map((q,i)=>qHTML(`ct${n}-0-${i}`,q,i+1)).join('')+`<div class="tools"><button class="big" data-c1t="${n}">Check answers</button><span class="say" id="cts"></span></div>`+
+  (top.length?`<h3>More practice: Daily English topics</h3><p class="note">Use these topics for extra listening and speaking at this level.</p><div class="grid">${top.map(t=>`<a class="card tc" href="#topic-${t.n}"><span class="meta"><span class="pill">${esc(t.domain)}</span></span><b>${t.n}. ${esc(t.title)}</b><span class="note">${esc(t.vi)}</span></a>`).join('')}</div>`:'');
+ if(l===4){const sp=u.speak,ms=sp.model.match(/[^.!?]+[.!?]+["”]?/g)||[sp.model];
+  h+=`<h2>Speaking task</h2><div class="card"><b>${esc(sp.task)}</b><div class="tools" style="margin-top:8px"><button class="ghost" data-timer="60" data-tl="Plan your answer">⏱ 1 min to plan</button><button class="ghost" data-timer="${u.lv==='B1'?60:u.lv==='B2'?120:180}" data-tl="Speak">⏱ ${u.lv==='B1'?1:u.lv==='B2'?2:3} min to speak</button><button class="big" data-rec>🎙 Record my answer</button></div><div id="recout"></div></div>
+  <h3>Useful phrases</h3>${sp.phrases.map(p=>line(p,'')).join('')}
+  <details class="card model" style="margin-top:14px"><summary><b>Model answer</b> <span class="note">(try first, then listen)</span></summary><div class="tools" style="margin-bottom:10px"><button class="big" data-grp="md">▶ Play</button><button class="ghost" data-shadow="#out .line[data-g='md']">🗣 Shadow</button></div>${ms.map(x=>line(x.trim(),'','data-g="md"')).join('')}</details>
+  <p class="note" style="margin-top:12px">Steps: plan for 1 minute (notes only, no full sentences) → speak and record → listen to the model and shadow it → record again. Listen to both recordings: what improved? Add any mistakes to the <a href="#ielts/notebook">Mistakes notebook</a>.</p>`}
+ if(l===5){const w=u.write,txt=s.w[n]||'',c=wc(txt);
+  h+=`<h2>Writing task <span class="num">${w.words}+ words</span></h2><div class="card"><b>${esc(w.task)}</b></div>
+  <div class="two" style="margin-top:12px"><div class="card"><b>Plan</b><ol style="margin:0;padding-left:20px">${w.plan.map(p=>`<li>${esc(p)}</li>`).join('')}</ol></div><div class="card"><b>Useful phrases</b><ul style="margin:0;padding-left:20px">${w.phrases.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>
+  <h3>Write here</h3><textarea id="c1essay" data-min="${w.words}" aria-label="Your writing" placeholder="Start writing…">${esc(txt)}</textarea>
+  <div class="head"><span class="note" id="c1wc">${c} words${c>=w.words?' ✓':' · aim for '+w.words+'+'}</span><button class="ghost" data-c1copy="${n}">Copy for feedback</button></div>
+  <p class="note">Get feedback: paste it into <a href="https://writeandimprove.com/" target="_blank" rel="noopener">Write & Improve</a> (free, gives a CEFR level), or into your English project and ask Claude: "Correct this ${esc(u.lv)}-level text and explain my mistakes." Add the corrections to the Mistakes notebook.</p>
+  <h2>Unit check</h2><div class="card"><b>Done when</b><span>${esc(u.done)}</span><label class="task"><input type="checkbox" data-c1task="${n}.ok"${s.d[n+'.ok']?' checked':''}><span>I can do this</span></label><label class="task"><input type="checkbox" data-c1task="${n}.cd"${s.d[n+'.cd']?' checked':''}><span>${esc(u.goal)}</span></label></div>`}
+ if(l===6)h+=`<h2>Practice week</h2><p class="note">After the 5 lessons, spend about a week practising before the next unit. Tick each task when you've done it at least once; repeat the ones you find hardest.</p><div class="card">${Lv.week2.map((t,i)=>`<label class="task${s.d[n+'.w'+i]?' dn':''}"><input type="checkbox" data-c1task="${n}.w${i}"${s.d[n+'.w'+i]?' checked':''}><span>${esc(t)}</span></label>`).join('')}</div>
+  ${top.length?`<h3>Topics for this week</h3><div class="grid">${top.map(t=>`<a class="card tc" href="#topic-${t.n}"><b>${t.n}. ${esc(t.title)}</b><span class="note">${esc(t.scen||'')}</span></a>`).join('')}</div>`:''}`;
+ const nu=D.units.find(x=>x.id===n+1);
+ h+=`<div class="card" style="margin-top:24px"><div class="tools">${l<6?`<button class="big" data-c1done="${n}.${l}">${s.d[n+'.'+l]?'✓ Done · next →':'✓ Mark lesson done → next'}</button>`:nu?`<a class="big" href="#c1/u${nu.id}/1">Start Unit ${nu.id}: ${esc(nu.t)} →</a>`:'<a class="big" href="#c1/test">Take the level check again →</a>'}<a class="ghost" href="#c1">All units</a></div></div>`;
+ $('out').innerHTML=h}
+async function c1Test(){
+ nav('c1/test');$('sub').hidden=true;const T=await c1d('test'),s=c1s();
+ setHero('Level check','24 questions, about 15 minutes. It shows where to start on the path to C1.');
+ let n=1;const P=Object.entries(T);
+ $('out').innerHTML=`<p class="note">Answer without a dictionary. If you don't know, leave it blank rather than guess: that makes the result more accurate. For a second opinion, also try the free <a href="https://www.cambridgeenglish.org/test-your-english/" target="_blank" rel="noopener">Cambridge English test</a>.</p>`+
+  P.map(([k,qs],pi)=>`<h2>Part ${pi+1}</h2>`+qs.map((q,i)=>qHTML(`lt${k}-0-${i}`,{t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]},n++)).join('')).join('')+
+  `<div class="card" style="margin-top:20px"><div class="tools"><button class="big" data-c1test>Check my level</button></div><div id="ltres"></div></div>`+
+  (s.lt?`<p class="note">Last result: ${esc(s.lt.r)} on ${esc(s.lt.d)} (${s.lt.s.join(' / ')}).</p>`:'')}
 /* vocab quiz */
 let vq=null;
 function newQuiz(set,words){const qs=shuffle(words).slice(0,10).map(w=>{const wrong=shuffle(words.filter(x=>x!==w)).slice(0,3);const opts=shuffle([w,...wrong]);return{w,opts,a:opts.indexOf(w),pick:null}});vq={set,qs,i:0,ok:0}}
@@ -463,9 +547,11 @@ function quizHTML(){const q=vq.qs[vq.i];if(!q)return `<div class="flash"><div cl
 function route(){qid++;syn?.cancel();const h=location.hash.slice(1);let m;
  if(m=h.match(/^topic-(\d+)$/))topic(+m[1]).catch(()=>{$('out').innerHTML='<p class="empty">Could not load this topic. Check your connection and try again.</p>'});
  else if(m=h.match(/^ielts(?:\/(\w+))?$/))ieltsView(ISECS.some(x=>x[0]===m[1])?m[1]:'plan').catch(()=>{$('out').innerHTML='<p class="empty">Could not load IELTS lessons. Check your connection and try again.</p>'});
+ else if(m=h.match(/^c1(?:\/(.*))?$/))c1Route(m[1]||'').catch(()=>{$('out').innerHTML='<p class="empty">Could not load the lessons. Check your connection and try again.</p>'});
  else if(h==='my-words')myWords();else library();
  document.body.classList.toggle('hidevi',st.hide);scrollTo(0,0)}
-function rerender(){const y=scrollY;const h=location.hash.slice(1);let m;const p=(m=h.match(/^topic-(\d+)$/))?topic(+m[1]):(m=h.match(/^ielts\/(\w+)$/))?ieltsView(m[1]):Promise.resolve(h==='my-words'?myWords():library());return p.then(()=>scrollTo(0,y))}
+async function c1Route(r){let m;if(r==='test')return c1Test();if(r==='next'){const D=await c1d('units'),nx=c1next(D.units);location.replace('#'+(nx?`c1/u${nx[0].id}/${nx[1]}`:'c1'));return}if(m=r.match(/^u(\d+)(?:\/(\d))?$/))return c1Unit(+m[1],m[2]?+m[2]:0);return c1Home()}
+function rerender(){const y=scrollY;const h=location.hash.slice(1);let m;const p=(m=h.match(/^topic-(\d+)$/))?topic(+m[1]):(m=h.match(/^ielts\/(\w+)$/))?ieltsView(m[1]):(m=h.match(/^c1(?:\/(.*))?$/))?c1Route(m[1]||''):Promise.resolve(h==='my-words'?myWords():library());return p.then(()=>scrollTo(0,y))}
 const isub=(k,v)=>{st.it[k]=v;save();qid++;syn?.cancel();ieltsView(location.hash.split('/')[1]||'plan').then(()=>{const o=$('out').getBoundingClientRect().top+scrollY-70;if(scrollY>o)scrollTo(0,o)})};
 document.addEventListener('click',e=>{
  const g=s=>e.target.closest(s);let b;
@@ -475,7 +561,7 @@ document.addEventListener('click',e=>{
  if(b=g('[data-dom]')){view.dom=b.dataset.dom;library();return}
  if(b=g('[data-sec]')){const n=+location.hash.match(/\d+/)[0];st.sec[n]=b.dataset.sec;save();qid++;syn?.cancel();topic(n).then(()=>scrollTo(0,0));return}
  if(b=g('[data-isec]')){location.hash='ielts/'+b.dataset.isec;return}
- if(b=g('[data-star]')){const k=b.dataset.star;if(st.saved[k])delete st.saved[k];else{const[n,w]=k.split('|');const pool=n==='ielts'?IE.vocab.flatMap(v=>v[1]):[...pk[n].objects,...pk[n].actions];const r=pool.find(x=>x[0]===w);if(r)st.saved[k]=r}save();rerender();return}
+ if(b=g('[data-star]')){const k=b.dataset.star;if(st.saved[k])delete st.saved[k];else{const[n,w]=k.split('|');const pool=n==='ielts'?IE.vocab.flatMap(v=>v[1]):n==='c1'?Object.values(C1.vocab).flat():[...pk[n].objects,...pk[n].actions];const r=pool.find(x=>x[0]===w);if(r)st.saved[k]=r}save();rerender();return}
  if(b=g('[data-all]')){playAll([...document.querySelectorAll('#out .card,#out .line')].map(el=>[el.dataset.text||el.querySelector('.word')?.textContent||'',el]).filter(x=>x[0]));return}
  if(b=g('[data-grp]')){playAll([...document.querySelectorAll(`#out .line[data-g="${b.dataset.grp}"]`)].map(el=>[el.dataset.text,el,el.dataset.alt==='1']));return}
  if(b=g('[data-learn]')){const n=b.dataset.learn;if(st.learned[n])delete st.learned[n];else st.learned[n]=new Date().toLocaleDateString();save();rerender();return}
@@ -507,6 +593,18 @@ document.addEventListener('click',e=>{
  if(g('[data-nbadd]')){const w=$('nbw').value.trim(),r=$('nbr').value.trim();if(!w||!r){$((w?'nbr':'nbw')).focus();return}st.it.nb=st.it.nb||[];st.it.nb.push({w,r,n:$('nbn').value.trim(),s:$('nbs').value,d:new Date().toLocaleDateString()});save();rerender();return}
  if(b=g('[data-nbdel]')){st.it.nb.splice(+b.dataset.nbdel,1);save();rerender();return}
  if(g('[data-nbplay]')){playAll([...document.querySelectorAll('#out .line[data-text]')].map(el=>[el.dataset.text,el]));return}
+ if(b=g('[data-c1l]')){location.hash=`c1/u${location.hash.match(/u(\d+)/)[1]}/${b.dataset.c1l}`;return}
+ if(b=g('[data-c1vm]')){c1s().vm=b.dataset.c1vm;save();rerender();return}
+ if(b=g('[data-c1g]')){const gi=+b.dataset.c1g,L=C1.grammar[gi];const[ok,t]=grade('cg'+gi,[{qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}]);$('cgs'+gi).textContent=`${ok} / ${t}`+(ok>=4?' · Well done ✓':' · Read the rules again and retry');return}
+ if(b=g('[data-c1t]')){const n=+b.dataset.c1t,u=C1.units.units.find(x=>x.id===n);const[ok,t]=grade('ct'+n,[{qs:tq(u)}]);$('cts').textContent=`${ok} / ${t}`+(ok>=4?' ✓':'');$('c1txt').open=true;return}
+ if(g('[data-c1slow]')){playAll([...document.querySelectorAll('#out .line[data-g="tx"]')].map(el=>[el.dataset.text,el]),{rate:0.75});return}
+ if(b=g('[data-c1done]')){const[n,l]=b.dataset.c1done.split('.').map(Number);c1s().d[n+'.'+l]=1;save();location.hash=`c1/u${n}/${l+1}`;return}
+ if(b=g('[data-c1copy]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1copy);navigator.clipboard?.writeText(u.write.task+'\n\n'+$('c1essay').value).then(()=>{b.textContent='Copied ✓'}).catch(()=>{});return}
+ if(g('[data-c1test]')){const T=C1.test,sc=Object.entries(T).map(([k,qs])=>grade('lt'+k,[{qs:qs.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}])[0]);const[b1,b2,c]=sc;
+  const r=b1<6?['B1','Unit 1',1]:b2<6?['B2','Unit 7',7]:c<6?['C1','Unit 17',17]:['C1 or above','Unit 17 (to fill gaps) or aim for C2',17];
+  const lvl=b1<4?'below B1':b1<6?'about B1 (building)':b2<6?'about B1+':c<6?'about B2':'about C1';
+  c1s().lt={d:new Date().toLocaleDateString(),s:sc,r:lvl,u:r[2]};save();
+  $('ltres').innerHTML=`<div class="fb okk" style="margin-top:10px">Scores: Part 1 ${b1}/8 · Part 2 ${b2}/8 · Part 3 ${c}/8. Your level is ${esc(lvl)}.</div><p>Start at <b>${esc(r[0])}</b>: ${esc(r[1])}. You can still open any unit; earlier units are a quick review.</p><a class="big" href="#c1/u${r[2]}/1">Start ${esc(r[1].split(' (')[0])} →</a>`;return}
  if(b=g('[data-shadow]')){const els=[...document.querySelectorAll(b.dataset.shadow)];playAll(els.map(el=>[el.dataset.text,el,el.dataset.alt==='1']),{rate:0.9,shadow:1});return}
  if(b=g('[data-copy]')){const t=$('essay').value,q=document.querySelector('#out .card b')?.textContent||'';navigator.clipboard?.writeText(q+'\n\n'+t).then(()=>{b.textContent='Copied ✓'}).catch(()=>{});return}
 });
@@ -514,6 +612,7 @@ const LCONV=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16
 document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='q'){view.q=t.value;library();const q=$('q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}
  if(t.dataset.gapk)sel[t.dataset.gapk]=t.value;
+ if(t.id==='c1essay'){const n=+location.hash.match(/u(\d+)/)[1];c1s().w[n]=t.value;save();const c=wc(t.value),m=+t.dataset.min;$('c1wc').textContent=c+' words'+(c>=m?' ✓':' · aim for '+m+'+')}
  if(t.id==='essay'){st.it.essay[st.it.pk||'L0']=t.value;save();const n=wc(t.value),m=+t.dataset.min;$('wc').textContent=n+' words'+(n>=m?' ✓':' · aim for '+m+'+')}
  if(t.id==='cvL'||t.id==='cvR'){const n=+t.value;$(t.id+'o').textContent=t.value===''?'Band —':'Band '+conv(t.id==='cvL'?IE.plan.lconv:IE.plan.rconv,Math.min(40,n))}
 });
@@ -522,6 +621,7 @@ document.addEventListener('keydown',e=>{const t=e.target;if(e.key==='Escape'&&!$
  if(t.id==='drin')document.querySelector('[data-drcheck]').click()});
 document.addEventListener('change',e=>{const t=e.target;
  if(t.id==='lv'){view.lv=t.value;library()}
+ if(t.dataset.c1task){const k=t.dataset.c1task;if(t.checked)c1s().d[k]=1;else delete c1s().d[k];save();rerender()}
  if(t.dataset.task){if(t.checked)st.it.done[t.dataset.task]=1;else delete st.it.done[t.dataset.task];save();rerender()}
  if(t.id==='idate'){st.it.date=t.value;save();rerender()}
  if(t.id==='istart'&&t.value){st.it.start=t.value;save();rerender()}
