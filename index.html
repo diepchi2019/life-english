@@ -493,12 +493,27 @@ async function c1Home(){
   <div class="grid">${lu.map(u=>{const n=c1n(u);return `<a class="card tc" href="#c1/u${u.id}"><span class="meta"><span class="pill${n===5?' g':''}">Unit ${u.id}${n===5?' ✓':''}</span>${dots(u)}</span><b style="font-size:17px">${esc(u.t)}</b><span class="note">${esc(u.goal)}</span></a>`}).join('')}</div>`}
  const c2=D.c2;h+=`<h2 style="margin-top:34px">After C1: ${esc(c2.name)}</h2><div class="card"><span>${esc(c2.summary)}</span><span class="note">${esc(c2.time)}. ${esc(c2.done)}</span><ul style="margin:0;padding-left:20px">${c2.focus.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`;
  $('out').innerHTML=h}
-function gramHTML(L,gi){return `<h2>${esc(L.t)} <span class="num">${esc(L.lv||'')}</span></h2><div class="card"><b>Why it matters</b><span>${esc(L.why)}</span></div>
- <h3>Rules</h3>${L.rules.map(r=>`<div class="line"><div class="t">${esc(r)}</div></div>`).join('')}
- <h3>Examples</h3>${L.ex.map(x=>line(x,'')).join('')}
+function gramHTML(L,gi){const P=L.practice||[{ins:'Quiz',qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}],nq=P.reduce((a,g)=>a+g.qs.length,0);
+ return `<h2>${esc(L.t)} <span class="num">${esc(L.lv||'')}</span></h2>${L.intro?`<div class="card"><b>The big idea</b><span>${esc(L.intro)}</span></div>`:''}<div class="card" style="margin-top:12px"><b>Why it matters for you</b><span>${esc(L.why)}</span></div>
+ ${L.form?`<h3>1. The form</h3>`+tbl(['Pattern','Examples'],L.form):''}
+ ${L.uses?`<h3>2. How to use it, step by step</h3>`+L.uses.map((u,i)=>`<div class="card" style="margin-bottom:10px"><b>${String.fromCharCode(97+i)}) ${esc(u[0])}</b>${u[1]?`<span class="note">${esc(u[1])}</span>`:''}</div>`+u[2].map(x=>line(x,'','style="margin-left:18px"')).join('')).join(''):''}
+ <h3>${L.uses?'3. ':''}Quick summary</h3>${L.rules.map(r=>`<div class="line"><div class="t">${esc(r)}</div></div>`).join('')}
+ <h3>More examples</h3>${L.ex.map(x=>line(x,'')).join('')}
+ ${L.tips?`<h3>Tips and traps</h3><div class="card"><ul style="margin:0;padding-left:20px">${L.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
  <h3>Common mistakes</h3>`+tbl(['Wrong','Right'],L.mis.map(m=>[`<span class="wrong">${esc(m[0])}</span>`,`<b>${esc(m[1])}</b>`]),1)+
- `<h3>Quiz</h3>`+L.quiz.map((q,qi)=>qHTML(`cg${gi}-0-${qi}`,{t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]},qi+1)).join('')+`<div class="tools"><button class="big" data-c1g="${gi}">Check answers</button><span id="cgs${gi}" class="say"></span></div>`}
+ `<h2>Practice <span class="num">${nq} questions</span></h2><p class="note">Do all parts, then press Check. Typed answers ignore capital letters and punctuation. Aim for ${Math.ceil(nq*0.8)} or more.</p>`+groupsHTML('cg'+gi,P,1)+`<div class="tools"><button class="big" data-c1g="${gi}">Check answers</button><button class="ghost" data-reset="cg${gi}-">Try again</button><span id="cgs${gi}" class="say"></span></div>`}
 const tq=u=>u.text.qs.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}));
+const lq=u=>u.listen.qs.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}));
+function dictS(u){const ss=u.text.paras.join(' ').match(/[^.!?]+[.!?]+["”]?/g).map(x=>x.trim()).filter(x=>{const n=x.split(/\s+/).length;return n>=7&&n<=20&&!/^["“]/.test(x)});const k=Math.max(1,Math.floor(ss.length/5));return ss.filter((_,i)=>i%k===0).slice(0,5)}
+function clozeP(u){const p=u.text.paras[1]||u.text.paras[0];let c=0,blanks=[];const parts=p.split(/(\s+)/).map(w=>{const m=w.match(/^([“"(]*)([A-Za-z][a-z'-]{5,})([.,;:!?”")]*)$/);if(m&&blanks.length<8&&(c++%2===1)){blanks.push(m[2]);return[m[1],blanks.length-1,m[3]]}return w});return{p,parts,blanks}}
+function c1More(u){const n=u.id,L=u.listen,ds=dictS(u),cz=clozeP(u);
+ return `<h2 style="margin-top:34px">Part 2 · Listening: ${esc(L.t)}</h2><p class="note">${esc(L.sc)} Listen without reading, answer the questions, then check the transcript and shadow one speaker.</p>
+ <div class="tools"><button class="big" data-grp="dl">▶ Play conversation</button><button class="ghost" data-c1dslow>0.8×</button><button class="ghost" data-lstop>■ Stop</button></div>`+
+ lq(u).map((q,i)=>qHTML(`cd${n}-0-${i}`,q,i+1)).join('')+`<div class="tools"><button class="big" data-c1d="${n}">Check answers</button><span class="say" id="cds"></span></div>
+ <details class="card passage" id="c1dl"><summary><b>Show the transcript</b></summary>${L.lines.map(([w,x])=>line(x,'',`data-g="dl" data-alt="${w}"`,`<span class="who">${esc(L.who[w])}:</span> `)).join('')}<div class="tools"><button class="ghost" data-shadow="#out .line[data-g='dl']">🗣 Shadow the conversation</button></div></details>
+ <h2 style="margin-top:34px">Part 3 · Dictation</h2><p class="note">Play each sentence from the article, type exactly what you hear, then check. Missed words show in red.</p>`+
+ ds.map((x,i)=>`<div class="q"><div class="tools"><b>${i+1}.</b>${btn(x)}${btn(x,1)}<input class="in" id="cdi${i}" style="flex:1 1 240px" placeholder="Type what you hear…" aria-label="Dictation ${i+1}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="ghost" data-cdic="${i}">Check</button></div><div class="fb diff" id="cdf${i}"></div></div>`).join('')+
+ `<h2 style="margin-top:34px">Part 4 · Listen and fill the gaps</h2><p class="note">Play the paragraph and type the missing words. Spelling counts.</p><div class="tools"><button class="sp big" data-t="${esc(cz.p)}" data-r="0.9" style="width:auto;padding:0 18px">▶ Play paragraph</button></div><div class="card passage" style="line-height:2.2">${cz.parts.map(w=>Array.isArray(w)?`${esc(w[0])}<input class="in cz" data-cz="${w[1]}" style="width:${Math.max(6,cz.blanks[w[1]].length+2)}ch;min-height:34px;padding:2px 6px;display:inline-block" aria-label="Gap ${w[1]+1}" autocomplete="off" autocapitalize="off" spellcheck="false">${esc(w[2])}`:esc(w)).join('')}</div><div class="tools"><button class="big" data-c1cz="${n}">Check gaps</button><span class="say" id="czs"></span></div>`}
 async function c1Unit(n,l){
  const[D,V,G]=await Promise.all([c1d('units'),c1d('vocab'),c1d('grammar')]);const u=D.units.find(x=>x.id===n);if(!u){location.hash='c1';return}
  const s=c1s();if(!l){const k=LES.findIndex((_,i)=>!s.d[n+'.'+(i+1)]);l=k<0?6:k+1}
@@ -511,11 +526,11 @@ async function c1Unit(n,l){
   h+=`<div class="head"><h2>${esc(u.vset)} <span class="num">15 words</span></h2><div class="btns"><button class="chip" data-c1vm="learn" aria-pressed="${m==='learn'}">Learn</button><button class="chip" data-c1vm="quiz" aria-pressed="${m==='quiz'}">Quiz</button>${m==='learn'?'<button class="big" data-all>▶ Play all</button>':''}</div></div>`;
   if(m==='learn')h+=`<p class="note">For each word: play it, say it twice, read the example aloud, then say your own sentence about your life. Tap ☆ to add the word to My words for spaced review. Then take the quiz: aim for 8 out of 10.</p>`+cards(words,'c1');
   else{if(!vq||vq.set!==key)newQuiz(key,words);h+=quizHTML()}}
- if(l===2)h+=`<p class="note">Read the rules, play the examples and repeat them, then do the quiz. Aim for 4 out of 5. Afterwards, write 3 sentences about your own life using this grammar.</p>`+u.g.map(gi=>gramHTML(G[gi],gi)).join('<hr style="margin:30px 0;border:0;border-top:1px solid var(--line)">');
- if(l===3)h+=`<ol class="note" style="padding-left:20px;margin-top:0"><li>Listen once without reading. What is the main idea?</li><li>Read the questions, then listen again and answer.</li><li>Open the text, check your answers and look up new words.</li><li>Shadow the text: repeat each paragraph after the speaker.</li></ol>
-  <div class="head"><h2>${esc(u.text.h)} <span class="num">${u.words} words</span></h2><div class="btns"><button class="big" data-grp="tx">▶ Listen</button><button class="ghost" data-c1slow>0.75×</button><button class="ghost" data-lstop>■ Stop</button></div></div>
+ if(l===2)h+=`<p class="note">Work through the parts in order: the big idea, the form, how to use it (play and repeat every example), tips and common mistakes. Then do the practice (14 questions in 4 types). Aim for 80%. Finally, write 3 sentences about your own life with this grammar and get feedback.</p>`+u.g.map(gi=>gramHTML(G[gi],gi)).join('<hr style="margin:30px 0;border:0;border-top:1px solid var(--line)">');
+ if(l===3)h+=`<p class="note" style="margin-top:0">This lesson has 4 parts: an article, a conversation, dictation and listen-and-fill-the-gaps. If it is too much for one day, do Parts 1–2 today and Parts 3–4 tomorrow.</p><ol class="note" style="padding-left:20px;margin-top:0"><li>Listen once without reading. What is the main idea?</li><li>Read the questions, then listen again and answer.</li><li>Open the text, check your answers and look up new words.</li><li>Shadow the text: repeat each paragraph after the speaker.</li></ol>
+  <h2 style="margin-top:8px">Part 1 · Article</h2><div class="head"><h2>${esc(u.text.h)} <span class="num">${u.words} words</span></h2><div class="btns"><button class="big" data-grp="tx">▶ Listen</button><button class="ghost" data-c1slow>0.75×</button><button class="ghost" data-lstop>■ Stop</button></div></div>
   <details class="card passage" id="c1txt"><summary><b>Show the text</b></summary>${u.text.paras.map(p=>line(p,'','data-g="tx"')).join('')}<div class="tools"><button class="ghost" data-shadow="#out .line[data-g='tx']">🗣 Shadow the text</button></div></details>
-  <h3>Questions</h3>`+tq(u).map((q,i)=>qHTML(`ct${n}-0-${i}`,q,i+1)).join('')+`<div class="tools"><button class="big" data-c1t="${n}">Check answers</button><span class="say" id="cts"></span></div>`+
+  <h3>Questions</h3>`+tq(u).map((q,i)=>qHTML(`ct${n}-0-${i}`,q,i+1)).join('')+`<div class="tools"><button class="big" data-c1t="${n}">Check answers</button><span class="say" id="cts"></span></div>`+c1More(u)+
   (top.length?`<h3>More practice: Daily English topics</h3><p class="note">Use these topics for extra listening and speaking at this level.</p><div class="grid">${top.map(t=>`<a class="card tc" href="#topic-${t.n}"><span class="meta"><span class="pill">${esc(t.domain)}</span></span><b>${t.n}. ${esc(t.title)}</b><span class="note">${esc(t.vi)}</span></a>`).join('')}</div>`:'');
  if(l===4){const sp=u.speak,ms=sp.model.match(/[^.!?]+[.!?]+["”]?/g)||[sp.model];
   h+=`<h2>Speaking task</h2><div class="card"><b>${esc(sp.task)}</b><div class="tools" style="margin-top:8px"><button class="ghost" data-timer="60" data-tl="Plan your answer">⏱ 1 min to plan</button><button class="ghost" data-timer="${u.lv==='B1'?60:u.lv==='B2'?120:180}" data-tl="Speak">⏱ ${u.lv==='B1'?1:u.lv==='B2'?2:3} min to speak</button><button class="big" data-rec>🎙 Record my answer</button></div><div id="recout"></div></div>
@@ -658,8 +673,12 @@ document.addEventListener('click',e=>{
  if(g('[data-nbplay]')){playAll([...document.querySelectorAll('#out .line[data-text]')].map(el=>[el.dataset.text,el]));return}
  if(b=g('[data-c1l]')){location.hash=`c1/u${location.hash.match(/u(\d+)/)[1]}/${b.dataset.c1l}`;return}
  if(b=g('[data-c1vm]')){c1s().vm=b.dataset.c1vm;save();rerender();return}
- if(b=g('[data-c1g]')){const gi=+b.dataset.c1g,L=C1.grammar[gi];const[ok,t]=grade('cg'+gi,[{qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}]);$('cgs'+gi).textContent=`${ok} / ${t}`+(ok>=4?' · Well done ✓':' · Read the rules again and retry');return}
+ if(b=g('[data-c1g]')){const gi=+b.dataset.c1g,L=C1.grammar[gi];const[ok,t]=grade('cg'+gi,L.practice||[{qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}]);$('cgs'+gi).textContent=`${ok} / ${t}`+(ok>=Math.ceil(t*0.8)?' · Well done ✓':' · Read the explanations again, then try again');return}
  if(b=g('[data-c1t]')){const n=+b.dataset.c1t,u=C1.units.units.find(x=>x.id===n);const[ok,t]=grade('ct'+n,[{qs:tq(u)}]);$('cts').textContent=`${ok} / ${t}`+(ok>=4?' ✓':'');$('c1txt').open=true;return}
+ if(b=g('[data-c1d]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1d);const[ok,t]=grade('cd'+u.id,[{qs:lq(u)}]);$('cds').textContent=`${ok} / ${t}`+(ok>=3?' ✓':'');$('c1dl').open=true;return}
+ if(g('[data-c1dslow]')){playAll([...document.querySelectorAll('#out .line[data-g="dl"]')].map(el=>[el.dataset.text,el,el.dataset.alt==='1']),{rate:0.8,quiet:1});return}
+ if(b=g('[data-cdic]')){const u=C1.units.units.find(x=>x.id===+location.hash.match(/u(\d+)/)[1]),i=+b.dataset.cdic,x=dictS(u)[i],[r,html]=diff($('cdi'+i).value,x);const f=$('cdf'+i);f.className='fb diff '+(r===1?'okk':'');f.innerHTML=(r===1?'✓ Perfect! ':`${Math.round(r*100)}% · `)+html;return}
+ if(b=g('[data-c1cz]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1cz),cz=clozeP(u);let ok=0;const miss=[];document.querySelectorAll('#out [data-cz]').forEach(el=>{const a=cz.blanks[+el.dataset.cz],good=el.value.trim().toLowerCase()===a.toLowerCase();if(good)ok++;el.style.borderColor=good?'var(--ok)':'var(--bad,#c0392b)';if(!good)miss.push(`${+el.dataset.cz+1}. ${a}`)});$('czs').textContent=`${ok} / ${cz.blanks.length}`+(miss.length?` · Answers: ${miss.join(', ')}`:' ✓');return}
  if(g('[data-c1slow]')){playAll([...document.querySelectorAll('#out .line[data-g="tx"]')].map(el=>[el.dataset.text,el]),{rate:0.75});return}
  if(b=g('[data-c1done]')){const[n,l]=b.dataset.c1done.split('.').map(Number);c1s().d[n+'.'+l]=1;act('l');location.hash=`c1/u${n}/${l+1}`;return}
  if(b=g('[data-c1copy]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1copy);if(!$('c1essay').value.trim()){b.textContent='Write something first';return}copyFb(b,fbPrompt('write',u.lv,u.write.task,$('c1essay').value));return}
@@ -684,7 +703,8 @@ document.addEventListener('input',e=>{const t=e.target;
 });
 document.addEventListener('keydown',e=>{const t=e.target;if(e.key==='Escape'&&!$('settings').hidden)$('settings').hidden=true;if(e.key!=='Enter')return;
  if(t.id?.startsWith('dic'))document.querySelector(`[data-dic="${t.id.slice(3)}"]`).click();
- if(t.id==='drin')document.querySelector('[data-drcheck]').click()});
+ if(t.id==='drin')document.querySelector('[data-drcheck]').click();
+ if(t.id?.startsWith('cdi'))document.querySelector(`[data-cdic="${t.id.slice(3)}"]`)?.click()});
 document.addEventListener('change',e=>{const t=e.target;
  if(t.id==='lv'){view.lv=t.value;library()}
  if(t.dataset.c1task){const k=t.dataset.c1task;if(t.checked)c1s().d[k]=1;else delete c1s().d[k];save();rerender()}
