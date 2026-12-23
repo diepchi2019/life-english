@@ -4,6 +4,7 @@ Two parts in one app:
 
 - **Daily English**: 120 everyday topics, full lessons with audio (browser speech), Vietnamese meanings,
   conversations, self-talk scripts and saved-word flashcards.
+- **Today**: the home screen with a daily plan (word review, next C1 lesson, a related topic, feedback) and a streak. Feedback tools copy your writing or a speech-to-text answer with a correction request for Claude, and the Mistakes notebook imports Claude's "wrong → right | reason" lines.
 - **Path to C1**: 28 step-by-step units from B1 to C1 (6 B1, 10 B2, 12 C1). Each unit has 5 lessons (words, grammar, read & listen, speak, write & check) and a practice week, plus a 24-question level check. Content in `data/c1/`.
 - **IELTS 7.0 (General Training)**: 24-week plan with weekly focus, checklist, countdown, score converter
   and score log; 240 words in 16 topics with quizzes; 12 grammar lessons with quizzes; a full 40-question

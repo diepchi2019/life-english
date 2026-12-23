@@ -101,6 +101,8 @@ h3{font-size:18px;margin:22px 0 10px}
 .ghost{background:var(--card);box-shadow:var(--sh);padding:0 16px;font-weight:600}
 a.big,a.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;text-decoration:none;text-align:center}
 .dots{display:inline-flex;gap:4px;margin-left:4px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ok)}
+.week{display:flex;gap:8px;margin-top:12px}.week span{display:grid;justify-items:center;gap:2px;font-size:12px}.week i{width:26px;height:26px;border-radius:50%;background:rgb(255 255 255/.2);display:grid;place-items:center;font-style:normal;font-weight:800}.week .on i{background:var(--acc);color:#0b2530}
+.step .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.step .sn{width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--pri);display:grid;place-items:center;font-weight:800;flex:none}.step.ok .sn{background:var(--ok);color:#fff}.step.ok b{color:var(--mut)}
 .head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .head h2{margin-bottom:12px}
 .back{color:var(--pri);font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
@@ -176,7 +178,8 @@ textarea{width:100%;min-height:320px;border:1px solid var(--line);background:var
 <div class="warn" id="warn">This browser can't read text aloud. Try Chrome or Edge.</div>
 <div class="app">
 <aside class="side" aria-label="Main menu">
- <a class="brand" href="#library"><img src="icon-192.png" alt="">Life <span>English</span></a>
+ <a class="brand" href="#today"><img src="icon-192.png" alt="">Life <span>English</span></a>
+ <a class="nv" href="#today" data-nav="today"><span class="ic">☀️</span>Today</a>
  <div class="grp">Daily English</div>
  <a class="nv" href="#library" data-nav="library"><span class="ic">📚</span>Topics</a>
  <a class="nv" href="#my-words" data-nav="my-words"><span class="ic">⭐</span>My words</a>
@@ -204,10 +207,10 @@ textarea{width:100%;min-height:320px;border:1px solid var(--line);background:var
 </div>
 </div>
 <nav class="bnav" aria-label="Main menu">
+ <a href="#today" data-nav="today"><span class="ic">☀️</span>Today</a>
  <a href="#library" data-nav="library"><span class="ic">📚</span>Topics</a>
- <a href="#my-words" data-nav="my-words"><span class="ic">⭐</span>My words</a>
+ <a href="#my-words" data-nav="my-words"><span class="ic">⭐</span>Words</a>
  <a href="#c1" data-nav="c1x"><span class="ic">🎯</span>C1 path</a>
- <a href="#ielts/plan" data-nav="ielts"><span class="ic">🎓</span>IELTS</a>
  <button data-settings><span class="ic">⚙️</span>Settings</button>
 </nav>
 <div class="sheet" id="settings" hidden><div role="dialog" aria-modal="true" aria-labelledby="sett">
@@ -456,6 +459,7 @@ async function ieltsView(sec){
  if(sec==='notebook'){
   const nb=st.it.nb||[];
   h=`<div class="card"><b>Add a mistake</b><div class="two"><label class="fld">What I wrote or said<input class="in" id="nbw" placeholder="e.g. I have bought it last week"></label><label class="fld">Correct version<input class="in" id="nbr" placeholder="e.g. I bought it last week"></label></div><label class="fld">Why (rule or note)<input class="in" id="nbn" placeholder="e.g. finished time → past simple"></label><div class="tools"><select id="nbs" aria-label="Skill">${['Grammar','Vocabulary','Writing','Speaking','Pronunciation','Reading','Listening'].map(x=>`<option>${x}</option>`).join('')}</select><button class="big" data-nbadd>Add to notebook</button></div></div>
+  <div class="card" style="margin-top:14px"><b>Paste mistakes from Claude</b><span class="note">Paste Claude's list of mistakes here. Each line like <i>wrong → right | reason</i> becomes one entry.</span><textarea id="nbpaste" aria-label="Mistakes from Claude" placeholder="I have bought it last week → I bought it last week | finished time → past simple" style="min-height:110px"></textarea><div class="tools"><button class="big" data-nbimport>Add these mistakes</button><span class="say" id="nbimp"></span></div></div>
   <div class="head"><h2>My mistakes <span class="num">${nb.length}</span></h2>${nb.length?'<button class="big" data-nbplay>▶ Hear all corrections</button>':''}</div>`+
   (nb.length?nb.slice().reverse().map((m,ri)=>{const i=nb.length-1-ri;return `<div class="line" data-text="${esc(m.r)}"><div class="t"><span class="pill">${esc(m.s)}</span> <span class="wrong">${esc(m.w)}</span><br><b>${esc(m.r)}</b>${m.n?`<div class="note">${esc(m.n)}</div>`:''}<div class="note">${esc(m.d)}</div></div><div class="btns">${btn(m.r)}<button class="ghost" data-nbdel="${i}" aria-label="Delete">✕</button></div></div>`}).join(''):'<div class="empty">No mistakes yet. Every time Claude corrects your letter, essay or speaking, add the corrected sentences here.</div>');
  }
@@ -515,6 +519,7 @@ async function c1Unit(n,l){
   (top.length?`<h3>More practice: Daily English topics</h3><p class="note">Use these topics for extra listening and speaking at this level.</p><div class="grid">${top.map(t=>`<a class="card tc" href="#topic-${t.n}"><span class="meta"><span class="pill">${esc(t.domain)}</span></span><b>${t.n}. ${esc(t.title)}</b><span class="note">${esc(t.vi)}</span></a>`).join('')}</div>`:'');
  if(l===4){const sp=u.speak,ms=sp.model.match(/[^.!?]+[.!?]+["”]?/g)||[sp.model];
   h+=`<h2>Speaking task</h2><div class="card"><b>${esc(sp.task)}</b><div class="tools" style="margin-top:8px"><button class="ghost" data-timer="60" data-tl="Plan your answer">⏱ 1 min to plan</button><button class="ghost" data-timer="${u.lv==='B1'?60:u.lv==='B2'?120:180}" data-tl="Speak">⏱ ${u.lv==='B1'?1:u.lv==='B2'?2:3} min to speak</button><button class="big" data-rec>🎙 Record my answer</button></div><div id="recout"></div></div>
+  <h3>Get feedback on your speaking</h3><div class="card"><span class="note">Press Speak to text and answer the task out loud. Your words appear below (Chrome or Edge). You can also type. Then copy it for Claude.</span><textarea id="c1say" aria-label="Your spoken answer" placeholder="Your answer appears here…" style="min-height:120px">${esc((s.sp||{})[n]||'')}</textarea><div class="tools"><button class="big" data-stt="c1say">🗣 Speak to text</button><button class="ghost" data-c1say="${n}">📋 Copy for feedback</button></div>${fbHelp}</div>
   <h3>Useful phrases</h3>${sp.phrases.map(p=>line(p,'')).join('')}
   <details class="card model" style="margin-top:14px"><summary><b>Model answer</b> <span class="note">(try first, then listen)</span></summary><div class="tools" style="margin-bottom:10px"><button class="big" data-grp="md">▶ Play</button><button class="ghost" data-shadow="#out .line[data-g='md']">🗣 Shadow</button></div>${ms.map(x=>line(x.trim(),'','data-g="md"')).join('')}</details>
   <p class="note" style="margin-top:12px">Steps: plan for 1 minute (notes only, no full sentences) → speak and record → listen to the model and shadow it → record again. Listen to both recordings: what improved? Add any mistakes to the <a href="#ielts/notebook">Mistakes notebook</a>.</p>`}
@@ -523,7 +528,7 @@ async function c1Unit(n,l){
   <div class="two" style="margin-top:12px"><div class="card"><b>Plan</b><ol style="margin:0;padding-left:20px">${w.plan.map(p=>`<li>${esc(p)}</li>`).join('')}</ol></div><div class="card"><b>Useful phrases</b><ul style="margin:0;padding-left:20px">${w.phrases.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>
   <h3>Write here</h3><textarea id="c1essay" data-min="${w.words}" aria-label="Your writing" placeholder="Start writing…">${esc(txt)}</textarea>
   <div class="head"><span class="note" id="c1wc">${c} words${c>=w.words?' ✓':' · aim for '+w.words+'+'}</span><button class="ghost" data-c1copy="${n}">Copy for feedback</button></div>
-  <p class="note">Get feedback: paste it into <a href="https://writeandimprove.com/" target="_blank" rel="noopener">Write & Improve</a> (free, gives a CEFR level), or into your English project and ask Claude: "Correct this ${esc(u.lv)}-level text and explain my mistakes." Add the corrections to the Mistakes notebook.</p>
+  ${fbHelp}<p class="note">You can also try <a href="https://writeandimprove.com/" target="_blank" rel="noopener">Write & Improve</a> (free, gives a CEFR level).</p>
   <h2>Unit check</h2><div class="card"><b>Done when</b><span>${esc(u.done)}</span><label class="task"><input type="checkbox" data-c1task="${n}.ok"${s.d[n+'.ok']?' checked':''}><span>I can do this</span></label><label class="task"><input type="checkbox" data-c1task="${n}.cd"${s.d[n+'.cd']?' checked':''}><span>${esc(u.goal)}</span></label></div>`}
  if(l===6)h+=`<h2>Practice week</h2><p class="note">After the 5 lessons, spend about a week practising before the next unit. Tick each task when you've done it at least once; repeat the ones you find hardest.</p><div class="card">${Lv.week2.map((t,i)=>`<label class="task${s.d[n+'.w'+i]?' dn':''}"><input type="checkbox" data-c1task="${n}.w${i}"${s.d[n+'.w'+i]?' checked':''}><span>${esc(t)}</span></label>`).join('')}</div>
   ${top.length?`<h3>Topics for this week</h3><div class="grid">${top.map(t=>`<a class="card tc" href="#topic-${t.n}"><b>${t.n}. ${esc(t.title)}</b><span class="note">${esc(t.scen||'')}</span></a>`).join('')}</div>`:''}`;
@@ -538,6 +543,54 @@ async function c1Test(){
   P.map(([k,qs],pi)=>`<h2>Part ${pi+1}</h2>`+qs.map((q,i)=>qHTML(`lt${k}-0-${i}`,{t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]},n++)).join('')).join('')+
   `<div class="card" style="margin-top:20px"><div class="tools"><button class="big" data-c1test>Check my level</button></div><div id="ltres"></div></div>`+
   (s.lt?`<p class="note">Last result: ${esc(s.lt.r)} on ${esc(s.lt.d)} (${s.lt.s.join(' / ')}).</p>`:'')}
+/* TODAY + FEEDBACK */
+const act=k=>{st.act=st.act||{};const d=today(),a=st.act[d]=st.act[d]||{};a[k]=(a[k]||0)+1;save()};
+const dstr=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const active=d=>{const a=(st.act||{})[d];return !!a&&!!(a.l||a.r||a.f)};
+function streak(){let n=0;const d=new Date();if(!active(dstr(d)))d.setDate(d.getDate()-1);while(active(dstr(d))){n++;d.setDate(d.getDate()-1)}return n}
+function bestStreak(){const ds=Object.keys(st.act||{}).filter(active).sort();let b=0,c=0,prev=null;for(const d of ds){const t=new Date(d+'T00:00');c=prev&&(t-prev)/864e5===1?c+1:1;b=Math.max(b,c);prev=t}return b}
+function fbPrompt(kind,lv,task,text){return `Please correct my English. I'm a Vietnamese speaker at about ${lv} level, working towards C1.
+${kind==='speak'?'This is a speech-to-text transcript of me speaking, so ignore punctuation and small recognition errors; focus on grammar, word choice and how natural it sounds.':'This is my writing.'}
+
+Task: ${task}
+
+My ${kind==='speak'?'answer (transcript)':'text'}:
+"""
+${text.trim()}
+"""
+
+1. Give me a corrected, natural version.
+2. List every mistake on its own line in exactly this format: wrong → right | short reason
+3. Estimate my CEFR level for this answer and give the 2 most important things to improve.
+4. Suggest 3 more natural or advanced phrases I could have used.`}
+function copyFb(b,txt){if(!txt.trim()){b.textContent='Write or speak something first';return}navigator.clipboard?.writeText(txt).then(()=>{b.textContent='Copied ✓ Now paste it into Claude';act('f')}).catch(()=>{b.textContent='Copy failed: select the text and copy it'})}
+const fbHelp=`<p class="note">How to get feedback: press Copy, open <a href="https://claude.ai/new" target="_blank" rel="noopener">Claude ↗</a> (or your English project) and paste. Then paste Claude's list of mistakes into the <a href="#ielts/notebook">Mistakes notebook</a>: it saves each one for review.</p>`;
+let sr=null;
+function sttToggle(b,id){const SR=window.SpeechRecognition||window.webkitSpeechRecognition,ta=$(id);
+ if(!SR){b.textContent='Speech-to-text needs Chrome or Edge';return}
+ if(sr){sr.stop();return}
+ sr=new SR();sr.lang=st.accent;sr.continuous=true;sr.interimResults=false;const base=ta.value?ta.value.trim()+' ':'';let got='';
+ sr.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)got+=e.results[i][0].transcript.trim()+'. ';ta.value=base+got;ta.dispatchEvent(new Event('input',{bubbles:true}))};
+ sr.onend=()=>{sr=null;b.textContent='🗣 Speak to text'};sr.onerror=e=>{b.textContent=e.error==='not-allowed'?'Allow the microphone and try again':'🗣 Speak to text'};
+ sr.start();b.textContent='⏹ Stop (listening…)'}
+async function todayView(){
+ nav('today');$('sub').hidden=true;const D=await c1d('units'),U=D.units,nx=c1next(U),a=(st.act||{})[today()]||{};
+ const due=dueKeys().length,sv=Object.keys(st.saved).length;
+ const u=nx?nx[0]:U[U.length-1];const tv=c1s().tv||{};const tp=u.topics.map(n=>topics.find(x=>x.n===n)).filter(Boolean);const t=tp.find(x=>!tv[x.n])||tp[0];
+ const steps=[
+  ['🔤','Review your words',sv?(due?`${due} word${due>1?'s':''} due today. Say a sentence with each one.`:'All caught up. New words come back when they are due.'):'No saved words yet. Tap ☆ on words in your lessons to start.',sv&&!due?1:0,'#my-words',due?'Review now':'Open My words','15 min'],
+  ['🎯',a.l?'Today\'s lesson is done':nx?`Unit ${u.id}, lesson ${nx[1]}: ${LES[nx[1]-1][0]}`:'All units done',a.l&&nx?`Next up: Unit ${u.id}, lesson ${nx[1]} (${LES[nx[1]-1][0]}). One lesson a day is enough.`:'Your next step on the path to C1: '+u.t+'.',a.l?1:0,nx?`#c1/u${u.id}/${nx[1]}`:'#c1','Start lesson','30–40 min'],
+  ['📚',t?`Topic ${t.n}: ${t.title}`:'A Daily English topic',t?'Practise the same theme with real-life conversations and self-talk.':'',a.t?1:0,t?`#topic-${t.n}`:'#library','Open topic','10–15 min'],
+  ['✍️','Get feedback on your English',`Write or speak a short answer for Unit ${u.id}, copy it with the correction request, and paste it into Claude.`,a.f?1:0,`#c1/u${u.id}/5`,'Write','10 min']];
+ const dn=steps.filter(s=>s[3]).length,sk=streak(),best=Math.max(bestStreak(),sk);
+ const wk=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);return[d,active(dstr(d))]});
+ setHero('Today',new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}));
+ $('out').innerHTML=`<div class="hero"><div><p>Daily streak</p><b class="n">🔥 ${sk} day${sk===1?'':'s'}</b><p style="margin-top:6px">${active(today())?'Today counts ✓ Come back tomorrow to keep it going.':sk?'Keep it going: do one lesson or review your words today.':'Start your streak today: finish one lesson or review your words.'} Best: ${best} day${best===1?'':'s'}.</p>
+  <div class="week">${wk.map(([d,on])=>`<span class="${on?'on':''}"><i>${on?'✓':''}</i>${d.toLocaleDateString('en-GB',{weekday:'narrow'})}</span>`).join('')}</div></div>
+  <div style="min-width:200px"><div class="bar"><i style="width:${dn*25}%"></i></div><p style="margin-top:6px;font-size:14px">${dn} of 4 done today${dn===4?' 🎉':''}</p></div></div>
+ <h2>Your plan for today</h2>${steps.map(([ic,h,p,ok,href,bt,tm],i)=>`<div class="card step${ok?' ok':''}"><div class="row"><span class="sn">${ok?'✓':i+1}</span><div style="flex:1 1 220px;min-width:0"><b>${ic} ${esc(h)}</b><span class="note" style="display:block">${esc(p)} · ${tm}</span></div><a class="${ok?'ghost':'big'}" href="${href}">${ok?(i===1?'Do one more':'Again'):bt}</a></div></div>`).join('')}
+ <p class="note">A day counts for your streak when you finish a lesson, review words or ask for feedback. Ticks update automatically.</p>
+ <h2>More</h2><div class="grid"><a class="card tc" href="#c1"><b>🎯 Path to C1</b><span class="note">All units and your progress</span></a><a class="card tc" href="#ielts/notebook"><b>📝 Mistakes notebook</b><span class="note">${(st.it.nb||[]).length} mistakes saved</span></a><a class="card tc" href="#ielts/plan"><b>🎓 IELTS practice</b><span class="note">Tests, letters and essays</span></a></div>`}
 /* vocab quiz */
 let vq=null;
 const IRR={run:'ran',bring:'brought',keep:'kept',bite:'bit',take:'took|taken',fall:'fell|fallen',go:'went|gone|goes',withdraw:'withdrew|withdrawn',make:'made',draw:'drew|drawn',hold:'held',come:'came',stand:'stood',shed:'shed',buy:'bought',get:'got|gotten',think:'thought',feel:'felt',leave:'left',pay:'paid',spend:'spent',set:'set',put:'put',cut:'cut',give:'gave|given',break:'broke|broken',grow:'grew|grown',lend:'lent',send:'sent',find:'found',sell:'sold',tell:'told',say:'said',wear:'wore|worn',eat:'ate|eaten',write:'wrote|written',drive:'drove|driven',choose:'chose|chosen',lose:'lost',win:'won',catch:'caught',teach:'taught',build:'built',sleep:'slept',meet:'met',fly:'flew|flown',see:'saw|seen',do:'did|done',be:'was|were|been'};
@@ -554,13 +607,13 @@ function quizHTML(){const q=vq.qs[vq.i];if(!q)return `<div class="flash"><div cl
  return `<div class="flash"><span class="num">Question ${vq.i+1} of ${vq.qs.length} · Score ${vq.ok}</span>${ask}<div class="opts col" style="width:100%">${q.opts.map((o,i)=>`<button class="opt${done?(i===q.a?' sel okk':i===q.pick?' sel nok':''):''}" data-vq="${i}"${done?' disabled':''}>${esc(o[0])}</button>`).join('')}</div>${done?`<div class="word" style="font-size:22px">${esc(q.w[0])}</div><div class="ipa">${esc(q.w[1])} · <span class="say">${esc(q.w[2])}</span></div><div>${esc(q.w[4])}</div>${play2(q.w[4])}<button class="big" data-vnext>Next →</button>`:''}</div>`}
 /* router */
 function route(){qid++;syn?.cancel();const h=location.hash.slice(1);let m;
- if(m=h.match(/^topic-(\d+)$/))topic(+m[1]).catch(()=>{$('out').innerHTML='<p class="empty">Could not load this topic. Check your connection and try again.</p>'});
+ if(m=h.match(/^topic-(\d+)$/)){act('t');c1s().tv=c1s().tv||{};c1s().tv[m[1]]=1;save()}if(m=h.match(/^topic-(\d+)$/))topic(+m[1]).catch(()=>{$('out').innerHTML='<p class="empty">Could not load this topic. Check your connection and try again.</p>'});
  else if(m=h.match(/^ielts(?:\/(\w+))?$/))ieltsView(ISECS.some(x=>x[0]===m[1])?m[1]:'plan').catch(()=>{$('out').innerHTML='<p class="empty">Could not load IELTS lessons. Check your connection and try again.</p>'});
  else if(m=h.match(/^c1(?:\/(.*))?$/))c1Route(m[1]||'').catch(()=>{$('out').innerHTML='<p class="empty">Could not load the lessons. Check your connection and try again.</p>'});
- else if(h==='my-words')myWords();else library();
+ else if(h==='my-words')myWords();else if(h==='library')library();else todayView().catch(()=>library());
  document.body.classList.toggle('hidevi',st.hide);scrollTo(0,0)}
 async function c1Route(r){let m;if(r==='test')return c1Test();if(r==='next'){const D=await c1d('units'),nx=c1next(D.units);location.replace('#'+(nx?`c1/u${nx[0].id}/${nx[1]}`:'c1'));return}if(m=r.match(/^u(\d+)(?:\/(\d))?$/))return c1Unit(+m[1],m[2]?+m[2]:0);return c1Home()}
-function rerender(){const y=scrollY;const h=location.hash.slice(1);let m;const p=(m=h.match(/^topic-(\d+)$/))?topic(+m[1]):(m=h.match(/^ielts\/(\w+)$/))?ieltsView(m[1]):(m=h.match(/^c1(?:\/(.*))?$/))?c1Route(m[1]||''):Promise.resolve(h==='my-words'?myWords():library());return p.then(()=>scrollTo(0,y))}
+function rerender(){const y=scrollY;const h=location.hash.slice(1);let m;const p=(m=h.match(/^topic-(\d+)$/))?topic(+m[1]):(m=h.match(/^ielts\/(\w+)$/))?ieltsView(m[1]):(m=h.match(/^c1(?:\/(.*))?$/))?c1Route(m[1]||''):(h==='my-words'?Promise.resolve(myWords()):h==='library'?Promise.resolve(library()):todayView());return p.then(()=>scrollTo(0,y))}
 const isub=(k,v)=>{st.it[k]=v;save();qid++;syn?.cancel();ieltsView(location.hash.split('/')[1]||'plan').then(()=>{const o=$('out').getBoundingClientRect().top+scrollY-70;if(scrollY>o)scrollTo(0,o)})};
 document.addEventListener('click',e=>{
  const g=s=>e.target.closest(s);let b;
@@ -575,7 +628,7 @@ document.addEventListener('click',e=>{
  if(b=g('[data-grp]')){playAll([...document.querySelectorAll(`#out .line[data-g="${b.dataset.grp}"]`)].map(el=>[el.dataset.text,el,el.dataset.alt==='1']));return}
  if(b=g('[data-learn]')){const n=b.dataset.learn;if(st.learned[n])delete st.learned[n];else st.learned[n]=new Date().toLocaleDateString();save();rerender();return}
   if(g('[data-flip]')){flip=true;myWords();return}
- if(b=g('[data-srs]')){const k=b.dataset.k,c=st.srs[k]||{b:0},m=b.dataset.srs;c.t=Date.now();if(m==='again'){c.b=0;c.due=today();st.srs[k]=c}else{const step=Math.min(c.b+(m==='easy'?1:0),6);c.due=addDays(INT[step]);c.b=Math.min(step+1,6);st.srs[k]=c}flip=false;save();myWords();scrollTo(0,0);return}
+ if(b=g('[data-srs]')){act('r');const k=b.dataset.k,c=st.srs[k]||{b:0},m=b.dataset.srs;c.t=Date.now();if(m==='again'){c.b=0;c.due=today();st.srs[k]=c}else{const step=Math.min(c.b+(m==='easy'?1:0),6);c.due=addDays(INT[step]);c.b=Math.min(step+1,6);st.srs[k]=c}flip=false;save();myWords();scrollTo(0,0);return}
  if(b=g('[data-timer]')){timer(+b.dataset.timer,b.dataset.tl);return}
  /* ielts sub tabs */
  for(const[a,k]of[['vset','vset'],['gl','gl'],['p1t','p1t']])if(b=g(`[data-${a}]`)){isub(k,+b.dataset[a]);return}
@@ -600,6 +653,7 @@ document.addEventListener('click',e=>{
  if(g('[data-addscore]')){const v=s=>+$('sc'+s).value,o=band((v('L')+v('R')+v('W')+v('S'))/4);st.it.scores.push({d:new Date().toLocaleDateString(),L:v('L').toFixed(1),R:v('R').toFixed(1),W:v('W').toFixed(1),S:v('S').toFixed(1),o:o.toFixed(1)});save();rerender();return}
  if(g('[data-delscore]')){st.it.scores.pop();save();rerender();return}
  if(g('[data-nbadd]')){const w=$('nbw').value.trim(),r=$('nbr').value.trim();if(!w||!r){$((w?'nbr':'nbw')).focus();return}st.it.nb=st.it.nb||[];st.it.nb.push({w,r,n:$('nbn').value.trim(),s:$('nbs').value,d:new Date().toLocaleDateString()});save();rerender();return}
+ if(g('[data-nbimport]')){const L=$('nbpaste').value.split(/\n+/),sk=$('nbs').value;let n=0;st.it.nb=st.it.nb||[];for(let l of L){l=l.replace(/^\s*(?:[-*•]|\d+[.)])\s*/,'').replace(/\*\*/g,'');const m=l.match(/^(.+?)\s*(?:→|->|=>)\s*(.+?)(?:\s*\|\s*(.+))?$/);if(!m)continue;const cl=x=>x.trim().replace(/^["“'‘]+|["”'’]+$/g,'').trim();st.it.nb.push({w:cl(m[1]),r:cl(m[2]),n:m[3]?m[3].trim():'',s:sk,d:new Date().toLocaleDateString()});n++}save();rerender().then(()=>{$('nbimp').textContent=n?`Added ${n} mistake${n>1?'s':''} ✓`:'No lines with → found'});return}
  if(b=g('[data-nbdel]')){st.it.nb.splice(+b.dataset.nbdel,1);save();rerender();return}
  if(g('[data-nbplay]')){playAll([...document.querySelectorAll('#out .line[data-text]')].map(el=>[el.dataset.text,el]));return}
  if(b=g('[data-c1l]')){location.hash=`c1/u${location.hash.match(/u(\d+)/)[1]}/${b.dataset.c1l}`;return}
@@ -607,20 +661,23 @@ document.addEventListener('click',e=>{
  if(b=g('[data-c1g]')){const gi=+b.dataset.c1g,L=C1.grammar[gi];const[ok,t]=grade('cg'+gi,[{qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}]);$('cgs'+gi).textContent=`${ok} / ${t}`+(ok>=4?' · Well done ✓':' · Read the rules again and retry');return}
  if(b=g('[data-c1t]')){const n=+b.dataset.c1t,u=C1.units.units.find(x=>x.id===n);const[ok,t]=grade('ct'+n,[{qs:tq(u)}]);$('cts').textContent=`${ok} / ${t}`+(ok>=4?' ✓':'');$('c1txt').open=true;return}
  if(g('[data-c1slow]')){playAll([...document.querySelectorAll('#out .line[data-g="tx"]')].map(el=>[el.dataset.text,el]),{rate:0.75});return}
- if(b=g('[data-c1done]')){const[n,l]=b.dataset.c1done.split('.').map(Number);c1s().d[n+'.'+l]=1;save();location.hash=`c1/u${n}/${l+1}`;return}
- if(b=g('[data-c1copy]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1copy);navigator.clipboard?.writeText(u.write.task+'\n\n'+$('c1essay').value).then(()=>{b.textContent='Copied ✓'}).catch(()=>{});return}
+ if(b=g('[data-c1done]')){const[n,l]=b.dataset.c1done.split('.').map(Number);c1s().d[n+'.'+l]=1;act('l');location.hash=`c1/u${n}/${l+1}`;return}
+ if(b=g('[data-c1copy]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1copy);if(!$('c1essay').value.trim()){b.textContent='Write something first';return}copyFb(b,fbPrompt('write',u.lv,u.write.task,$('c1essay').value));return}
+ if(b=g('[data-c1say]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1say);if(!$('c1say').value.trim()){b.textContent='Speak or type your answer first';return}copyFb(b,fbPrompt('speak',u.lv,u.speak.task,$('c1say').value));return}
+ if(g('[data-stt]')){sttToggle(g('[data-stt]'),g('[data-stt]').dataset.stt);return}
  if(g('[data-c1test]')){const T=C1.test,sc=Object.entries(T).map(([k,qs])=>grade('lt'+k,[{qs:qs.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}])[0]);const[b1,b2,c]=sc;
   const r=b1<6?['B1','Unit 1',1]:b2<6?['B2','Unit 7',7]:c<6?['C1','Unit 17',17]:['C1 or above','Unit 17 (to fill gaps) or aim for C2',17];
   const lvl=b1<4?'below B1':b1<6?'about B1 (building)':b2<6?'about B1+':c<6?'about B2':'about C1';
   c1s().lt={d:new Date().toLocaleDateString(),s:sc,r:lvl,u:r[2]};save();
   $('ltres').innerHTML=`<div class="fb okk" style="margin-top:10px">Scores: Part 1 ${b1}/8 · Part 2 ${b2}/8 · Part 3 ${c}/8. Your level is ${esc(lvl)}.</div><p>Start at <b>${esc(r[0])}</b>: ${esc(r[1])}. You can still open any unit; earlier units are a quick review.</p><a class="big" href="#c1/u${r[2]}/1">Start ${esc(r[1].split(' (')[0])} →</a>`;return}
  if(b=g('[data-shadow]')){const els=[...document.querySelectorAll(b.dataset.shadow)];playAll(els.map(el=>[el.dataset.text,el,el.dataset.alt==='1']),{rate:0.9,shadow:1});return}
- if(b=g('[data-copy]')){const t=$('essay').value,q=document.querySelector('#out .card b')?.textContent||'';navigator.clipboard?.writeText(q+'\n\n'+t).then(()=>{b.textContent='Copied ✓'}).catch(()=>{});return}
+ if(b=g('[data-copy]')){const t=$('essay').value,q=document.querySelector('#out .card b')?.textContent||'';if(!t.trim()){b.textContent='Write something first';return}copyFb(b,fbPrompt('write','B1–B2 (IELTS General Training)',q,t));return}
 });
 const LCONV=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4]],RCONV=[[40,9],[39,8.5],[37,8],[36,7.5],[34,7],[32,6.5],[30,6],[27,5.5],[23,5],[19,4.5],[15,4]];
 document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='q'){view.q=t.value;library();const q=$('q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}
  if(t.dataset.gapk)sel[t.dataset.gapk]=t.value;
+ if(t.id==='c1say'){const n=+location.hash.match(/u(\d+)/)[1];c1s().sp=c1s().sp||{};c1s().sp[n]=t.value;save()}
  if(t.id==='c1essay'){const n=+location.hash.match(/u(\d+)/)[1];c1s().w[n]=t.value;save();const c=wc(t.value),m=+t.dataset.min;$('c1wc').textContent=c+' words'+(c>=m?' ✓':' · aim for '+m+'+')}
  if(t.id==='essay'){st.it.essay[st.it.pk||'L0']=t.value;save();const n=wc(t.value),m=+t.dataset.min;$('wc').textContent=n+' words'+(n>=m?' ✓':' · aim for '+m+'+')}
  if(t.id==='cvL'||t.id==='cvR'){const n=+t.value;$(t.id+'o').textContent=t.value===''?'Band —':'Band '+conv(t.id==='cvL'?IE.plan.lconv:IE.plan.rconv,Math.min(40,n))}
