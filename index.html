@@ -469,7 +469,11 @@ async function ieltsView(sec){
 const C1={};
 async function c1d(p){if(!C1[p])C1[p]=await getJSON(`data/c1/${p}.json`);return C1[p]}
 const LES=[['Words','🔤'],['Grammar','🧩'],['Read & listen','📖'],['Speak','🎤'],['Write & check','✍️']];
-const c1s=()=>{st.c1=st.c1||{d:{},w:{},vm:'learn',lt:null};return st.c1};
+const c1s=()=>{if(!st.c1)st.c1={d:{},w:{},vm:'learn',lt:null,v:2};const s=st.c1;
+ if(s.v!==2){/* units were renumbered from 28 to 40: move saved progress to the new numbers */const M=[0,1,2,4,6,8,10,13,14,16,17,19,20,22,23,25,28,29,30,31,32,33,34,35,36,37,38,39,40],m=x=>M[+x]||x;
+  const d={};for(const k in s.d||{}){const i=k.indexOf('.');d[m(k.slice(0,i))+k.slice(i)]=s.d[k]}s.d=d;
+  for(const f of['w','sp']){if(s[f]){const o={};for(const k in s[f])o[m(k)]=s[f][k];s[f]=o}}if(s.lt&&s.lt.u)s.lt.u=m(s.lt.u);s.v=2;save()}
+ return s};
 const c1n=u=>LES.filter((_,i)=>c1s().d[u.id+'.'+(i+1)]).length;
 function c1next(U){const f=c1s().lt?.u||1;for(const u of [...U.filter(x=>x.id>=f),...U.filter(x=>x.id<f)]){const k=LES.findIndex((_,i)=>!c1s().d[u.id+'.'+(i+1)]);if(k>=0)return[u,k+1]}return null}
 const dots=u=>`<span class="dots">${LES.map((_,i)=>`<i class="${c1s().d[u.id+'.'+(i+1)]?'on':''}"></i>`).join('')}</span>`;
@@ -483,14 +487,14 @@ async function c1Home(){
  <div style="display:grid;gap:10px;min-width:220px">${nx?`<a class="big" href="#c1/u${nx[0].id}/${nx[1]}">▶ Continue: Unit ${nx[0].id}, lesson ${nx[1]}</a><span style="font-size:14px">${esc(nx[0].t)} · ${LES[nx[1]-1][0]}</span>`:''}<a class="ghost" href="#c1/test" style="background:#fff;color:#0e5a74">${s.lt?'Retake the level check':'Take the level check (15 min)'}</a></div></div>`;
  if(!s.lt)h+=`<div class="card" style="margin-top:14px"><b>Not sure where to start?</b><span>Take the 15-minute level check. It tells you whether to start at B1, B2 or C1, so you don't waste time on things you already know.</span><a class="back" href="#c1/test">Start the level check →</a></div>`;
  h+=`<h2>How the path works</h2><div class="grid">
- <div class="card"><span class="num">1</span><b>28 units, 3 levels</b><span class="note">B1 (6 units) → B2 (10 units) → C1 (12 units). Each unit has a topic, 15 words, a grammar point, a text with audio, a speaking task and a writing task.</span></div>
+ <div class="card"><span class="num">1</span><b>40 units, 3 levels</b><span class="note">B1 (12 units) → B2 (16 units) → C1 (12 units). Each unit has a topic, 25 words (15 at C1), a grammar point, an article and a conversation with audio, a speaking task and a writing task. A review test follows every 4 units.</span></div>
  <div class="card"><span class="num">2</span><b>5 lessons, then a practice week</b><span class="note">Do one lesson a day (about an hour, including 15 minutes of word review). Then spend about a week on the practice tasks before moving on.</span></div>
- <div class="card"><span class="num">3</span><b>About 2 weeks per unit</b><span class="note">That is about 13 months from B1 to C1 at 1 hour a day. Each unit ends with a "done when" check, so you know when you're ready.</span></div></div>
+ <div class="card"><span class="num">3</span><b>About 2 weeks per unit</b><span class="note">That is about 18 months from B1 to C1 at 1 hour a day, less if the level check lets you start higher. Each unit ends with a "done when" check, so you know when you're ready.</span></div></div>
  <h2>Your daily hour</h2>`+tbl(['Time','What','How'],D.daily)+`<h2>Every week</h2>`+tbl(['Task','How'],D.weekly);
  for(const L of D.levels){const lu=U.filter(u=>u.lv===L.id),ld=lu.reduce((a,u)=>a+c1n(u),0);
   h+=`<h2 style="margin-top:34px">${esc(L.name)} <span class="num">${ld} / ${lu.length*5} lessons · ${esc(L.time)}</span></h2><p class="note">${esc(L.summary)} <b>Level done when:</b> ${esc(L.done)}</p>
   <details class="card" style="margin-bottom:12px"><summary><b>What you can do at ${L.id} (can-do goals)</b></summary>${tbl(['Skill','I can…'],L.cando)}<p class="note" style="margin-top:8px">Matching exam: <b>${esc(L.exam[0])}</b> · ${esc(L.exam[1])} · ${esc(L.exam[2])}</p></details>
-  <div class="grid">${lu.map(u=>{const n=c1n(u);return `<a class="card tc" href="#c1/u${u.id}"><span class="meta"><span class="pill${n===5?' g':''}">Unit ${u.id}${n===5?' ✓':''}</span>${dots(u)}</span><b style="font-size:17px">${esc(u.t)}</b><span class="note">${esc(u.goal)}</span></a>`}).join('')}</div>`}
+  <div class="grid">${lu.map(u=>{const n=c1n(u);return `<a class="card tc" href="#c1/u${u.id}"><span class="meta"><span class="pill${n===5?' g':''}">Unit ${u.id}${n===5?' ✓':''}</span>${dots(u)}</span><b style="font-size:17px">${esc(u.t)}</b><span class="note">${esc(u.goal)}</span></a>`+(u.id%4===0?rvCard(u.id/4,U):'')}).join('')}</div>`}
  const c2=D.c2;h+=`<h2 style="margin-top:34px">After C1: ${esc(c2.name)}</h2><div class="card"><span>${esc(c2.summary)}</span><span class="note">${esc(c2.time)}. ${esc(c2.done)}</span><ul style="margin:0;padding-left:20px">${c2.focus.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`;
  $('out').innerHTML=h}
 function gramHTML(L,gi){const P=L.practice||[{ins:'Quiz',qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}],nq=P.reduce((a,g)=>a+g.qs.length,0);
@@ -523,7 +527,7 @@ async function c1Unit(n,l){
  const words=V[u.vset],top=u.topics.map(t=>topics.find(x=>x.n===t)).filter(Boolean);
  let h=l<6?`<p class="note" style="margin-top:0">Lesson ${l} of 5 · about 45–60 minutes. Start with 15 minutes of review in <a href="#my-words">My words</a>.</p>`:'';
  if(l===1){const m=s.vm||'learn',key='c1-'+n;
-  h+=`<div class="head"><h2>${esc(u.vset)} <span class="num">15 words</span></h2><div class="btns"><button class="chip" data-c1vm="learn" aria-pressed="${m==='learn'}">Learn</button><button class="chip" data-c1vm="quiz" aria-pressed="${m==='quiz'}">Quiz</button>${m==='learn'?'<button class="big" data-all>▶ Play all</button>':''}</div></div>`;
+  h+=`<div class="head"><h2>${esc(u.vset)} <span class="num">${words.length} words</span></h2><div class="btns"><button class="chip" data-c1vm="learn" aria-pressed="${m==='learn'}">Learn</button><button class="chip" data-c1vm="quiz" aria-pressed="${m==='quiz'}">Quiz</button>${m==='learn'?'<button class="big" data-all>▶ Play all</button>':''}</div></div>`;
   if(m==='learn')h+=`<p class="note">For each word: play it, say it twice, read the example aloud, then say your own sentence about your life. Tap ☆ to add the word to My words for spaced review. Then take the quiz: aim for 8 out of 10.</p>`+cards(words,'c1');
   else{if(!vq||vq.set!==key)newQuiz(key,words);h+=quizHTML()}}
  if(l===2)h+=`<p class="note">Work through the parts in order: the big idea, the form, how to use it (play and repeat every example), tips and common mistakes. Then do the practice (14 questions in 4 types). Aim for 80%. Finally, write 3 sentences about your own life with this grammar and get feedback.</p>`+u.g.map(gi=>gramHTML(G[gi],gi)).join('<hr style="margin:30px 0;border:0;border-top:1px solid var(--line)">');
@@ -548,7 +552,7 @@ async function c1Unit(n,l){
  if(l===6)h+=`<h2>Practice week</h2><p class="note">After the 5 lessons, spend about a week practising before the next unit. Tick each task when you've done it at least once; repeat the ones you find hardest.</p><div class="card">${Lv.week2.map((t,i)=>`<label class="task${s.d[n+'.w'+i]?' dn':''}"><input type="checkbox" data-c1task="${n}.w${i}"${s.d[n+'.w'+i]?' checked':''}><span>${esc(t)}</span></label>`).join('')}</div>
   ${top.length?`<h3>Topics for this week</h3><div class="grid">${top.map(t=>`<a class="card tc" href="#topic-${t.n}"><b>${t.n}. ${esc(t.title)}</b><span class="note">${esc(t.scen||'')}</span></a>`).join('')}</div>`:''}`;
  const nu=D.units.find(x=>x.id===n+1);
- h+=`<div class="card" style="margin-top:24px"><div class="tools">${l<6?`<button class="big" data-c1done="${n}.${l}">${s.d[n+'.'+l]?'✓ Done · next →':'✓ Mark lesson done → next'}</button>`:nu?`<a class="big" href="#c1/u${nu.id}/1">Start Unit ${nu.id}: ${esc(nu.t)} →</a>`:'<a class="big" href="#c1/test">Take the level check again →</a>'}<a class="ghost" href="#c1">All units</a></div></div>`;
+ h+=`<div class="card" style="margin-top:24px"><div class="tools">${l<6?`<button class="big" data-c1done="${n}.${l}">${s.d[n+'.'+l]?'✓ Done · next →':'✓ Mark lesson done → next'}</button>`:n%4===0?`<a class="big" href="#c1/r${n/4}">Take review test ${n/4} (Units ${n-3}–${n}) →</a>${nu?`<a class="ghost" href="#c1/u${nu.id}/1">Skip to Unit ${nu.id}</a>`:''}`:nu?`<a class="big" href="#c1/u${nu.id}/1">Start Unit ${nu.id}: ${esc(nu.t)} →</a>`:'<a class="big" href="#c1/test">Take the level check again →</a>'}<a class="ghost" href="#c1">All units</a></div></div>`;
  $('out').innerHTML=h}
 async function c1Test(){
  nav('c1/test');$('sub').hidden=true;const T=await c1d('test'),s=c1s();
@@ -558,6 +562,29 @@ async function c1Test(){
   P.map(([k,qs],pi)=>`<h2>Part ${pi+1}</h2>`+qs.map((q,i)=>qHTML(`lt${k}-0-${i}`,{t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]},n++)).join('')).join('')+
   `<div class="card" style="margin-top:20px"><div class="tools"><button class="big" data-c1test>Check my level</button></div><div id="ltres"></div></div>`+
   (s.lt?`<p class="note">Last result: ${esc(s.lt.r)} on ${esc(s.lt.d)} (${s.lt.s.join(' / ')}).</p>`:'')}
+/* REVIEW TESTS (every 4 units) */
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const shr=(a,r)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const rvSeed={};
+function rvCard(k,U){const b=(c1s().rv||{})[k],us=U.slice(4*k-4,4*k);return `<a class="card tc" href="#c1/r${k}" style="border:2px dashed var(--line)"><span class="meta"><span class="pill${b>=80?' g':''}">Review ${k}${b>=80?' ✓':''}</span></span><b style="font-size:17px">Review test: Units ${us[0].id}–${us[us.length-1].id}</b><span class="note">${b!=null?`Best score: ${b}%. `:''}32 questions on words, grammar and listening. About 25 minutes. Aim for 80%.</span></a>`}
+function rvGroups(us,V,G,r){
+ const pool=us.flatMap(u=>V[u.vset]);
+ const A=us.flatMap(u=>shr(V[u.vset],r).filter(w=>gap(w)).slice(0,3)).map(w=>{const g=gap(w),opts=shr([w,...shr(pool.filter(x=>x!==w),r).slice(0,3)],r);return{t:'choice',q:g[0]+'_____'+g[2],opts:opts.map(x=>x[0]),a:opts.indexOf(w),why:w[4]}});
+ const B=us.flatMap(u=>shr(u.g.flatMap(gi=>(G[gi].practice||[]).flatMap(p=>p.qs.map(q=>p.ins.startsWith('Part D')?{...q,q:'Put the words in order: '+q.q}:q))),r).slice(0,3));
+ const C=us.flatMap(u=>shr(lq(u),r).slice(0,2));
+ return[{ins:'Part A · Words: choose the word that completes the sentence (its form may change)',qs:A},{ins:'Part B · Grammar',qs:B},{ins:'Part C · Listening',qs:C}]}
+async function c1Review(k){
+ const[D,V,G]=await Promise.all([c1d('units'),c1d('vocab'),c1d('grammar')]);const us=D.units.slice(4*k-4,4*k);if(us.length<4){location.hash='c1';return}
+ nav('c1');$('sub').hidden=true;const P='rv'+k,gr=rvGroups(us,V,G,rng(k*1009+(rvSeed[k]||0)*7919)),b=(c1s().rv||{})[k];C1.rv={k,gr,us};
+ setHero(`Review test ${k} · Units ${us[0].id}–${us[3].id}`,`${D.levels.find(x=>x.id===us[3].lv).name} · 32 questions · about 25 minutes. Aim for 80%.`);
+ let n=1;const part=(gi)=>`<h2 style="margin-top:30px">${esc(gr[gi].ins)}</h2>`+gr[gi].qs.map((q,qi)=>qHTML(`${P}-${gi}-${qi}`,q,n++)).join('');
+ let h=`<p class="note" style="margin-top:0">This test mixes words, grammar and listening from Units ${us.map(u=>u.id).join(', ')}: ${us.map(u=>esc(u.t)).join(' · ')}. Do it without looking back at the lessons. If you score under 80%, go back to the lessons where you made mistakes, then take the test again with new questions.${b!=null?` <b>Your best score: ${b}%.</b>`:''}</p>`+part(0)+part(1)+
+  `<h2 style="margin-top:30px">${esc(gr[2].ins)}</h2><p class="note">Play each conversation once or twice without reading, then answer.</p>`+
+  us.map((u,ui)=>`<h3>Unit ${u.id} · ${esc(u.listen.t)}</h3><p class="note">${esc(u.listen.sc)}</p><div class="tools"><button class="big" data-grp="rvl${ui}">▶ Play conversation</button><button class="ghost" data-lstop>■ Stop</button></div>`+
+   gr[2].qs.slice(ui*2,ui*2+2).map((q,j)=>qHTML(`${P}-2-${ui*2+j}`,q,n++)).join('')+
+   `<details class="card passage"><summary><b>Show the transcript</b></summary>${u.listen.lines.map(([w,x])=>line(x,'',`data-g="rvl${ui}" data-alt="${w}"`,`<span class="who">${esc(u.listen.who[w])}:</span> `)).join('')}</details>`).join('')+
+  `<div class="card" style="margin-top:24px"><div class="tools"><button class="big" data-rvc>Check my answers</button><button class="ghost" data-reset="${P}-">Clear answers</button><button class="ghost" data-rvnew>New questions</button><a class="ghost" href="#c1">All units</a></div><div id="rvs"></div></div>`;
+ $('out').innerHTML=h}
 /* TODAY + FEEDBACK */
 const act=k=>{st.act=st.act||{};const d=today(),a=st.act[d]=st.act[d]||{};a[k]=(a[k]||0)+1;save()};
 const dstr=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -627,7 +654,7 @@ function route(){qid++;syn?.cancel();const h=location.hash.slice(1);let m;
  else if(m=h.match(/^c1(?:\/(.*))?$/))c1Route(m[1]||'').catch(()=>{$('out').innerHTML='<p class="empty">Could not load the lessons. Check your connection and try again.</p>'});
  else if(h==='my-words')myWords();else if(h==='library')library();else todayView().catch(()=>library());
  document.body.classList.toggle('hidevi',st.hide);scrollTo(0,0)}
-async function c1Route(r){let m;if(r==='test')return c1Test();if(r==='next'){const D=await c1d('units'),nx=c1next(D.units);location.replace('#'+(nx?`c1/u${nx[0].id}/${nx[1]}`:'c1'));return}if(m=r.match(/^u(\d+)(?:\/(\d))?$/))return c1Unit(+m[1],m[2]?+m[2]:0);return c1Home()}
+async function c1Route(r){let m;if(r==='test')return c1Test();if(r==='next'){const D=await c1d('units'),nx=c1next(D.units);location.replace('#'+(nx?`c1/u${nx[0].id}/${nx[1]}`:'c1'));return}if(m=r.match(/^r(\d+)$/))return c1Review(+m[1]);if(m=r.match(/^u(\d+)(?:\/(\d))?$/))return c1Unit(+m[1],m[2]?+m[2]:0);return c1Home()}
 function rerender(){const y=scrollY;const h=location.hash.slice(1);let m;const p=(m=h.match(/^topic-(\d+)$/))?topic(+m[1]):(m=h.match(/^ielts\/(\w+)$/))?ieltsView(m[1]):(m=h.match(/^c1(?:\/(.*))?$/))?c1Route(m[1]||''):(h==='my-words'?Promise.resolve(myWords()):h==='library'?Promise.resolve(library()):todayView());return p.then(()=>scrollTo(0,y))}
 const isub=(k,v)=>{st.it[k]=v;save();qid++;syn?.cancel();ieltsView(location.hash.split('/')[1]||'plan').then(()=>{const o=$('out').getBoundingClientRect().top+scrollY-70;if(scrollY>o)scrollTo(0,o)})};
 document.addEventListener('click',e=>{
@@ -654,6 +681,11 @@ document.addEventListener('click',e=>{
  if(b=g('[data-gcheck]')){const gi=+b.dataset.gcheck,L=IE.grammar[gi];const[ok,t]=grade('g'+gi,[{qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}]);$('gscore').textContent=`${ok} / ${t}`+(ok>=4?' · Lesson complete ✓':' · Score 4+ to complete');if(ok>=4){st.it.gdone=st.it.gdone||{};st.it.gdone[gi]=1;save()}return}
  if(b=g('[data-rcheck]')){const v=b.dataset.rcheck,S=IE.reading.sections;if(v==='all'){let ok=0,t=0;S.forEach((s,si)=>{const[a,c]=grade('r'+si,s.groups);ok+=a;t+=c;$('rs'+si).textContent=`${a} / ${c}`});$('rsall').textContent=`${ok} / ${t} · Band ${conv(IE.plan?.rconv||RCONV,ok)}`}else{const[a,c]=grade('r'+v,S[+v].groups);$('rs'+v).textContent=`${a} / ${c}`}return}
  if(b=g('[data-lcheck]')){const v=b.dataset.lcheck,P=IE.listening.parts;if(v==='all'){let ok=0,t=0;P.forEach((p,pi)=>{const[a,c]=grade('l'+pi,p.groups);ok+=a;t+=c;$('ls'+pi).textContent=`${a} / ${c}`});$('lsall').textContent=`${ok} / ${t} · Band ${conv(IE.plan?.lconv||LCONV,ok)}`}else{const[a,c]=grade('l'+v,P[+v].groups);$('ls'+v).textContent=`${a} / ${c}`}return}
+ if(g('[data-rvc]')){const R=C1.rv,P='rv'+R.k,[ok,t]=grade(P,R.gr),pct=Math.round(ok/t*100),s=c1s();s.rv=s.rv||{};s.rv[R.k]=Math.max(s.rv[R.k]||0,pct);save();if(pct>=80)act('l');
+  const ps=R.gr.map((g,gi)=>[g.ins.split(' · ')[1].split(':')[0],g.qs.filter((q,qi)=>{const v=sel[`${P}-${gi}-${qi}`];return q.t==='gap'?v!=null&&q.a.some(a=>loose(a)===loose(v)):v===q.a}).length,g.qs.length]);
+  const wk=ps.filter(p=>p[1]/p[2]<0.8).map(p=>p[0].toLowerCase()),weak=wk.length>1?[wk.slice(0,-1).join(', ')+' and '+wk.at(-1)]:wk,last=R.us[3].id,nx=C1.units.units.find(x=>x.id===last+1);
+  $('rvs').innerHTML=`<div class="fb ${pct>=80?'okk':'nok'}" style="margin-top:10px">Score: ${ok} / ${t} (${pct}%) · ${ps.map(p=>`${p[0]} ${p[1]}/${p[2]}`).join(' · ')}</div><p>${pct>=80?`Well done! You are ready for the next units.${weak.length?` Spend a little extra time on ${weak[0]} in your daily review.`:''}`:`Not yet. Go back to the ${weak[0]||'lessons'} in Units ${R.us[0].id}–${last}, review the mistakes above, then try again with new questions.`}</p>${pct>=80&&nx?`<a class="big" href="#c1/u${nx.id}/1">Start Unit ${nx.id}: ${esc(nx.t)} →</a>`:''}`;return}
+ if(g('[data-rvnew]')){const k=C1.rv.k;rvSeed[k]=(rvSeed[k]||0)+1;for(const x in sel)if(x.startsWith('rv'+k+'-'))delete sel[x];rerender();scrollTo(0,0);return}
  if(b=g('[data-reset]')){const p=b.dataset.reset;for(const k in sel)if(k.startsWith(p))delete sel[k];rerender();return}
  if(b=g('[data-lplay]')){const p=IE.listening.parts[+b.dataset.lplay];const els=[...document.querySelectorAll(`[data-lline="${b.dataset.lplay}"]`)];playAll(p.script.map(([w,x],i)=>[x,els[i],(p.voices[w]||0)===1]),{rate:0.95,gap:350,quiet:1});return}
  if(g('[data-lstop]')){qid++;syn?.cancel();clearOn();return}
@@ -685,7 +717,7 @@ document.addEventListener('click',e=>{
  if(b=g('[data-c1say]')){const u=C1.units.units.find(x=>x.id===+b.dataset.c1say);if(!$('c1say').value.trim()){b.textContent='Speak or type your answer first';return}copyFb(b,fbPrompt('speak',u.lv,u.speak.task,$('c1say').value));return}
  if(g('[data-stt]')){sttToggle(g('[data-stt]'),g('[data-stt]').dataset.stt);return}
  if(g('[data-c1test]')){const T=C1.test,sc=Object.entries(T).map(([k,qs])=>grade('lt'+k,[{qs:qs.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}])[0]);const[b1,b2,c]=sc;
-  const r=b1<6?['B1','Unit 1',1]:b2<6?['B2','Unit 7',7]:c<6?['C1','Unit 17',17]:['C1 or above','Unit 17 (to fill gaps) or aim for C2',17];
+  const r=b1<6?['B1','Unit 1',1]:b2<6?['B2','Unit 13',13]:c<6?['C1','Unit 29',29]:['C1 or above','Unit 29 (to fill gaps) or aim for C2',29];
   const lvl=b1<4?'below B1':b1<6?'about B1 (building)':b2<6?'about B1+':c<6?'about B2':'about C1';
   c1s().lt={d:new Date().toLocaleDateString(),s:sc,r:lvl,u:r[2]};save();
   $('ltres').innerHTML=`<div class="fb okk" style="margin-top:10px">Scores: Part 1 ${b1}/8 · Part 2 ${b2}/8 · Part 3 ${c}/8. Your level is ${esc(lvl)}.</div><p>Start at <b>${esc(r[0])}</b>: ${esc(r[1])}. You can still open any unit; earlier units are a quick review.</p><a class="big" href="#c1/u${r[2]}/1">Start ${esc(r[1].split(' (')[0])} →</a>`;return}
