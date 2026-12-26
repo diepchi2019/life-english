@@ -186,6 +186,7 @@ textarea{width:100%;min-height:320px;border:1px solid var(--line);background:var
  <div class="grp">Path to C1</div>
  <a class="nv" href="#c1" data-nav="c1"><span class="ic">🎯</span>My path</a>
  <a class="nv" href="#c1/next" data-nav="c1/next"><span class="ic">▶️</span>Today's lesson</a>
+ <a class="nv" href="#c1/journal" data-nav="c1/journal"><span class="ic">📓</span>Daily journal</a>
  <a class="nv" href="#c1/test" data-nav="c1/test"><span class="ic">📊</span>Level check</a>
  <div class="grp">IELTS 7.0 · General</div>
  <a class="nv" href="#ielts/plan" data-nav="ielts/plan"><span class="ic">🗺️</span>Study plan</a>
@@ -490,7 +491,7 @@ async function c1Home(){
  <div class="card"><span class="num">1</span><b>40 units, 3 levels</b><span class="note">B1 (12 units) → B2 (16 units) → C1 (12 units). Each unit has a topic, 25 words (15 at C1), a grammar point, an article and a conversation with audio, a speaking task and a writing task. A review test follows every 4 units.</span></div>
  <div class="card"><span class="num">2</span><b>5 lessons, then a practice week</b><span class="note">Do one lesson a day (about an hour, including 15 minutes of word review). Then spend about a week on the practice tasks before moving on.</span></div>
  <div class="card"><span class="num">3</span><b>About 2 weeks per unit</b><span class="note">That is about 18 months from B1 to C1 at 1 hour a day, less if the level check lets you start higher. Each unit ends with a "done when" check, so you know when you're ready.</span></div></div>
- <h2>Your daily hour</h2>`+tbl(['Time','What','How'],D.daily)+`<h2>Every week</h2>`+tbl(['Task','How'],D.weekly);
+ `+rmHTML(nx?nx[0].id:40)+`<h2>Your daily hour</h2>`+tbl(['Time','What','How'],D.daily)+`<h2>Every week</h2>`+tbl(['Task','How'],D.weekly);
  for(const L of D.levels){const lu=U.filter(u=>u.lv===L.id),ld=lu.reduce((a,u)=>a+c1n(u),0);
   h+=`<h2 style="margin-top:34px">${esc(L.name)} <span class="num">${ld} / ${lu.length*5} lessons · ${esc(L.time)}</span></h2><p class="note">${esc(L.summary)} <b>Level done when:</b> ${esc(L.done)}</p>
   <details class="card" style="margin-bottom:12px"><summary><b>What you can do at ${L.id} (can-do goals)</b></summary>${tbl(['Skill','I can…'],L.cando)}<p class="note" style="margin-top:8px">Matching exam: <b>${esc(L.exam[0])}</b> · ${esc(L.exam[1])} · ${esc(L.exam[2])}</p></details>
@@ -511,7 +512,7 @@ const lq=u=>u.listen.qs.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}));
 function dictS(u){const ss=u.text.paras.join(' ').match(/[^.!?]+[.!?]+["”]?/g).map(x=>x.trim()).filter(x=>{const n=x.split(/\s+/).length;return n>=7&&n<=20&&!/^["“]/.test(x)});const k=Math.max(1,Math.floor(ss.length/5));return ss.filter((_,i)=>i%k===0).slice(0,5)}
 function clozeP(u){const p=u.text.paras[1]||u.text.paras[0];let c=0,blanks=[];const parts=p.split(/(\s+)/).map(w=>{const m=w.match(/^([“"(]*)([A-Za-z][a-z'-]{5,})([.,;:!?”")]*)$/);if(m&&blanks.length<8&&(c++%2===1)){blanks.push(m[2]);return[m[1],blanks.length-1,m[3]]}return w});return{p,parts,blanks}}
 function c1More(u){const n=u.id,L=u.listen,ds=dictS(u),cz=clozeP(u);
- return `<h2 style="margin-top:34px">Part 2 · Listening: ${esc(L.t)}</h2><p class="note">${esc(L.sc)} Listen without reading, answer the questions, then check the transcript and shadow one speaker.</p>
+ return `<h2 style="margin-top:34px">Part 2 · Listening: ${esc(L.t)}</h2><p class="note">${esc(L.sc)} Listen 3 times: first without reading, and answer the questions; then with the transcript open; then once more without it. Finally, shadow one speaker.</p>
  <div class="tools"><button class="big" data-grp="dl">▶ Play conversation</button><button class="ghost" data-c1dslow>0.8×</button><button class="ghost" data-lstop>■ Stop</button></div>`+
  lq(u).map((q,i)=>qHTML(`cd${n}-0-${i}`,q,i+1)).join('')+`<div class="tools"><button class="big" data-c1d="${n}">Check answers</button><span class="say" id="cds"></span></div>
  <details class="card passage" id="c1dl"><summary><b>Show the transcript</b></summary>${L.lines.map(([w,x])=>line(x,'',`data-g="dl" data-alt="${w}"`,`<span class="who">${esc(L.who[w])}:</span> `)).join('')}<div class="tools"><button class="ghost" data-shadow="#out .line[data-g='dl']">🗣 Shadow the conversation</button></div></details>
@@ -562,6 +563,60 @@ async function c1Test(){
   P.map(([k,qs],pi)=>`<h2>Part ${pi+1}</h2>`+qs.map((q,i)=>qHTML(`lt${k}-0-${i}`,{t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]},n++)).join('')).join('')+
   `<div class="card" style="margin-top:20px"><div class="tools"><button class="big" data-c1test>Check my level</button></div><div id="ltres"></div></div>`+
   (s.lt?`<p class="note">Last result: ${esc(s.lt.r)} on ${esc(s.lt.d)} (${s.lt.s.join(' / ')}).</p>`:'')}
+/* ROADMAP: 4 phases, input + output outside the app */
+const RM=[
+ {t:'Phase 1 · Build the base',lv:'B1 → B1+',u:[1,12],m:'about months 1–5',goal:'Fill the gaps in core grammar, learn the everyday words, and make English a daily habit.',
+  listen:'One short learner episode a day (for example BBC Learning English, 6 Minute English). Use 3 passes: without text, with the transcript, then without text again.',
+  read:'One easy book a week from a graded reader series (level 4–5). Read for pleasure: don\'t stop for every word.',
+  speak:'Do every Speak lesson and record yourself. Talk to yourself in English while doing chores (Daily English topics).',
+  write:'A 100-word journal every day: what you did and how you felt. Doing it every day matters more than being perfect.',
+  mile:'Finish Review tests 1–3 with 80% or more. Retake the level check at the end of Unit 12.'},
+ {t:'Phase 2 · Break into B2',lv:'B1+ → B2',u:[13,20],m:'about months 6–9',goal:'Follow the news at normal speed, write work emails easily and speak up in meetings.',
+  listen:'Three short talks a week (TED-Ed or TED, 5–10 minutes). Shadow 2–3 minutes of each: repeat right after the speaker, copying rhythm and stress.',
+  read:'Five short news articles a week (300–500 words, for example BBC News or The Guardian). Star 5–10 new words from each in My words.',
+  speak:'Record 3 minutes a day on any topic, listen back, note your mistakes, and record again.',
+  write:'A 200-word journal a day. Change the type: an email, an opinion, a summary of something you read.',
+  mile:'Review tests 4–5 at 80%+. Expect a plateau around here: it feels like no progress, but it passes if you keep going.'},
+ {t:'Phase 3 · Solid B2',lv:'B2 → B2+',u:[21,28],m:'about months 10–13',goal:'Follow long podcasts, write a clear 500-word argument and use English at work.',
+  listen:'Long podcasts (45–60 minutes) on topics you like, while you drive or do chores. 70–80% understanding is fine. Watch a series you already know without subtitles.',
+  read:'A non-fiction book in English on a topic you care about (work, habits, history). Read on a phone or e-reader with the tap dictionary on.',
+  speak:'One real conversation a week: a colleague, a language exchange, a tutor, or an AI voice chat if you feel nervous.',
+  write:'A 250-word journal a day, plus one 300–500 word post a week (private notes are fine) with a clear structure.',
+  mile:'Review tests 6–7 at 80%+. Retake the level check at the end of Unit 28.'},
+ {t:'Phase 4 · Reach C1',lv:'B2+ → C1',u:[29,40],m:'about months 14–18',goal:'Understand natural speech without subtitles, write long, precise arguments and present with confidence.',
+  listen:'New content with no subtitles. Mix accents: British, American, Australian, Indian.',
+  read:'Long articles (1,500+ words) on economics, science and society, for example The Economist, The Atlantic or long reads in The Guardian.',
+  speak:'A 5-minute presentation every week. Film it, watch it, improve one thing, and do it again.',
+  write:'Opinion essays on hard topics. Write the argument yourself first, then use Claude as an editor, not as the writer.',
+  mile:'Review tests 8–10 at 80%+. Each month, do one Reading and one Listening practice test (Cambridge C1 or IELTS) and aim for 7.0+.'}];
+const phase=id=>RM.findIndex(p=>id<=p.u[1]);
+const JT=[100,200,250,300];
+function rmHTML(id){const c=phase(id);return `<h2>Your roadmap: 4 phases, 12–18 months</h2><p class="note">The units are the core. To really move up a level, you also need plenty of English outside the app: input you mostly understand (listening and reading) and output every day (speaking and writing). Here is what to add in each phase. You are in <b>${esc(RM[c].t)}</b>.</p>
+ ${RM.map((p,i)=>`<details class="card" style="margin-bottom:10px${i===c?';border:2px solid var(--brand,#0e5a74)':''}"${i===c?' open':''}><summary><b>${esc(p.t)}</b> <span class="note">${p.lv} · Units ${p.u[0]}–${p.u[1]} · ${p.m}${i===c?' · you are here':''}</span></summary><p>${esc(p.goal)}</p>`+tbl(['Skill','Outside the app, each week'],[['🎧 Listening',p.listen],['📖 Reading',p.read],['🗣 Speaking',p.speak],['✍️ Writing',p.write],['🏁 Milestone',p.mile]])+`</details>`).join('')}
+ <details class="card" style="margin-bottom:10px"><summary><b>Five traps that keep people at B1 for years</b></summary><ul style="margin:6px 0 0;padding-left:20px">
+ <li><b>Too many books, none finished.</b> Choose one resource for each skill and finish it before you start another.</li>
+ <li><b>Five hours on Saturday, nothing in the week.</b> 30–60 minutes every day beats one long session.</li>
+ <li><b>Only input.</b> Reading and listening without speaking and writing gives you words you understand but can't use.</li>
+ <li><b>Films as study.</b> A film is only study if you take notes, shadow or summarise it. Otherwise it is (useful) relaxation.</li>
+ <li><b>Comparing yourself with others.</b> Compare yourself with your own recording from three months ago.</li></ul></details>
+ <details class="card" style="margin-bottom:10px"><summary><b>How to see your progress</b></summary><ul style="margin:6px 0 0;padding-left:20px">
+ <li><b>Monthly self-interview:</b> once a month, record 3 minutes on "Why am I learning English, and how is it going?" (on the <a href="#c1/journal">Daily journal</a> page). Listen to an old one every 3 months.</li>
+ <li><b>Reading speed:</b> time yourself reading one news article now. Do the same in 6 months: it should take about a third of the time.</li>
+ <li><b>Tests:</b> take the level check at the end of each phase, and an outside test (for example the free <a href="https://www.cambridgeenglish.org/test-your-english/" target="_blank" rel="noopener">Cambridge test</a>) every 6 months.</li></ul></details>`}
+/* DAILY JOURNAL + MONTHLY SELF-INTERVIEW */
+const ym=()=>today().slice(0,7);
+async function c1Journal(){
+ nav('c1/journal');$('sub').hidden=true;const D=await c1d('units'),nx=c1next(D.units),id=nx?nx[0].id:40,ph=phase(id),tg=JT[ph],lv=(nx?nx[0]:D.units[39]).lv;
+ st.jr=st.jr||{};st.mc=st.mc||{};const tx=st.jr[today()]||'',c=wc(tx),past=Object.keys(st.jr).filter(d=>d!==today()&&st.jr[d].trim()).sort().reverse();
+ setHero('Daily journal',`Write about ${tg} words a day: what you did, what you thought, how you felt. ${RM[ph].t}.`);
+ $('out').innerHTML=`<div class="card"><b>Today's entry</b><span class="note">Don't translate from Vietnamese, and don't worry about mistakes: write what you can, then copy it for feedback. Ideas: something that happened at work, a conversation with your kids, a problem you solved, something you read or watched. Try to use 2–3 words or one grammar point from your current unit.</span>
+ <textarea id="jrtx" aria-label="Today's journal" placeholder="Today I…" style="min-height:200px">${esc(tx)}</textarea>
+ <div class="tools"><span class="say" id="jrwc">${c} words${c>=tg?' ✓':' · aim for '+tg}</span><button class="ghost" data-stt="jrtx">🗣 Speak to text</button><button class="big" data-jrcopy>📋 Copy for feedback</button></div>${fbHelp}</div>
+ <h2 style="margin-top:30px">Monthly self-interview</h2><div class="card"><b>${st.mc[ym()]?'✓ Done this month':'Not done yet this month'}</b><span>Once a month, record yourself for 3 minutes answering: <i>Why am I learning English, what can I do now that I couldn't do before, and what is still hard?</i> Save the recording on your phone with the date. Every 3 months, listen to an old one: you will hear the progress.</span>
+ <div class="tools" style="margin-top:8px"><button class="ghost" data-timer="180" data-tl="Speak">⏱ 3 minutes</button><button class="big" data-rec>🎙 Record</button><button class="ghost" data-mcdone>${st.mc[ym()]?'✓ Marked done':'Mark this month done'}</button></div><div id="recout"></div>
+ ${Object.keys(st.mc).length?`<p class="note">Done in: ${Object.keys(st.mc).sort().join(', ')}</p>`:''}</div>
+ <h2 style="margin-top:30px">Earlier entries <span class="num">${past.length}</span></h2>`+(past.length?past.slice(0,30).map(d=>`<details class="card" style="margin-bottom:8px"><summary><b>${esc(d)}</b> <span class="note">${wc(st.jr[d])} words</span></summary><p style="white-space:pre-wrap">${esc(st.jr[d])}</p></details>`).join(''):'<p class="empty">Your earlier entries will appear here. They stay on this device.</p>');
+ C1.jlv=lv}
 /* REVIEW TESTS (every 4 units) */
 function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const shr=(a,r)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -623,7 +678,7 @@ async function todayView(){
   ['🔤','Review your words',sv?(due?`${due} word${due>1?'s':''} due today. Say a sentence with each one.`:'All caught up. New words come back when they are due.'):'No saved words yet. Tap ☆ on words in your lessons to start.',sv&&!due?1:0,'#my-words',due?'Review now':'Open My words','15 min'],
   ['🎯',a.l?'Today\'s lesson is done':nx?`Unit ${u.id}, lesson ${nx[1]}: ${LES[nx[1]-1][0]}`:'All units done',a.l&&nx?`Next up: Unit ${u.id}, lesson ${nx[1]} (${LES[nx[1]-1][0]}). One lesson a day is enough.`:'Your next step on the path to C1: '+u.t+'.',a.l?1:0,nx?`#c1/u${u.id}/${nx[1]}`:'#c1','Start lesson','30–40 min'],
   ['📚',t?`Topic ${t.n}: ${t.title}`:'A Daily English topic',t?'Practise the same theme with real-life conversations and self-talk.':'',a.t?1:0,t?`#topic-${t.n}`:'#library','Open topic','10–15 min'],
-  ['✍️','Get feedback on your English',`Write or speak a short answer for Unit ${u.id}, copy it with the correction request, and paste it into Claude.`,a.f?1:0,`#c1/u${u.id}/5`,'Write','10 min']];
+  ['✍️','Write your journal',`About ${JT[phase(u.id)]} words on your day, then copy it for feedback from Claude.${(st.mc||{})[ym()]?'':' Also this month: your 3-minute self-interview.'}`,a.f?1:0,'#c1/journal','Write','10–15 min']];
  const dn=steps.filter(s=>s[3]).length,sk=streak(),best=Math.max(bestStreak(),sk);
  const wk=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);return[d,active(dstr(d))]});
  setHero('Today',new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}));
@@ -654,7 +709,7 @@ function route(){qid++;syn?.cancel();const h=location.hash.slice(1);let m;
  else if(m=h.match(/^c1(?:\/(.*))?$/))c1Route(m[1]||'').catch(()=>{$('out').innerHTML='<p class="empty">Could not load the lessons. Check your connection and try again.</p>'});
  else if(h==='my-words')myWords();else if(h==='library')library();else todayView().catch(()=>library());
  document.body.classList.toggle('hidevi',st.hide);scrollTo(0,0)}
-async function c1Route(r){let m;if(r==='test')return c1Test();if(r==='next'){const D=await c1d('units'),nx=c1next(D.units);location.replace('#'+(nx?`c1/u${nx[0].id}/${nx[1]}`:'c1'));return}if(m=r.match(/^r(\d+)$/))return c1Review(+m[1]);if(m=r.match(/^u(\d+)(?:\/(\d))?$/))return c1Unit(+m[1],m[2]?+m[2]:0);return c1Home()}
+async function c1Route(r){let m;if(r==='test')return c1Test();if(r==='next'){const D=await c1d('units'),nx=c1next(D.units);location.replace('#'+(nx?`c1/u${nx[0].id}/${nx[1]}`:'c1'));return}if(r==='journal')return c1Journal();if(m=r.match(/^r(\d+)$/))return c1Review(+m[1]);if(m=r.match(/^u(\d+)(?:\/(\d))?$/))return c1Unit(+m[1],m[2]?+m[2]:0);return c1Home()}
 function rerender(){const y=scrollY;const h=location.hash.slice(1);let m;const p=(m=h.match(/^topic-(\d+)$/))?topic(+m[1]):(m=h.match(/^ielts\/(\w+)$/))?ieltsView(m[1]):(m=h.match(/^c1(?:\/(.*))?$/))?c1Route(m[1]||''):(h==='my-words'?Promise.resolve(myWords()):h==='library'?Promise.resolve(library()):todayView());return p.then(()=>scrollTo(0,y))}
 const isub=(k,v)=>{st.it[k]=v;save();qid++;syn?.cancel();ieltsView(location.hash.split('/')[1]||'plan').then(()=>{const o=$('out').getBoundingClientRect().top+scrollY-70;if(scrollY>o)scrollTo(0,o)})};
 document.addEventListener('click',e=>{
@@ -681,6 +736,8 @@ document.addEventListener('click',e=>{
  if(b=g('[data-gcheck]')){const gi=+b.dataset.gcheck,L=IE.grammar[gi];const[ok,t]=grade('g'+gi,[{qs:L.quiz.map(q=>({t:'choice',q:q[0],opts:q[1],a:q[2],why:q[3]}))}]);$('gscore').textContent=`${ok} / ${t}`+(ok>=4?' · Lesson complete ✓':' · Score 4+ to complete');if(ok>=4){st.it.gdone=st.it.gdone||{};st.it.gdone[gi]=1;save()}return}
  if(b=g('[data-rcheck]')){const v=b.dataset.rcheck,S=IE.reading.sections;if(v==='all'){let ok=0,t=0;S.forEach((s,si)=>{const[a,c]=grade('r'+si,s.groups);ok+=a;t+=c;$('rs'+si).textContent=`${a} / ${c}`});$('rsall').textContent=`${ok} / ${t} · Band ${conv(IE.plan?.rconv||RCONV,ok)}`}else{const[a,c]=grade('r'+v,S[+v].groups);$('rs'+v).textContent=`${a} / ${c}`}return}
  if(b=g('[data-lcheck]')){const v=b.dataset.lcheck,P=IE.listening.parts;if(v==='all'){let ok=0,t=0;P.forEach((p,pi)=>{const[a,c]=grade('l'+pi,p.groups);ok+=a;t+=c;$('ls'+pi).textContent=`${a} / ${c}`});$('lsall').textContent=`${ok} / ${t} · Band ${conv(IE.plan?.lconv||LCONV,ok)}`}else{const[a,c]=grade('l'+v,P[+v].groups);$('ls'+v).textContent=`${a} / ${c}`}return}
+ if(b=g('[data-jrcopy]')){const t=$('jrtx').value;copyFb(b,t.trim()?fbPrompt('write',C1.jlv||'B1','A daily journal entry about my day, my thoughts and feelings.',t):'');return}
+ if(b=g('[data-mcdone]')){st.mc=st.mc||{};st.mc[ym()]=1;save();rerender();return}
  if(g('[data-rvc]')){const R=C1.rv,P='rv'+R.k,[ok,t]=grade(P,R.gr),pct=Math.round(ok/t*100),s=c1s();s.rv=s.rv||{};s.rv[R.k]=Math.max(s.rv[R.k]||0,pct);save();if(pct>=80)act('l');
   const ps=R.gr.map((g,gi)=>[g.ins.split(' · ')[1].split(':')[0],g.qs.filter((q,qi)=>{const v=sel[`${P}-${gi}-${qi}`];return q.t==='gap'?v!=null&&q.a.some(a=>loose(a)===loose(v)):v===q.a}).length,g.qs.length]);
   const wk=ps.filter(p=>p[1]/p[2]<0.8).map(p=>p[0].toLowerCase()),weak=wk.length>1?[wk.slice(0,-1).join(', ')+' and '+wk.at(-1)]:wk,last=R.us[3].id,nx=C1.units.units.find(x=>x.id===last+1);
@@ -729,6 +786,7 @@ document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='q'){view.q=t.value;library();const q=$('q');q.focus();q.setSelectionRange(q.value.length,q.value.length)}
  if(t.dataset.gapk)sel[t.dataset.gapk]=t.value;
  if(t.id==='c1say'){const n=+location.hash.match(/u(\d+)/)[1];c1s().sp=c1s().sp||{};c1s().sp[n]=t.value;save()}
+ if(t.id==='jrtx'){st.jr=st.jr||{};st.jr[today()]=t.value;save();const c=wc(t.value),tg=JT[phase((c1next(C1.units.units)||[{id:40}])[0].id)];$('jrwc').textContent=c+' words'+(c>=tg?' ✓':' · aim for '+tg)}
  if(t.id==='c1essay'){const n=+location.hash.match(/u(\d+)/)[1];c1s().w[n]=t.value;save();const c=wc(t.value),m=+t.dataset.min;$('c1wc').textContent=c+' words'+(c>=m?' ✓':' · aim for '+m+'+')}
  if(t.id==='essay'){st.it.essay[st.it.pk||'L0']=t.value;save();const n=wc(t.value),m=+t.dataset.min;$('wc').textContent=n+' words'+(n>=m?' ✓':' · aim for '+m+'+')}
  if(t.id==='cvL'||t.id==='cvR'){const n=+t.value;$(t.id+'o').textContent=t.value===''?'Band —':'Band '+conv(t.id==='cvL'?IE.plan.lconv:IE.plan.rconv,Math.min(40,n))}
