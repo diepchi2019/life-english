@@ -4,7 +4,7 @@ Two parts in one app:
 
 - **Daily English**: 120 everyday topics, full lessons with audio (browser speech), Vietnamese meanings,
   conversations, self-talk scripts and saved-word flashcards.
-- **Today**: the home screen with a daily plan (word review, next C1 lesson, a related topic, feedback) and a streak. Feedback tools copy your writing or a speech-to-text answer with a correction request for Claude, and the Mistakes notebook imports Claude's "wrong → right | reason" lines.
+- **Today**: the home screen with a daily plan (word review, next C1 lesson, a related topic, feedback) and a streak. **Ask Claude** buttons (journal, writing, speaking) open the Claude desktop app with your text and a correction request filled in; on a phone, or when the text is too long for a link, they copy it for you to paste. Feedback also works by copying, and the Mistakes notebook imports Claude's "wrong → right | reason" lines.
 - **Path to C1**: 28 step-by-step units from B1 to C1 (6 B1, 10 B2, 12 C1). Each unit has 5 lessons (words, grammar, read & listen, speak, write & check) and a practice week, plus a 24-question level check. Content in `data/c1/`.
 - **Speaking & writing**: 24 lectures (12 speaking, 12 writing, B1 to C1), each with Learn, Practise and Final task steps; a practice gym with 72 prompts; best practices and a weekly plan. Content in `data/skills.json`.
 - **IELTS 7.0 (General Training)**: 24-week plan with weekly focus, checklist, countdown, score converter
